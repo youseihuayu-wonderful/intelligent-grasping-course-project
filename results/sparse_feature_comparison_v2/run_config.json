@@ -1,0 +1,239 @@
+{
+  "active_thread_limit": 1,
+  "argv": [
+    "run_sparse_comparison.py",
+    "--output",
+    "results/sparse_feature_comparison_v2"
+  ],
+  "assistance": "Assistant-produced reference experiments at the user's request, not independently authored student submissions.",
+  "audit": {
+    "counts": {
+      "test": {
+        "failures": 423,
+        "groups": 40,
+        "rows": 640,
+        "successes": 217
+      },
+      "train": {
+        "failures": 1451,
+        "groups": 160,
+        "rows": 2560,
+        "successes": 1109
+      },
+      "validation": {
+        "failures": 397,
+        "groups": 40,
+        "rows": 640,
+        "successes": 243
+      }
+    },
+    "cv_folds": 3,
+    "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+    "historical_test_already_inspected": true,
+    "sha256": {
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+    }
+  },
+  "command": "/Users/shihuayu/Projects/intelligent-grasping-course-project/.venv/bin/python3 run_sparse_comparison.py --output results/sparse_feature_comparison_v2",
+  "cwd": "/Users/shihuayu/Projects/intelligent-grasping-course-project",
+  "hardware": {
+    "logical_cpus": 15,
+    "machine": "arm64",
+    "platform": "macOS-26.6-arm64-arm-64bit"
+  },
+  "plan_path": "/Users/shihuayu/Projects/intelligent-grasping-course-project/protocols/sparse_rf_exploration_v2.json",
+  "plan_sha256": {
+    "model_training_v1": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+    "sparse_rf_exploration_v2": "3cc99c91cde7e355d19efdbab12f4cebc483084e6e1773eb0a0ef77d1b3cf627"
+  },
+  "routes": [
+    {
+      "fixed_parameters": {
+        "class_weight": null,
+        "fit_intercept": true,
+        "l1_ratio": 0.0,
+        "max_iter": 5000,
+        "random_state": 5644,
+        "solver": "lbfgs",
+        "tol": 1e-08
+      },
+      "kind": "full_logistic",
+      "model_id": "logistic_full_v2",
+      "parameter_grid": {
+        "C": [
+          0.0001,
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          30.0
+        ]
+      },
+      "parameter_grid_source": "base logistic route; all 12 C candidates",
+      "raw_features": "all 11 base-plan inputs",
+      "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+    },
+    {
+      "acceptance": "all three inner folds nonzero; maximum raw count across inner folds < 11; mean inner-CV log loss <= contemporaneous full-model minimum + 0.01",
+      "fixed_parameters": {
+        "class_weight": null,
+        "fit_intercept": true,
+        "l1_ratio": 0.0,
+        "max_iter": 5000,
+        "random_state": 5644,
+        "solver": "lbfgs",
+        "tol": 1e-08
+      },
+      "fixed_parameters_source": "base lasso_logistic route, including strict 1e-8 coefficient screening",
+      "kind": "lasso_logistic",
+      "model_id": "lasso_sparse_v2",
+      "no_acceptable_candidate": "explicitly report no acceptable sparse candidate; never fall back to all features, relax tolerance, drop a fold or fabricate a model",
+      "parameter_grid": {
+        "C": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "alpha": [
+          0.01,
+          0.02,
+          0.05,
+          0.1
+        ]
+      },
+      "raw_feature_count": "count distinct raw names represented by selected encoded columns; any retained target dummy counts target once",
+      "refit": "refit chosen full encoding/scaling/LASSO/Logistic pipeline on current fitting rows; record actual final raw/encoded counts, which may differ from inner folds",
+      "selection": "among acceptable candidates minimize maximum inner-fold raw count, then mean inner-CV log loss, then candidate index",
+      "selector": {
+        "coefficient_threshold": 1e-08,
+        "estimator": "sklearn.linear_model.Lasso",
+        "fixed_parameters": {
+          "fit_intercept": true,
+          "max_iter": 20000,
+          "random_state": 5644,
+          "selection": "cyclic",
+          "tol": 1e-06
+        },
+        "retain_rule": "absolute coefficient strictly greater than coefficient_threshold; exclude the intercept"
+      }
+    },
+    {
+      "fixed_parameters": {
+        "class_weight": null,
+        "fit_intercept": true,
+        "l1_ratio": 0.0,
+        "max_iter": 5000,
+        "random_state": 5644,
+        "solver": "lbfgs",
+        "tol": 1e-08
+      },
+      "kind": "subset_logistic",
+      "model_id": "logistic_speed_only_v2",
+      "parameter_grid": {
+        "C": [
+          0.0001,
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          30.0
+        ]
+      },
+      "parameter_grid_source": "base logistic route; all 12 C candidates",
+      "raw_features": [
+        "descent_speed_m_s"
+      ],
+      "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+    },
+    {
+      "fixed_parameters": {
+        "class_weight": null,
+        "fit_intercept": true,
+        "l1_ratio": 0.0,
+        "max_iter": 5000,
+        "random_state": 5644,
+        "solver": "lbfgs",
+        "tol": 1e-08
+      },
+      "kind": "subset_logistic",
+      "model_id": "logistic_object_only_v2",
+      "parameter_grid": {
+        "C": [
+          0.0001,
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          30.0
+        ]
+      },
+      "parameter_grid_source": "base logistic route; all 12 C candidates",
+      "raw_features": [
+        "target",
+        "scale",
+        "mass_kg",
+        "sliding_friction"
+      ],
+      "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+    }
+  ],
+  "search_jobs": 1,
+  "source_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+  "source_sha256": {
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "evaluation_submission.py": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+    "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+    "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "run_sparse_comparison.py": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+    "sparse_features.py": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16",
+    "train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "threadpools": [
+    {
+      "filepath": "/Users/shihuayu/Projects/intelligent-grasping-course-project/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "python": "3.12.12",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

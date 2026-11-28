@@ -1,0 +1,1582 @@
+{
+  "audit": {
+    "counts": {
+      "test": {
+        "failures": 423,
+        "groups": 40,
+        "rows": 640,
+        "successes": 217
+      },
+      "train": {
+        "failures": 1451,
+        "groups": 160,
+        "rows": 2560,
+        "successes": 1109
+      },
+      "validation": {
+        "failures": 397,
+        "groups": 40,
+        "rows": 640,
+        "successes": 243
+      }
+    },
+    "cv_folds": 3,
+    "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+    "historical_test_already_inspected": true,
+    "sha256": {
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+    }
+  },
+  "code_sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+  "cv_results": [
+    {
+      "candidate_index": 0,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.00282941700424999,
+          "fold": 0,
+          "log_loss": 0.6837859073566958,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.002302815449471509
+            },
+            "logistic_intercept": -0.2655689165797404,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0025187080027535558,
+          "fold": 1,
+          "log_loss": 0.6853937208623585,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.00022243459960865662
+            },
+            "logistic_intercept": -0.27746747582598635,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.00243854196742177,
+          "fold": 2,
+          "log_loss": 0.6834938373805128,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0012432288277971625
+            },
+            "logistic_intercept": -0.26330327815539334,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6842244885331891,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.0001
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 1,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0024996669963002205,
+          "fold": 0,
+          "log_loss": 0.6838113338991286,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0063923396373719325
+            },
+            "logistic_intercept": -0.2655712458594047,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0026635000249370933,
+          "fold": 1,
+          "log_loss": 0.6853856614913,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0006175351733231382
+            },
+            "logistic_intercept": -0.27746749965203343,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002759041963145137,
+          "fold": 2,
+          "log_loss": 0.6834778215805415,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.003453325175721571
+            },
+            "logistic_intercept": -0.2633039564064481,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6842249389903233,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.0003
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 2,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0024577080039307475,
+          "fold": 0,
+          "log_loss": 0.6838948219522177,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.016889670204264774
+            },
+            "logistic_intercept": -0.26558717101125673,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0026371669955551624,
+          "fold": 1,
+          "log_loss": 0.6853651379406069,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0016323315540786453
+            },
+            "logistic_intercept": -0.277467659127417,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002481709001585841,
+          "fold": 2,
+          "log_loss": 0.6834422924557843,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.009140070963664591
+            },
+            "logistic_intercept": -0.2633086097044587,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.684234084116203,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.001
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 3,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.00235370802693069,
+          "fold": 0,
+          "log_loss": 0.6840586846843064,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.031812993524612296
+            },
+            "logistic_intercept": -0.26563387656365095,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0023851669393479824,
+          "fold": 1,
+          "log_loss": 0.6853363595115214,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0030769736411546964
+            },
+            "logistic_intercept": -0.27746812991343833,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0023937500081956387,
+          "fold": 2,
+          "log_loss": 0.6834057503264769,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.017259513614959386
+            },
+            "logistic_intercept": -0.26332242721682647,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6842669315074349,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.003
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 4,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0025412080576643348,
+          "fold": 0,
+          "log_loss": 0.6842644702169751,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.04604912683074777
+            },
+            "logistic_intercept": -0.2657040283284236,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002279625041410327,
+          "fold": 1,
+          "log_loss": 0.6853093361770798,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.004457679303725594
+            },
+            "logistic_intercept": -0.27746884586962844,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0023062920663505793,
+          "fold": 2,
+          "log_loss": 0.6833863900015409,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.025044076849499462
+            },
+            "logistic_intercept": -0.2633434382759754,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843200654651986,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.01
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 5,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0022414580453187227,
+          "fold": 0,
+          "log_loss": 0.6843789150055025,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.05279817439358848
+            },
+            "logistic_intercept": -0.2657457721193654,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0025120829232037067,
+          "fold": 1,
+          "log_loss": 0.6852966721478586,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0051131476020502414
+            },
+            "logistic_intercept": -0.277469299647787,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0026024170219898224,
+          "fold": 2,
+          "log_loss": 0.6833825676481605,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.02874779061449457
+            },
+            "logistic_intercept": -0.2633561081289758,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843527182671738,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.03
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 6,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0028704999713227153,
+          "fold": 0,
+          "log_loss": 0.6844305899989788,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.055652755305811034
+            },
+            "logistic_intercept": -0.2657650393035601,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0026269579539075494,
+          "fold": 1,
+          "log_loss": 0.6852913431641853,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.005390608760584726
+            },
+            "logistic_intercept": -0.2774694745990551,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0026789160910993814,
+          "fold": 2,
+          "log_loss": 0.6833819964408789,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.030316824856055313
+            },
+            "logistic_intercept": -0.2633619732142164,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.684367976534681,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.1
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 7,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0024126250064000487,
+          "fold": 0,
+          "log_loss": 0.6844467845702826,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.05652591540222498
+            },
+            "logistic_intercept": -0.26577112029794614,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0023339580511674285,
+          "fold": 1,
+          "log_loss": 0.6852897164948494,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.00547550129663731
+            },
+            "logistic_intercept": -0.27746953014888515,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0024438329273834825,
+          "fold": 2,
+          "log_loss": 0.6833819463073679,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0307970624651427
+            },
+            "logistic_intercept": -0.26336382502713274,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843728157908333,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.3
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 8,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0026598330587148666,
+          "fold": 0,
+          "log_loss": 0.6844526174883233,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.056838028948080085
+            },
+            "logistic_intercept": -0.2657733155747567,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0023659580620005727,
+          "fold": 1,
+          "log_loss": 0.6852891356449389,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.005505838141664985
+            },
+            "logistic_intercept": -0.2774695531129104,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002253832994028926,
+          "fold": 2,
+          "log_loss": 0.6833819426281393,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.030968790334283073
+            },
+            "logistic_intercept": -0.2633644793714382,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843745652538006,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 1.0
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 9,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0022682499838992953,
+          "fold": 0,
+          "log_loss": 0.6844543001843988,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.05692783795183935
+            },
+            "logistic_intercept": -0.26577394944205174,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0022022079210728407,
+          "fold": 1,
+          "log_loss": 0.6852889685468083,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.005514567611917955
+            },
+            "logistic_intercept": -0.2774695597693047,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002311666961759329,
+          "fold": 2,
+          "log_loss": 0.68338194293101,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.031018190242285328
+            },
+            "logistic_intercept": -0.26336467356971666,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843750705540724,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 3.0
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 10,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0023236670531332493,
+          "fold": 0,
+          "log_loss": 0.6844548908401261,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.05695933815677688
+            },
+            "logistic_intercept": -0.265774171997202,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002767415950074792,
+          "fold": 1,
+          "log_loss": 0.6852889099427265,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.005517629416123589
+            },
+            "logistic_intercept": -0.27746956211121304,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.002755999914370477,
+          "fold": 2,
+          "log_loss": 0.6833819431836184,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.03103551755697703
+            },
+            "logistic_intercept": -0.2633647417828555,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843752479888238,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 10.0
+      },
+      "stage": "final_train_cv"
+    },
+    {
+      "candidate_index": 11,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0032930830493569374,
+          "fold": 0,
+          "log_loss": 0.6844550597624388,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0569683446161809
+            },
+            "logistic_intercept": -0.2657742356513267,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0028733749641105533,
+          "fold": 1,
+          "log_loss": 0.6852888931873015,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.005518504835404378
+            },
+            "logistic_intercept": -0.27746956278157114,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0024923330638557673,
+          "fold": 2,
+          "log_loss": 0.6833819432698148,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.031040471777292283
+            },
+            "logistic_intercept": -0.2633647612966485,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6843752987398517,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 30.0
+      },
+      "stage": "final_train_cv"
+    }
+  ],
+  "features": {
+    "encoded_count": 1,
+    "encoded_names": [
+      "descent_speed_m_s"
+    ],
+    "logistic_coefficients": {
+      "descent_speed_m_s": 0.0018504608731912682
+    },
+    "logistic_intercept": -0.2687944885035921,
+    "raw_count": 1,
+    "raw_feature_selected_if_any_encoded_column_retained": true,
+    "selected_count": 1,
+    "selected_encoded_count": 1,
+    "selected_names": [
+      "descent_speed_m_s"
+    ],
+    "selected_raw_features": [
+      "descent_speed_m_s"
+    ]
+  },
+  "limitations": [
+    "Descriptive development evidence conditional on fitted, overlapping outer-fold predictions; not independent confirmation, retraining uncertainty, confirmatory noninferiority, or a guarantee of 95% coverage.",
+    "Assistant-produced reference experiments at the user's request, not independently authored student submissions.",
+    "Development validation only; historical test and private final never scored.",
+    "Main effects only; no interactions, new simulations, causal feature-importance claim or learning curves."
+  ],
+  "model_id": "logistic_speed_only_v2",
+  "producer_self_replay": {
+    "max_probability_absolute_difference": 0.0,
+    "model_sha256": "4379b97c0476e221bed16a5a5260d1e1b62bd04462dde1828288250e30f5849d",
+    "retained_raw_inputs_only_max_probability_difference": 0.0,
+    "rows": 640,
+    "scope": "Producer replay only, not independent training verification",
+    "tolerance": 1e-12
+  },
+  "protocol": {
+    "decision_threshold": 0.5,
+    "features": [
+      "target",
+      "scale",
+      "mass_kg",
+      "sliding_friction",
+      "x_m",
+      "y_m",
+      "yaw_rad",
+      "opening_m",
+      "closing_force_n",
+      "close_trigger_m",
+      "descent_speed_m_s"
+    ],
+    "fit_partition": "train",
+    "score_partition": "validation",
+    "seed": 5644,
+    "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index; final selection uses original frozen TRAIN folds only"
+  },
+  "refit": {
+    "fit_elapsed_s": 0.00227983295917511,
+    "producer_self_replay": {
+      "max_probability_absolute_difference": 0.0,
+      "model_sha256": "4379b97c0476e221bed16a5a5260d1e1b62bd04462dde1828288250e30f5849d",
+      "retained_raw_inputs_only_max_probability_difference": 0.0,
+      "rows": 640,
+      "scope": "Producer replay only, not independent training verification",
+      "tolerance": 1e-12
+    },
+    "selection": {
+      "encoded_count": 1,
+      "encoded_names": [
+        "descent_speed_m_s"
+      ],
+      "logistic_coefficients": {
+        "descent_speed_m_s": 0.0018504608731912682
+      },
+      "logistic_intercept": -0.2687944885035921,
+      "raw_count": 1,
+      "raw_feature_selected_if_any_encoded_column_retained": true,
+      "selected_count": 1,
+      "selected_encoded_count": 1,
+      "selected_names": [
+        "descent_speed_m_s"
+      ],
+      "selected_raw_features": [
+        "descent_speed_m_s"
+      ]
+    },
+    "status": "completed",
+    "total_elapsed_s": 0.003974916995503008
+  },
+  "selection": {
+    "candidate": {
+      "candidate_index": 0,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.00282941700424999,
+          "fold": 0,
+          "log_loss": 0.6837859073566958,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.002302815449471509
+            },
+            "logistic_intercept": -0.2655689165797404,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0025187080027535558,
+          "fold": 1,
+          "log_loss": 0.6853937208623585,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.00022243459960865662
+            },
+            "logistic_intercept": -0.27746747582598635,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.00243854196742177,
+          "fold": 2,
+          "log_loss": 0.6834938373805128,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.0012432288277971625
+            },
+            "logistic_intercept": -0.26330327815539334,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6842244885331891,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.0001
+      },
+      "stage": "final_train_cv"
+    },
+    "full_reference_minimum_mean_log_loss": 0.5148314666931875,
+    "status": "selected",
+    "tolerance_absolute": null
+  },
+  "status": "completed",
+  "training": {
+    "active_thread_limit": 1,
+    "argv": [
+      "run_sparse_comparison.py",
+      "--output",
+      "results/sparse_feature_comparison_v2"
+    ],
+    "assistance": "Assistant-produced reference experiments at the user's request, not independently authored student submissions.",
+    "audit": {
+      "counts": {
+        "test": {
+          "failures": 423,
+          "groups": 40,
+          "rows": 640,
+          "successes": 217
+        },
+        "train": {
+          "failures": 1451,
+          "groups": 160,
+          "rows": 2560,
+          "successes": 1109
+        },
+        "validation": {
+          "failures": 397,
+          "groups": 40,
+          "rows": 640,
+          "successes": 243
+        }
+      },
+      "cv_folds": 3,
+      "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+      "historical_test_already_inspected": true,
+      "sha256": {
+        "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+        "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+        "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+        "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+      }
+    },
+    "command": "/Users/shihuayu/Projects/intelligent-grasping-course-project/.venv/bin/python3 run_sparse_comparison.py --output results/sparse_feature_comparison_v2",
+    "cwd": "/Users/shihuayu/Projects/intelligent-grasping-course-project",
+    "hardware": {
+      "logical_cpus": 15,
+      "machine": "arm64",
+      "platform": "macOS-26.6-arm64-arm-64bit"
+    },
+    "plan_path": "/Users/shihuayu/Projects/intelligent-grasping-course-project/protocols/sparse_rf_exploration_v2.json",
+    "plan_sha256": {
+      "model_training_v1": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+      "sparse_rf_exploration_v2": "3cc99c91cde7e355d19efdbab12f4cebc483084e6e1773eb0a0ef77d1b3cf627"
+    },
+    "routes": [
+      {
+        "fixed_parameters": {
+          "class_weight": null,
+          "fit_intercept": true,
+          "l1_ratio": 0.0,
+          "max_iter": 5000,
+          "random_state": 5644,
+          "solver": "lbfgs",
+          "tol": 1e-08
+        },
+        "kind": "full_logistic",
+        "model_id": "logistic_full_v2",
+        "parameter_grid": {
+          "C": [
+            0.0001,
+            0.0003,
+            0.001,
+            0.003,
+            0.01,
+            0.03,
+            0.1,
+            0.3,
+            1.0,
+            3.0,
+            10.0,
+            30.0
+          ]
+        },
+        "parameter_grid_source": "base logistic route; all 12 C candidates",
+        "raw_features": "all 11 base-plan inputs",
+        "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+      },
+      {
+        "acceptance": "all three inner folds nonzero; maximum raw count across inner folds < 11; mean inner-CV log loss <= contemporaneous full-model minimum + 0.01",
+        "fixed_parameters": {
+          "class_weight": null,
+          "fit_intercept": true,
+          "l1_ratio": 0.0,
+          "max_iter": 5000,
+          "random_state": 5644,
+          "solver": "lbfgs",
+          "tol": 1e-08
+        },
+        "fixed_parameters_source": "base lasso_logistic route, including strict 1e-8 coefficient screening",
+        "kind": "lasso_logistic",
+        "model_id": "lasso_sparse_v2",
+        "no_acceptable_candidate": "explicitly report no acceptable sparse candidate; never fall back to all features, relax tolerance, drop a fold or fabricate a model",
+        "parameter_grid": {
+          "C": [
+            0.1,
+            1.0,
+            10.0
+          ],
+          "alpha": [
+            0.01,
+            0.02,
+            0.05,
+            0.1
+          ]
+        },
+        "raw_feature_count": "count distinct raw names represented by selected encoded columns; any retained target dummy counts target once",
+        "refit": "refit chosen full encoding/scaling/LASSO/Logistic pipeline on current fitting rows; record actual final raw/encoded counts, which may differ from inner folds",
+        "selection": "among acceptable candidates minimize maximum inner-fold raw count, then mean inner-CV log loss, then candidate index",
+        "selector": {
+          "coefficient_threshold": 1e-08,
+          "estimator": "sklearn.linear_model.Lasso",
+          "fixed_parameters": {
+            "fit_intercept": true,
+            "max_iter": 20000,
+            "random_state": 5644,
+            "selection": "cyclic",
+            "tol": 1e-06
+          },
+          "retain_rule": "absolute coefficient strictly greater than coefficient_threshold; exclude the intercept"
+        }
+      },
+      {
+        "fixed_parameters": {
+          "class_weight": null,
+          "fit_intercept": true,
+          "l1_ratio": 0.0,
+          "max_iter": 5000,
+          "random_state": 5644,
+          "solver": "lbfgs",
+          "tol": 1e-08
+        },
+        "kind": "subset_logistic",
+        "model_id": "logistic_speed_only_v2",
+        "parameter_grid": {
+          "C": [
+            0.0001,
+            0.0003,
+            0.001,
+            0.003,
+            0.01,
+            0.03,
+            0.1,
+            0.3,
+            1.0,
+            3.0,
+            10.0,
+            30.0
+          ]
+        },
+        "parameter_grid_source": "base logistic route; all 12 C candidates",
+        "raw_features": [
+          "descent_speed_m_s"
+        ],
+        "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+      },
+      {
+        "fixed_parameters": {
+          "class_weight": null,
+          "fit_intercept": true,
+          "l1_ratio": 0.0,
+          "max_iter": 5000,
+          "random_state": 5644,
+          "solver": "lbfgs",
+          "tol": 1e-08
+        },
+        "kind": "subset_logistic",
+        "model_id": "logistic_object_only_v2",
+        "parameter_grid": {
+          "C": [
+            0.0001,
+            0.0003,
+            0.001,
+            0.003,
+            0.01,
+            0.03,
+            0.1,
+            0.3,
+            1.0,
+            3.0,
+            10.0,
+            30.0
+          ]
+        },
+        "parameter_grid_source": "base logistic route; all 12 C candidates",
+        "raw_features": [
+          "target",
+          "scale",
+          "mass_kg",
+          "sliding_friction"
+        ],
+        "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+      }
+    ],
+    "search_jobs": 1,
+    "source_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+    "source_sha256": {
+      "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "evaluation_submission.py": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+      "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+      "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "run_sparse_comparison.py": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+      "sparse_features.py": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16",
+      "train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+      "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+    },
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "threadpools": [
+      {
+        "filepath": "/Users/shihuayu/Projects/intelligent-grasping-course-project/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libomp",
+        "user_api": "openmp",
+        "version": null
+      }
+    ],
+    "versions": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.0",
+      "python": "3.12.12",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "validation": {
+    "balanced_accuracy": 0.5,
+    "brier": 0.23839827013405332,
+    "confusion_matrix": [
+      [
+        397,
+        0
+      ],
+      [
+        243,
+        0
+      ]
+    ],
+    "confusion_matrix_labels": [
+      0,
+      1
+    ],
+    "failure_recall": 1.0,
+    "log_loss": 0.6698313239748621,
+    "roc_auc": 0.49067077152719474,
+    "undefined": {}
+  },
+  "validation_accuracy": 0.6203125,
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "python": "3.12.12",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

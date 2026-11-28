@@ -1,0 +1,1094 @@
+[
+  {
+    "candidate_index": 0,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0026274590054526925,
+        "fold": 0,
+        "log_loss": 0.7070827613709869,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0008279492434610273
+          },
+          "logistic_intercept": -0.3794896859356319,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002513958956114948,
+        "fold": 1,
+        "log_loss": 0.6787817473965794,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0005062167016565642
+          },
+          "logistic_intercept": -0.2013820707211077,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0020935419015586376,
+        "fold": 2,
+        "log_loss": 0.6794445932478792,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0011999401189997571
+          },
+          "logistic_intercept": -0.21205879483483564,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884363673384818,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.0001
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 1,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.00207474990747869,
+        "fold": 0,
+        "log_loss": 0.7070721835948091,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0023596834917848073
+          },
+          "logistic_intercept": -0.3794901322676184,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0022381669841706753,
+        "fold": 1,
+        "log_loss": 0.6787685404902926,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0014398966112837953
+          },
+          "logistic_intercept": -0.20138216132193246,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002509000012651086,
+        "fold": 2,
+        "log_loss": 0.6794442704295456,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0034133171701891695
+          },
+          "logistic_intercept": -0.21205933275634462,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884283315048824,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.0003
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 2,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.002092667040415108,
+        "fold": 0,
+        "log_loss": 0.7070453662546303,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.006694065957299723
+          },
+          "logistic_intercept": -0.3794938039850028,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.001979083986952901,
+        "fold": 1,
+        "log_loss": 0.6787325630024537,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.004062279307751765
+          },
+          "logistic_intercept": -0.2013828824163867,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.001915625063702464,
+        "fold": 2,
+        "log_loss": 0.6794501946648841,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.009630906404702957
+          },
+          "logistic_intercept": -0.21206356955395586,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.688409374640656,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.001
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 3,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0020035409834235907,
+        "fold": 0,
+        "log_loss": 0.7070102428713572,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.014085235514136915
+          },
+          "logistic_intercept": -0.3795080927504271,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002071124967187643,
+        "fold": 1,
+        "log_loss": 0.6786758155243734,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.008468892179214402
+          },
+          "logistic_intercept": -0.20138562766683993,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0019510830752551556,
+        "fold": 2,
+        "log_loss": 0.6794828627403579,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.020080977662097037
+          },
+          "logistic_intercept": -0.21207959648434943,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6883896403786962,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.003
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 4,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.001999708008952439,
+        "fold": 0,
+        "log_loss": 0.7069857515931077,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.022951825449692622
+          },
+          "logistic_intercept": -0.379538460297337,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0023374169832095504,
+        "fold": 1,
+        "log_loss": 0.6786150299807033,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.013651258320308595
+          },
+          "logistic_intercept": -0.20139130174533237,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.00219258398283273,
+        "fold": 2,
+        "log_loss": 0.6795577666200933,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.03237228568950549
+          },
+          "logistic_intercept": -0.21211226939494668,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6883861827313015,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.01
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 5,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0020944999996572733,
+        "fold": 0,
+        "log_loss": 0.7069804102248318,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.02798238179428873
+          },
+          "logistic_intercept": -0.3795620059841876,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.001984250033274293,
+        "fold": 1,
+        "log_loss": 0.6785839084508593,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.016543236726752945
+          },
+          "logistic_intercept": -0.2013955746721722,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0019489580299705267,
+        "fold": 2,
+        "log_loss": 0.6796167231867748,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.039231783004056504
+          },
+          "logistic_intercept": -0.21213687415618918,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.688393680620822,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.03
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 6,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0020203751046210527,
+        "fold": 0,
+        "log_loss": 0.7069800385537027,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.030306653890856548
+          },
+          "logistic_intercept": -0.3795744725405141,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002352625015191734,
+        "fold": 1,
+        "log_loss": 0.678570321981966,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.01786797941867269
+          },
+          "logistic_intercept": -0.2013978021586417,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0023608749033883214,
+        "fold": 2,
+        "log_loss": 0.6796478387546235,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0423740724173865
+          },
+          "logistic_intercept": -0.21214958745540635,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6883993997634308,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.1
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 7,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.002365124993957579,
+        "fold": 0,
+        "log_loss": 0.7069801944261811,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.031043314067579823
+          },
+          "logistic_intercept": -0.37957859851090453,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002052083029411733,
+        "fold": 1,
+        "log_loss": 0.6785661187380115,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.018286346411915105
+          },
+          "logistic_intercept": -0.20139853900717083,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0022444589994847775,
+        "fold": 2,
+        "log_loss": 0.6796582016519341,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0433664558708967
+          },
+          "logistic_intercept": -0.2121537966262958,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884015049387089,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.3
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 8,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0021016669925302267,
+        "fold": 0,
+        "log_loss": 0.7069802839911872,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.03130965056489843
+          },
+          "logistic_intercept": -0.37958012036299693,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0019766660407185555,
+        "fold": 1,
+        "log_loss": 0.6785646111219581,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.018437455737103356
+          },
+          "logistic_intercept": -0.20139880427158763,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002107999986037612,
+        "fold": 2,
+        "log_loss": 0.6796620076009321,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.043724860882090585
+          },
+          "logistic_intercept": -0.21215533785128837,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884023009046926,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 1.0
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 9,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0019898340106010437,
+        "fold": 0,
+        "log_loss": 0.7069803129187763,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.031386592429305596
+          },
+          "logistic_intercept": -0.37958056022514874,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0021363329142332077,
+        "fold": 1,
+        "log_loss": 0.6785641768249667,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.018481077174033213
+          },
+          "logistic_intercept": -0.20139888352816449,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0024074579123407602,
+        "fold": 2,
+        "log_loss": 0.6796631128342361,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.0438283524717675
+          },
+          "logistic_intercept": -0.21215578523345607,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884025341926597,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 3.0
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 10,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.002117333933711052,
+        "fold": 0,
+        "log_loss": 0.7069803234239695,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.03141361113269418
+          },
+          "logistic_intercept": -0.3795807149769244,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002387707936577499,
+        "fold": 1,
+        "log_loss": 0.6785640244408495,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.018496393588610046
+          },
+          "logistic_intercept": -0.20139891143113003,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002046625013463199,
+        "fold": 2,
+        "log_loss": 0.6796635026356393,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.043864726602501965
+          },
+          "logistic_intercept": -0.21215592515743034,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884026168334861,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 10.0
+    },
+    "stage": "outer_2"
+  },
+  {
+    "candidate_index": 11,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0020564169390127063,
+        "fold": 0,
+        "log_loss": 0.7069803264627599,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.031421339256342655
+          },
+          "logistic_intercept": -0.3795807592780769,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0020665000192821026,
+        "fold": 1,
+        "log_loss": 0.6785639808663061,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.01850077436691306
+          },
+          "logistic_intercept": -0.20139891942054444,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.002288915915414691,
+        "fold": 2,
+        "log_loss": 0.679663613862314,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.04387511864945074
+          },
+          "logistic_intercept": -0.21215597038157955,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6884026403971267,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 30.0
+    },
+    "stage": "outer_2"
+  }
+]

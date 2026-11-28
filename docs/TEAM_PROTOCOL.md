@@ -11,7 +11,7 @@ This is the common protocol for the current course foundation (steps 1–3), not
 | C | Random Forest | Develop and document a Random Forest route under the same inputs, folds, and metrics. |
 | D | XGBoost | Develop and document an XGBoost route under the same inputs, folds, and metrics. |
 
-The full-feature Logistic reference and an [executed LASSO-selector-plus-Logistic reference](MODEL_TRAINING_AND_DELIVERY.md#9-executed-lasso-route) are supplied. The LASSO implementation/run was assistant-produced at the user's request; it is not an independently authored student submission. Random Forest and XGBoost remain unexecuted here. Existing code/results are learning references subject to the instructor's actual reuse and AI-assistance rules.
+The full-feature Logistic reference, [original LASSO reference](MODEL_TRAINING_AND_DELIVERY.md#9-executed-lasso-route), and subsequent [nested sparse/full-feature Random Forest experiments](SPARSE_RF_EXPERIMENT.md#executed-results) are supplied. These implementations/runs were assistant-produced at the user's request, not independently authored student submissions. XGBoost remains unexecuted here. Existing code/results are learning references subject to the instructor's actual reuse and AI-assistance rules.
 
 ## Freeze the common experiment
 

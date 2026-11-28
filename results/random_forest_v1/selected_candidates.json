@@ -1,0 +1,374 @@
+{
+  "random_forest": {
+    "candidate_index": 8,
+    "folds": [
+      {
+        "accuracy": 0.7523584905660378,
+        "elapsed_fit_s": 0.19705308403354138,
+        "elapsed_predict_and_score_s": 0.014900124981068075,
+        "elapsed_s": 0.21195341704878956,
+        "features": {
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "feature_selection": "none; all 11 allowed raw inputs",
+          "raw_count": 11,
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "represented_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "scaling": "none"
+        },
+        "fold": 0,
+        "log_loss": 0.4985664829373033,
+        "status": "completed"
+      },
+      {
+        "accuracy": 0.7441037735849056,
+        "elapsed_fit_s": 0.2014145830180496,
+        "elapsed_predict_and_score_s": 0.015554333105683327,
+        "elapsed_s": 0.21696920797694474,
+        "features": {
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "feature_selection": "none; all 11 allowed raw inputs",
+          "raw_count": 11,
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "represented_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "scaling": "none"
+        },
+        "fold": 1,
+        "log_loss": 0.48588915891355555,
+        "status": "completed"
+      },
+      {
+        "accuracy": 0.8125,
+        "elapsed_fit_s": 0.19787062495015562,
+        "elapsed_predict_and_score_s": 0.015701874974183738,
+        "elapsed_s": 0.21357266698032618,
+        "features": {
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "feature_selection": "none; all 11 allowed raw inputs",
+          "raw_count": 11,
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "represented_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "scaling": "none"
+        },
+        "fold": 2,
+        "log_loss": 0.45605391155918157,
+        "status": "completed"
+      }
+    ],
+    "mean_cv_accuracy": 0.7696540880503145,
+    "mean_cv_log_loss": 0.48016985113668015,
+    "parameters": {
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    }
+  },
+  "random_forest_accuracy": {
+    "candidate_index": 8,
+    "folds": [
+      {
+        "accuracy": 0.7523584905660378,
+        "elapsed_fit_s": 0.19705308403354138,
+        "elapsed_predict_and_score_s": 0.014900124981068075,
+        "elapsed_s": 0.21195341704878956,
+        "features": {
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "feature_selection": "none; all 11 allowed raw inputs",
+          "raw_count": 11,
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "represented_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "scaling": "none"
+        },
+        "fold": 0,
+        "log_loss": 0.4985664829373033,
+        "status": "completed"
+      },
+      {
+        "accuracy": 0.7441037735849056,
+        "elapsed_fit_s": 0.2014145830180496,
+        "elapsed_predict_and_score_s": 0.015554333105683327,
+        "elapsed_s": 0.21696920797694474,
+        "features": {
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "feature_selection": "none; all 11 allowed raw inputs",
+          "raw_count": 11,
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "represented_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "scaling": "none"
+        },
+        "fold": 1,
+        "log_loss": 0.48588915891355555,
+        "status": "completed"
+      },
+      {
+        "accuracy": 0.8125,
+        "elapsed_fit_s": 0.19787062495015562,
+        "elapsed_predict_and_score_s": 0.015701874974183738,
+        "elapsed_s": 0.21357266698032618,
+        "features": {
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "feature_selection": "none; all 11 allowed raw inputs",
+          "raw_count": 11,
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "represented_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "scaling": "none"
+        },
+        "fold": 2,
+        "log_loss": 0.45605391155918157,
+        "status": "completed"
+      }
+    ],
+    "mean_cv_accuracy": 0.7696540880503145,
+    "mean_cv_log_loss": 0.48016985113668015,
+    "parameters": {
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    }
+  }
+}

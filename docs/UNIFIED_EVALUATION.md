@@ -150,7 +150,7 @@ The [actual trusted-reference replay record](../records/reference_prediction_rep
 
 ## Team next action
 
-Members B/C/D should develop and tune their assigned methods under the same frozen data/folds and shared training rules, then submit actual artifacts/reports/predictions. A can run one comparison over all submitted manifests without changing metric code. The original smoke contains the real full-feature Logistic and training-prior reference. A subsequent [real LASSO comparison](../results/lasso_validation_comparison_v1/summary.md) adds the assistant-produced LASSO-selector-plus-Logistic route; Random Forest and XGBoost results are not implied to exist.
+Members B/C/D should develop and tune their assigned methods under the same frozen data/folds and shared training rules, then submit actual artifacts/reports/predictions. A can run one comparison over all submitted manifests without changing metric code. The original smoke contains the real full-feature Logistic and training-prior reference. The original [LASSO comparison](../results/lasso_validation_comparison_v1/summary.md) and later [nested sparse/RF validation comparison](../results/sparse_rf_validation_v2/summary.md) preserve additional assistant-produced references. Random Forest is now executed; XGBoost results are not implied to exist. The actual method-specific development scope, selection rules and limits are documented in [the exploration guide](SPARSE_RF_EXPERIMENT.md).
 
 Start with the [training and delivery specification](MODEL_TRAINING_AND_DELIVERY.md), including its predeclared route budgets and A's acceptance gate. It distinguishes automatically checked submission fields from source/CV/environment evidence that still requires review.
 

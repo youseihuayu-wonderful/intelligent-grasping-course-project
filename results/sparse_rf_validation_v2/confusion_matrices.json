@@ -1,0 +1,142 @@
+{
+  "constant_train_prior": {
+    "matrix": [
+      [
+        397,
+        0
+      ],
+      [
+        243,
+        0
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "lasso_sparse_v2": {
+    "matrix": [
+      [
+        341,
+        56
+      ],
+      [
+        115,
+        128
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "logistic_full_v2": {
+    "matrix": [
+      [
+        346,
+        51
+      ],
+      [
+        110,
+        133
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "logistic_object_only_v2": {
+    "matrix": [
+      [
+        342,
+        55
+      ],
+      [
+        138,
+        105
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "logistic_speed_only_v2": {
+    "matrix": [
+      [
+        397,
+        0
+      ],
+      [
+        243,
+        0
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "random_forest": {
+    "matrix": [
+      [
+        346,
+        51
+      ],
+      [
+        70,
+        173
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "random_forest_accuracy": {
+    "matrix": [
+      [
+        346,
+        51
+      ],
+      [
+        70,
+        173
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  }
+}

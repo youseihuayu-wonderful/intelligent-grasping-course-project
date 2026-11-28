@@ -1,0 +1,33 @@
+{
+  "fit_elapsed_s": 0.00193425000179559,
+  "producer_self_replay": {
+    "max_probability_absolute_difference": 0.0,
+    "model_sha256": "4b84648e8920996482952675b3b6d61b1d395b4fe6fae44d79b665208b54f985",
+    "retained_raw_inputs_only_max_probability_difference": 0.0,
+    "rows": 848,
+    "scope": "Producer replay only, not independent training verification",
+    "tolerance": 1e-12
+  },
+  "selection": {
+    "encoded_count": 1,
+    "encoded_names": [
+      "descent_speed_m_s"
+    ],
+    "logistic_coefficients": {
+      "descent_speed_m_s": 0.00022243459960865662
+    },
+    "logistic_intercept": -0.27746747582598635,
+    "raw_count": 1,
+    "raw_feature_selected_if_any_encoded_column_retained": true,
+    "selected_count": 1,
+    "selected_encoded_count": 1,
+    "selected_names": [
+      "descent_speed_m_s"
+    ],
+    "selected_raw_features": [
+      "descent_speed_m_s"
+    ]
+  },
+  "status": "completed",
+  "total_elapsed_s": 0.0038247080519795418
+}

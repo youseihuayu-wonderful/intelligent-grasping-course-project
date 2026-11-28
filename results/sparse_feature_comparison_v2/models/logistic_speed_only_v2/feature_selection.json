@@ -1,0 +1,20 @@
+{
+  "encoded_count": 1,
+  "encoded_names": [
+    "descent_speed_m_s"
+  ],
+  "logistic_coefficients": {
+    "descent_speed_m_s": 0.0018504608731912682
+  },
+  "logistic_intercept": -0.2687944885035921,
+  "raw_count": 1,
+  "raw_feature_selected_if_any_encoded_column_retained": true,
+  "selected_count": 1,
+  "selected_encoded_count": 1,
+  "selected_names": [
+    "descent_speed_m_s"
+  ],
+  "selected_raw_features": [
+    "descent_speed_m_s"
+  ]
+}

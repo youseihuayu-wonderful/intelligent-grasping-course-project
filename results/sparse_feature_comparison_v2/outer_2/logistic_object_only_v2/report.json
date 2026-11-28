@@ -1,0 +1,229 @@
+{
+  "outer_fold": 2,
+  "refit": {
+    "fit_elapsed_s": 0.003919958020560443,
+    "producer_self_replay": {
+      "max_probability_absolute_difference": 0.0,
+      "model_sha256": "68698f139e3ad8fe71c593bb16b845c8bf2e3e00e3515f8bbd091f841f096ee8",
+      "retained_raw_inputs_only_max_probability_difference": 0.0,
+      "rows": 864,
+      "scope": "Producer replay only, not independent training verification",
+      "tolerance": 1e-12
+    },
+    "selection": {
+      "encoded_count": 8,
+      "encoded_names": [
+        "mass_kg",
+        "scale",
+        "sliding_friction",
+        "target=bottle",
+        "target=bowl",
+        "target=glass",
+        "target=pen",
+        "target=spoon"
+      ],
+      "logistic_coefficients": {
+        "mass_kg": -0.9932177651590577,
+        "scale": 0.12016930383354298,
+        "sliding_friction": 0.9498857856072329,
+        "target=bottle": 0.0844573030563955,
+        "target=bowl": 0.1913154694511294,
+        "target=glass": 0.20239924363644562,
+        "target=pen": -0.12584694224863047,
+        "target=spoon": -0.3710893314201318
+      },
+      "logistic_intercept": -0.35649863186205905,
+      "raw_count": 4,
+      "raw_feature_selected_if_any_encoded_column_retained": true,
+      "selected_count": 8,
+      "selected_encoded_count": 8,
+      "selected_names": [
+        "mass_kg",
+        "scale",
+        "sliding_friction",
+        "target=bottle",
+        "target=bowl",
+        "target=glass",
+        "target=pen",
+        "target=spoon"
+      ],
+      "selected_raw_features": [
+        "target",
+        "scale",
+        "mass_kg",
+        "sliding_friction"
+      ]
+    },
+    "status": "completed",
+    "total_elapsed_s": 0.00873829098418355
+  },
+  "selection": {
+    "candidate": {
+      "candidate_index": 6,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.0035489159636199474,
+          "fold": 0,
+          "log_loss": 0.5508440922550696,
+          "selection": {
+            "encoded_count": 8,
+            "encoded_names": [
+              "mass_kg",
+              "scale",
+              "sliding_friction",
+              "target=bottle",
+              "target=bowl",
+              "target=glass",
+              "target=pen",
+              "target=spoon"
+            ],
+            "logistic_coefficients": {
+              "mass_kg": -0.8632008467004996,
+              "scale": 0.09934616388909409,
+              "sliding_friction": 0.9187095617661744,
+              "target=bottle": -0.02174031806161471,
+              "target=bowl": 0.13051311555435058,
+              "target=glass": 0.11097022253503427,
+              "target=pen": -0.045193427946504584,
+              "target=spoon": -0.21627398323620947
+            },
+            "logistic_intercept": -0.4904542198912587,
+            "raw_count": 4,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 8,
+            "selected_encoded_count": 8,
+            "selected_names": [
+              "mass_kg",
+              "scale",
+              "sliding_friction",
+              "target=bottle",
+              "target=bowl",
+              "target=glass",
+              "target=pen",
+              "target=spoon"
+            ],
+            "selected_raw_features": [
+              "target",
+              "scale",
+              "mass_kg",
+              "sliding_friction"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.003639125032350421,
+          "fold": 1,
+          "log_loss": 0.561308681842088,
+          "selection": {
+            "encoded_count": 8,
+            "encoded_names": [
+              "mass_kg",
+              "scale",
+              "sliding_friction",
+              "target=bottle",
+              "target=bowl",
+              "target=glass",
+              "target=pen",
+              "target=spoon"
+            ],
+            "logistic_coefficients": {
+              "mass_kg": -1.0062211800776777,
+              "scale": 0.05491281457516702,
+              "sliding_friction": 0.9774592885477456,
+              "target=bottle": 0.14845911680591545,
+              "target=bowl": 0.17844336602474759,
+              "target=glass": 0.21504982727780086,
+              "target=pen": -0.13695839714608185,
+              "target=spoon": -0.44491232483578635
+            },
+            "logistic_intercept": -0.2847840788831908,
+            "raw_count": 4,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 8,
+            "selected_encoded_count": 8,
+            "selected_names": [
+              "mass_kg",
+              "scale",
+              "sliding_friction",
+              "target=bottle",
+              "target=bowl",
+              "target=glass",
+              "target=pen",
+              "target=spoon"
+            ],
+            "selected_raw_features": [
+              "target",
+              "scale",
+              "mass_kg",
+              "sliding_friction"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0034344999585300684,
+          "fold": 2,
+          "log_loss": 0.5342946944604012,
+          "selection": {
+            "encoded_count": 8,
+            "encoded_names": [
+              "mass_kg",
+              "scale",
+              "sliding_friction",
+              "target=bottle",
+              "target=bowl",
+              "target=glass",
+              "target=pen",
+              "target=spoon"
+            ],
+            "logistic_coefficients": {
+              "mass_kg": -0.9837449234185851,
+              "scale": 0.18804134441665252,
+              "sliding_friction": 0.896916863095216,
+              "target=bottle": 0.09350165100087886,
+              "target=bowl": 0.2261644867164151,
+              "target=glass": 0.25706948477324293,
+              "target=pen": -0.14813145810435668,
+              "target=spoon": -0.39291800067702737
+            },
+            "logistic_intercept": -0.2816263673160993,
+            "raw_count": 4,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 8,
+            "selected_encoded_count": 8,
+            "selected_names": [
+              "mass_kg",
+              "scale",
+              "sliding_friction",
+              "target=bottle",
+              "target=bowl",
+              "target=glass",
+              "target=pen",
+              "target=spoon"
+            ],
+            "selected_raw_features": [
+              "target",
+              "scale",
+              "mass_kg",
+              "sliding_friction"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 4,
+      "mean_cv_log_loss": 0.5488158228525196,
+      "model_id": "logistic_object_only_v2",
+      "parameters": {
+        "C": 0.1
+      },
+      "stage": "outer_2"
+    },
+    "full_reference_minimum_mean_log_loss": 0.5213742742417132,
+    "status": "selected",
+    "tolerance_absolute": null
+  },
+  "status": "completed"
+}

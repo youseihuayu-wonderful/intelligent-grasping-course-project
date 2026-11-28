@@ -1,0 +1,5636 @@
+[
+  {
+    "candidate_index": 0,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005872291978448629,
+        "fold": 0,
+        "log_loss": 0.6008710399218943,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.08131051334597753,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.032220318171901616,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.14651280610716289,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.032879149661853645,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.22433113712158229,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0021647482514449,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.010073022328577229,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04042712345679324,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.015592302673818819,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.036080574185396064,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 1.4286428728602985e-08,
+          "lasso_intercept": 0.42781690140844997,
+          "lasso_iterations": 12,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5405608060162806,
+            "closing_force_n": 0.23857690468102238,
+            "mass_kg": -0.9629212534825572,
+            "opening_m": 0.3023055343526658,
+            "sliding_friction": 1.3051171005045428,
+            "target=bowl": 0.06204545883379092,
+            "target=glass": -0.11562236570365744,
+            "target=spoon": -0.2875264573289767,
+            "x_m": 0.1378467332399232,
+            "y_m": -0.3216484329882551
+          },
+          "logistic_intercept": -0.4453033116951934,
+          "raw_count": 8,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 10,
+          "selected_encoded_count": 10,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=bowl",
+            "target=glass",
+            "target=spoon",
+            "x_m",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.006148832966573536,
+        "fold": 1,
+        "log_loss": 0.4777135921831882,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0862864237119274,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.019945231442433268,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.001903415475743064,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.15252155492324423,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.05922851005743493,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.026874192717815066,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.15734156094017215,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.004554543937665938,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.034714726430636875,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.11565350896596409,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.017092698945423056,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.032752925192638484,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.015069873341698105,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.082102639637722e-08,
+          "lasso_intercept": 0.5026408450704197,
+          "lasso_iterations": 28,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.48649005812746615,
+            "closing_force_n": 0.15199386012055296,
+            "descent_speed_m_s": 0.05653077360926791,
+            "mass_kg": -0.9318597973108967,
+            "opening_m": 0.34289878985012723,
+            "scale": 0.1825245998077563,
+            "sliding_friction": 0.8226425334635243,
+            "target=bottle": 0.0597052288461846,
+            "target=pen": -0.255839280919226,
+            "target=spoon": -0.6479740847992734,
+            "x_m": 0.16480783766763693,
+            "y_m": -0.2139582991365448,
+            "yaw_rad": -0.1023593545565927
+          },
+          "logistic_intercept": -0.01554412948612234,
+          "raw_count": 11,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 13,
+          "selected_encoded_count": 13,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005318750045262277,
+        "fold": 2,
+        "log_loss": 0.5749232876435281,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04848448253288833,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.024267522152190944,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.1346841861488181,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.020297454532171157,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.03242299705585904,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.1852200735086035,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04966135561509045,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0052414064791603925,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0030584857295786827,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 5.69033274820817e-09,
+          "lasso_intercept": 0.3637152777777746,
+          "lasso_iterations": 10,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.3218446968080473,
+            "closing_force_n": 0.18764448369934164,
+            "mass_kg": -0.924809468347328,
+            "opening_m": 0.20521915138540398,
+            "scale": 0.28354137255389844,
+            "sliding_friction": 1.0300538615253425,
+            "target=spoon": -0.31209256321475776,
+            "x_m": 0.019334908925920703,
+            "yaw_rad": -0.09753841244613995
+          },
+          "logistic_intercept": -0.8038590060668285,
+          "raw_count": 9,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 9,
+          "selected_encoded_count": 9,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=spoon",
+            "x_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 11,
+    "mean_cv_log_loss": 0.5511693065828701,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 0.1,
+      "alpha": 0.01
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 1,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005159457912668586,
+        "fold": 0,
+        "log_loss": 0.5954584711638913,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.07086846608046407,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.024010420661688618,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.13230587607151356,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.02481333746586703,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.21223779459937525,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.02251083816674701,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0010873346493689385,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.02097738525260787,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.513138282496763e-09,
+          "lasso_intercept": 0.4278169014084489,
+          "lasso_iterations": 8,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5350741463678305,
+            "closing_force_n": 0.23986981351474965,
+            "mass_kg": -0.9736117570189337,
+            "opening_m": 0.30520393957822173,
+            "sliding_friction": 1.3048132769788743,
+            "target=spoon": -0.28395763921193495,
+            "x_m": 0.12978169440160028,
+            "y_m": -0.308670598623263
+          },
+          "logistic_intercept": -0.440398144334077,
+          "raw_count": 8,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 8,
+          "selected_encoded_count": 8,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=spoon",
+            "x_m",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005498999962583184,
+        "fold": 1,
+        "log_loss": 0.47728743953349123,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.07550110725202289,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.01112845761401026,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.11505471213237523,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.05088414271562809,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.021856852142448358,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.1506475659135283,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0035720339734576366,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.08676054700089371,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.005603600720293761,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.028077990689427054,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.005287047201131235,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 2.7901636156442833e-08,
+          "lasso_intercept": 0.5026408450704196,
+          "lasso_iterations": 17,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.485376948070236,
+            "closing_force_n": 0.1497490053384931,
+            "mass_kg": -0.9293239982706354,
+            "opening_m": 0.3420765534638436,
+            "scale": 0.1901500532890751,
+            "sliding_friction": 0.8183991324927026,
+            "target=pen": -0.2757902277831629,
+            "target=spoon": -0.6648850646595585,
+            "x_m": 0.16606438937827833,
+            "y_m": -0.20451059346842548,
+            "yaw_rad": -0.10187825632534706
+          },
+          "logistic_intercept": -0.014118235585790744,
+          "raw_count": 10,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 11,
+          "selected_encoded_count": 11,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0053360420279204845,
+        "fold": 2,
+        "log_loss": 0.5739280574875973,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.03909976254787152,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.01616243593701811,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.12061270935082985,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.011072247256145659,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.021789029686616446,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.17542391462418222,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.034173194194954466,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.649577821523741e-09,
+          "lasso_intercept": 0.36371527777777496,
+          "lasso_iterations": 9,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.31852557052949343,
+            "closing_force_n": 0.18889472951358036,
+            "mass_kg": -0.912306110985288,
+            "opening_m": 0.21143730969350868,
+            "scale": 0.280971576730375,
+            "sliding_friction": 1.01902005210807,
+            "target=spoon": -0.3142667990872732
+          },
+          "logistic_intercept": -0.80343325601216,
+          "raw_count": 7,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 7,
+          "selected_encoded_count": 7,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=spoon"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 10,
+    "mean_cv_log_loss": 0.5488913227283266,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 0.1,
+      "alpha": 0.02
+    },
+    "sparse_acceptable": true,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 2,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005074957967735827,
+        "fold": 0,
+        "log_loss": 0.6215917798127327,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04007973800573514,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 2.100630885417955e-05,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.09433449845508572,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.17851932508070648,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 2.209237500294357e-09,
+          "lasso_intercept": 0.4278169014084498,
+          "lasso_iterations": 6,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5303435826922075,
+            "closing_force_n": 0.2390023313592539,
+            "mass_kg": -0.8323709454613766,
+            "sliding_friction": 1.224617864557695
+          },
+          "logistic_intercept": -0.40493271843383133,
+          "raw_count": 4,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 4,
+          "selected_encoded_count": 4,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005245083011686802,
+        "fold": 1,
+        "log_loss": 0.4737699857145103,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04317119532098373,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.06650934443212428,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.019835078059092008,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.11990913449256348,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0404228882279678,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.009303965170026796,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 1.5262600823247417e-09,
+          "lasso_intercept": 0.5026408450704213,
+          "lasso_iterations": 8,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.4849870439151837,
+            "mass_kg": -0.7002153843028364,
+            "opening_m": 0.3639673985233711,
+            "sliding_friction": 0.8826089900286345,
+            "target=spoon": -0.540452158932662,
+            "y_m": -0.24145313675452887
+          },
+          "logistic_intercept": 0.005594432099551354,
+          "raw_count": 6,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 6,
+          "selected_encoded_count": 6,
+          "selected_names": [
+            "close_trigger_m",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=spoon",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "y_m",
+            "opening_m",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0050836659502238035,
+        "fold": 2,
+        "log_loss": 0.608139311877136,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.00778197693259179,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.08165586887832027,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.14655829439497003,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 9.523791631870103e-11,
+          "lasso_intercept": 0.36371527777777624,
+          "lasso_iterations": 6,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.34775968629988574,
+            "mass_kg": -0.759977519810174,
+            "sliding_friction": 0.9784423877513531
+          },
+          "logistic_intercept": -0.7519108371773886,
+          "raw_count": 3,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 3,
+          "selected_encoded_count": 3,
+          "selected_names": [
+            "close_trigger_m",
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 6,
+    "mean_cv_log_loss": 0.5678336924681263,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 0.1,
+      "alpha": 0.05
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 3,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005308917025104165,
+        "fold": 0,
+        "log_loss": 0.6279232363239857,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04369808461527602,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.1228950202829997,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": -2.5019110414088035e-17,
+          "lasso_intercept": 0.4278169014084499,
+          "lasso_iterations": 3,
+          "logistic_coefficients": {
+            "mass_kg": -0.7647371419628415,
+            "sliding_friction": 1.0996792140001872
+          },
+          "logistic_intercept": -0.3912268233710429,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005182500113733113,
+        "fold": 1,
+        "log_loss": 0.46666826704698966,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0016740189339238642,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.06252791545457376,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 0.0,
+          "lasso_intercept": 0.5026408450704226,
+          "lasso_iterations": 3,
+          "logistic_coefficients": {
+            "mass_kg": -0.46337037354724603,
+            "sliding_friction": 0.6972844020776505
+          },
+          "logistic_intercept": 0.005613872771793715,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005202667089179158,
+        "fold": 2,
+        "log_loss": 0.6445780204740577,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.03749071003634562,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.10135068723369287,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.2038348111203855e-11,
+          "lasso_intercept": 0.3637152777777768,
+          "lasso_iterations": 5,
+          "logistic_coefficients": {
+            "mass_kg": -0.743958689387571,
+            "sliding_friction": 0.9176743218252656
+          },
+          "logistic_intercept": -0.7432486800452744,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 2,
+    "mean_cv_log_loss": 0.579723174615011,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 0.1,
+      "alpha": 0.1
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 4,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.00528437492903322,
+        "fold": 0,
+        "log_loss": 0.6167384808946758,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.08131051334597753,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.032220318171901616,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.14651280610716289,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.032879149661853645,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.22433113712158229,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0021647482514449,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.010073022328577229,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04042712345679324,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.015592302673818819,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.036080574185396064,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 1.4286428728602985e-08,
+          "lasso_intercept": 0.42781690140844997,
+          "lasso_iterations": 12,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.6191377252364182,
+            "closing_force_n": 0.2563740066813935,
+            "mass_kg": -1.1024007563818639,
+            "opening_m": 0.3420476996632397,
+            "sliding_friction": 1.4589091832903671,
+            "target=bowl": 0.059613002993759226,
+            "target=glass": -0.13132909565671616,
+            "target=spoon": -0.35068102806074564,
+            "x_m": 0.15408194322456567,
+            "y_m": -0.3672982500254457
+          },
+          "logistic_intercept": -0.47351138301216483,
+          "raw_count": 8,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 10,
+          "selected_encoded_count": 10,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=bowl",
+            "target=glass",
+            "target=spoon",
+            "x_m",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005829166038893163,
+        "fold": 1,
+        "log_loss": 0.47492495915346467,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0862864237119274,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.019945231442433268,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.001903415475743064,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.15252155492324423,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.05922851005743493,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.026874192717815066,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.15734156094017215,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.004554543937665938,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.034714726430636875,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.11565350896596409,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.017092698945423056,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.032752925192638484,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.015069873341698105,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.082102639637722e-08,
+          "lasso_intercept": 0.5026408450704197,
+          "lasso_iterations": 28,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5350901506626798,
+            "closing_force_n": 0.1635417925605604,
+            "descent_speed_m_s": 0.06337611860742852,
+            "mass_kg": -1.0965665449377195,
+            "opening_m": 0.37012193508635455,
+            "scale": 0.19106330197822263,
+            "sliding_friction": 0.897297893976137,
+            "target=bottle": 0.04984276517093231,
+            "target=pen": -0.35464172556948415,
+            "target=spoon": -0.7675900343233223,
+            "x_m": 0.18677819743602517,
+            "y_m": -0.21438165556188446,
+            "yaw_rad": -0.1016036980360921
+          },
+          "logistic_intercept": -0.022933706960912906,
+          "raw_count": 11,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 13,
+          "selected_encoded_count": 13,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005290833069011569,
+        "fold": 2,
+        "log_loss": 0.5760955068013252,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04848448253288833,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.024267522152190944,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.1346841861488181,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.020297454532171157,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.03242299705585904,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.1852200735086035,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04966135561509045,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0052414064791603925,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0030584857295786827,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 5.69033274820817e-09,
+          "lasso_intercept": 0.3637152777777746,
+          "lasso_iterations": 10,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.3572582400677748,
+            "closing_force_n": 0.19722258583337762,
+            "mass_kg": -1.0329054769809056,
+            "opening_m": 0.22688393129937137,
+            "scale": 0.3254514567006471,
+            "sliding_friction": 1.1167011267095692,
+            "target=spoon": -0.34845997920521365,
+            "x_m": 0.006274105421594378,
+            "yaw_rad": -0.12135502445587694
+          },
+          "logistic_intercept": -0.8458591656736067,
+          "raw_count": 9,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 9,
+          "selected_encoded_count": 9,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=spoon",
+            "x_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 11,
+    "mean_cv_log_loss": 0.5559196489498218,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 1.0,
+      "alpha": 0.01
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 5,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005298166070133448,
+        "fold": 0,
+        "log_loss": 0.6106626944200678,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.07086846608046407,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.024010420661688618,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.13230587607151356,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.02481333746586703,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.21223779459937525,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.02251083816674701,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0010873346493689385,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.02097738525260787,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.513138282496763e-09,
+          "lasso_intercept": 0.4278169014084489,
+          "lasso_iterations": 8,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.6126275067663429,
+            "closing_force_n": 0.25744133821218507,
+            "mass_kg": -1.1137032312754382,
+            "opening_m": 0.34575233586198567,
+            "sliding_friction": 1.4568659736853413,
+            "target=spoon": -0.3437101726997893,
+            "x_m": 0.14298507431670351,
+            "y_m": -0.3500762039845156
+          },
+          "logistic_intercept": -0.46750381744069913,
+          "raw_count": 8,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 8,
+          "selected_encoded_count": 8,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=spoon",
+            "x_m",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005218665930442512,
+        "fold": 1,
+        "log_loss": 0.47484125299984803,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.07550110725202289,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.01112845761401026,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.11505471213237523,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.05088414271562809,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.021856852142448358,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.1506475659135283,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0035720339734576366,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.08676054700089371,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.005603600720293761,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.028077990689427054,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.005287047201131235,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 2.7901636156442833e-08,
+          "lasso_intercept": 0.5026408450704196,
+          "lasso_iterations": 17,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5339141712952961,
+            "closing_force_n": 0.1610213918739166,
+            "mass_kg": -1.0961701075309187,
+            "opening_m": 0.36914310133072714,
+            "scale": 0.19818287343435645,
+            "sliding_friction": 0.8935936655564416,
+            "target=pen": -0.37318690099052476,
+            "target=spoon": -0.7829130520782291,
+            "x_m": 0.18765197320390065,
+            "y_m": -0.20584508788291356,
+            "yaw_rad": -0.10142549287471118
+          },
+          "logistic_intercept": -0.02179318946205761,
+          "raw_count": 10,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 11,
+          "selected_encoded_count": 11,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0051206250209361315,
+        "fold": 2,
+        "log_loss": 0.5729929612266969,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.03909976254787152,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.01616243593701811,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.12061270935082985,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.011072247256145659,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.021789029686616446,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.17542391462418222,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.034173194194954466,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.649577821523741e-09,
+          "lasso_intercept": 0.36371527777777496,
+          "lasso_iterations": 9,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.3527289133811894,
+            "closing_force_n": 0.1992096907470432,
+            "mass_kg": -1.0094614326501592,
+            "opening_m": 0.23459062346815257,
+            "scale": 0.31848095752093397,
+            "sliding_friction": 1.099428555561343,
+            "target=spoon": -0.35163913595845897
+          },
+          "logistic_intercept": -0.8429357018135855,
+          "raw_count": 7,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 7,
+          "selected_encoded_count": 7,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=spoon"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 10,
+    "mean_cv_log_loss": 0.5528323028822043,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 1.0,
+      "alpha": 0.02
+    },
+    "sparse_acceptable": true,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 6,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.006091582938097417,
+        "fold": 0,
+        "log_loss": 0.6343944050262582,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04007973800573514,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 2.100630885417955e-05,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.09433449845508572,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.17851932508070648,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 2.209237500294357e-09,
+          "lasso_intercept": 0.4278169014084498,
+          "lasso_iterations": 6,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5933862980579607,
+            "closing_force_n": 0.2548817011761349,
+            "mass_kg": -0.9194311653214317,
+            "sliding_friction": 1.3397377569670281
+          },
+          "logistic_intercept": -0.4207622271708342,
+          "raw_count": 4,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 4,
+          "selected_encoded_count": 4,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005450500058941543,
+        "fold": 1,
+        "log_loss": 0.46856396950807067,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04317119532098373,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.06650934443212428,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.019835078059092008,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.11990913449256348,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0404228882279678,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.009303965170026796,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 1.5262600823247417e-09,
+          "lasso_intercept": 0.5026408450704213,
+          "lasso_iterations": 8,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5277131970346735,
+            "mass_kg": -0.7708307171830647,
+            "opening_m": 0.3951353693888082,
+            "sliding_friction": 0.9547664595271718,
+            "target=spoon": -0.5938585764708023,
+            "y_m": -0.2530011353243552
+          },
+          "logistic_intercept": 0.004031290506204159,
+          "raw_count": 6,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 6,
+          "selected_encoded_count": 6,
+          "selected_names": [
+            "close_trigger_m",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=spoon",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "y_m",
+            "opening_m",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005488124908879399,
+        "fold": 2,
+        "log_loss": 0.6074184846561502,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.00778197693259179,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.08165586887832027,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.14655829439497003,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 9.523791631870103e-11,
+          "lasso_intercept": 0.36371527777777624,
+          "lasso_iterations": 6,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.3808678865879816,
+            "mass_kg": -0.8195335818330226,
+            "sliding_friction": 1.0414336645948747
+          },
+          "logistic_intercept": -0.7751296642521468,
+          "raw_count": 3,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 3,
+          "selected_encoded_count": 3,
+          "selected_names": [
+            "close_trigger_m",
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 6,
+    "mean_cv_log_loss": 0.5701256197301597,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 1.0,
+      "alpha": 0.05
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 7,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005446584080345929,
+        "fold": 0,
+        "log_loss": 0.6356722910730911,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04369808461527602,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.1228950202829997,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": -2.5019110414088035e-17,
+          "lasso_intercept": 0.4278169014084499,
+          "lasso_iterations": 3,
+          "logistic_coefficients": {
+            "mass_kg": -0.8246628710056739,
+            "sliding_friction": 1.1764936947653393
+          },
+          "logistic_intercept": -0.40262557807660604,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005298792035318911,
+        "fold": 1,
+        "log_loss": 0.4606464678918674,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0016740189339238642,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.06252791545457376,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 0.0,
+          "lasso_intercept": 0.5026408450704226,
+          "lasso_iterations": 3,
+          "logistic_coefficients": {
+            "mass_kg": -0.4874316171996399,
+            "sliding_friction": 0.7285728538125568
+          },
+          "logistic_intercept": 0.0049890983467615535,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005575707997195423,
+        "fold": 2,
+        "log_loss": 0.6461469210068204,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.03749071003634562,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.10135068723369287,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.2038348111203855e-11,
+          "lasso_intercept": 0.3637152777777768,
+          "lasso_iterations": 5,
+          "logistic_coefficients": {
+            "mass_kg": -0.7970959046474599,
+            "sliding_friction": 0.9678841686282538
+          },
+          "logistic_intercept": -0.7635796823389485,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 2,
+    "mean_cv_log_loss": 0.5808218933239263,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 1.0,
+      "alpha": 0.1
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 8,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0057550830533728,
+        "fold": 0,
+        "log_loss": 0.6190226125773844,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.08131051334597753,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.032220318171901616,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.14651280610716289,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.032879149661853645,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.22433113712158229,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0021647482514449,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.010073022328577229,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04042712345679324,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.015592302673818819,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.036080574185396064,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 1.4286428728602985e-08,
+          "lasso_intercept": 0.42781690140844997,
+          "lasso_iterations": 12,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.6292144361062522,
+            "closing_force_n": 0.2585688210781609,
+            "mass_kg": -1.120323163618652,
+            "opening_m": 0.34712231557795364,
+            "sliding_friction": 1.4784544751755109,
+            "target=bowl": 0.05927295753246539,
+            "target=glass": -0.13343006324592357,
+            "target=spoon": -0.3587945486186358,
+            "x_m": 0.1560958047395137,
+            "y_m": -0.37318400249548495
+          },
+          "logistic_intercept": -0.47713382597649273,
+          "raw_count": 8,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 10,
+          "selected_encoded_count": 10,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=bowl",
+            "target=glass",
+            "target=spoon",
+            "x_m",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005677166976965964,
+        "fold": 1,
+        "log_loss": 0.47485275919653147,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0862864237119274,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.019945231442433268,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.001903415475743064,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.15252155492324423,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.05922851005743493,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.026874192717815066,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.15734156094017215,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.004554543937665938,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.034714726430636875,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.11565350896596409,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.017092698945423056,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.032752925192638484,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.015069873341698105,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.082102639637722e-08,
+          "lasso_intercept": 0.5026408450704197,
+          "lasso_iterations": 28,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5411126981055537,
+            "closing_force_n": 0.16497748525984654,
+            "descent_speed_m_s": 0.0642093672757161,
+            "mass_kg": -1.118061436313749,
+            "opening_m": 0.3733891643884748,
+            "scale": 0.19221610732785127,
+            "sliding_friction": 0.9065330204472734,
+            "target=bottle": 0.0482050229166997,
+            "target=pen": -0.36791285349393166,
+            "target=spoon": -0.7832744235737539,
+            "x_m": 0.18966825788345826,
+            "y_m": -0.21414148123768753,
+            "yaw_rad": -0.10143592831882903
+          },
+          "logistic_intercept": -0.023879835762767077,
+          "raw_count": 11,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 13,
+          "selected_encoded_count": 13,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0058521670289337635,
+        "fold": 2,
+        "log_loss": 0.5764032867715723,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04848448253288833,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.024267522152190944,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.1346841861488181,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.020297454532171157,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.03242299705585904,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.1852200735086035,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04966135561509045,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0052414064791603925,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0030584857295786827,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 5.69033274820817e-09,
+          "lasso_intercept": 0.3637152777777746,
+          "lasso_iterations": 10,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.36149063573538504,
+            "closing_force_n": 0.19833113362698732,
+            "mass_kg": -1.0460867838208416,
+            "opening_m": 0.22947969859226136,
+            "scale": 0.3305489803374333,
+            "sliding_friction": 1.1270274040748656,
+            "target=spoon": -0.3528089809588933,
+            "x_m": 0.004622652851393985,
+            "yaw_rad": -0.12435305792665817
+          },
+          "logistic_intercept": -0.8510605871313505,
+          "raw_count": 9,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 9,
+          "selected_encoded_count": 9,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=spoon",
+            "x_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 11,
+    "mean_cv_log_loss": 0.556759552848496,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 10.0,
+      "alpha": 0.01
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 9,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0053283750312402844,
+        "fold": 0,
+        "log_loss": 0.6128363527092264,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.07086846608046407,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.024010420661688618,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.13230587607151356,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.02481333746586703,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.21223779459937525,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.02251083816674701,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0010873346493689385,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.02097738525260787,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.513138282496763e-09,
+          "lasso_intercept": 0.4278169014084489,
+          "lasso_iterations": 8,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.6225648808937537,
+            "closing_force_n": 0.2595951318839809,
+            "mass_kg": -1.1316536680655667,
+            "opening_m": 0.35094038132489247,
+            "sliding_friction": 1.4761271993515992,
+            "target=spoon": -0.3513352294561938,
+            "x_m": 0.14457362864069645,
+            "y_m": -0.35535990176634946
+          },
+          "logistic_intercept": -0.47096426998136753,
+          "raw_count": 8,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 8,
+          "selected_encoded_count": 8,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=spoon",
+            "x_m",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.006061624968424439,
+        "fold": 1,
+        "log_loss": 0.4747984085967525,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.07550110725202289,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.01112845761401026,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.11505471213237523,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.05088414271562809,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.021856852142448358,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.1506475659135283,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0035720339734576366,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.08676054700089371,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.005603600720293761,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.028077990689427054,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.005287047201131235,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": true
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 2.7901636156442833e-08,
+          "lasso_intercept": 0.5026408450704196,
+          "lasso_iterations": 17,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.53993930994012,
+            "closing_force_n": 0.16243281919672758,
+            "mass_kg": -1.1179131876312975,
+            "opening_m": 0.37239903820720527,
+            "scale": 0.1992227905255369,
+            "sliding_friction": 0.9029354975173923,
+            "target=pen": -0.38607337705712425,
+            "target=spoon": -0.7982055075068695,
+            "x_m": 0.19049312208552308,
+            "y_m": -0.2058170350218362,
+            "yaw_rad": -0.10128859871961819
+          },
+          "logistic_intercept": -0.02280005581271262,
+          "raw_count": 10,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 11,
+          "selected_encoded_count": 11,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005971290986053646,
+        "fold": 2,
+        "log_loss": 0.5729991064571122,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.03909976254787152,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.01616243593701811,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.12061270935082985,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.011072247256145659,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.021789029686616446,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.17542391462418222,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.034173194194954466,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.649577821523741e-09,
+          "lasso_intercept": 0.36371527777777496,
+          "lasso_iterations": 9,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.35678395504704563,
+            "closing_force_n": 0.20040399177021637,
+            "mass_kg": -1.0210685300237239,
+            "opening_m": 0.23736352019988852,
+            "scale": 0.3229537014566407,
+            "sliding_friction": 1.1088544812206578,
+            "target=spoon": -0.356074782083863
+          },
+          "logistic_intercept": -0.8477361232011814,
+          "raw_count": 7,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 7,
+          "selected_encoded_count": 7,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=spoon"
+          ],
+          "selected_raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 10,
+    "mean_cv_log_loss": 0.553544622587697,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 10.0,
+      "alpha": 0.02
+    },
+    "sparse_acceptable": true,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 10,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.006129749934189022,
+        "fold": 0,
+        "log_loss": 0.6360623060798736,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04007973800573514,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 2.100630885417955e-05,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.09433449845508572,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.17851932508070648,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 2.209237500294357e-09,
+          "lasso_intercept": 0.4278169014084498,
+          "lasso_iterations": 6,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.6010107450455541,
+            "closing_force_n": 0.2567585207542868,
+            "mass_kg": -0.9299466465476057,
+            "sliding_friction": 1.3535245132538936
+          },
+          "logistic_intercept": -0.42266510339201935,
+          "raw_count": 4,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 4,
+          "selected_encoded_count": 4,
+          "selected_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction",
+            "closing_force_n",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0057146670296788216,
+        "fold": 1,
+        "log_loss": 0.46805237638964825,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.04317119532098373,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.06650934443212428,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.019835078059092008,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.11990913449256348,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0404228882279678,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.009303965170026796,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 1.5262600823247417e-09,
+          "lasso_intercept": 0.5026408450704213,
+          "lasso_iterations": 8,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.5326740062442722,
+            "mass_kg": -0.7790912151719913,
+            "opening_m": 0.39875458896990773,
+            "sliding_friction": 0.9631365852501733,
+            "target=spoon": -0.6000654318744055,
+            "y_m": -0.2543134188854911
+          },
+          "logistic_intercept": 0.0038326966593943525,
+          "raw_count": 6,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 6,
+          "selected_encoded_count": 6,
+          "selected_names": [
+            "close_trigger_m",
+            "mass_kg",
+            "opening_m",
+            "sliding_friction",
+            "target=spoon",
+            "y_m"
+          ],
+          "selected_raw_features": [
+            "target",
+            "mass_kg",
+            "sliding_friction",
+            "y_m",
+            "opening_m",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.00537112494930625,
+        "fold": 2,
+        "log_loss": 0.6073961021333748,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.00778197693259179,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.08165586887832027,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.14655829439497003,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 9.523791631870103e-11,
+          "lasso_intercept": 0.36371527777777624,
+          "lasso_iterations": 6,
+          "logistic_coefficients": {
+            "close_trigger_m": -0.3846546479558428,
+            "mass_kg": -0.8263327623154163,
+            "sliding_friction": 1.048519169662731
+          },
+          "logistic_intercept": -0.7778035633710515,
+          "raw_count": 3,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 3,
+          "selected_encoded_count": 3,
+          "selected_names": [
+            "close_trigger_m",
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction",
+            "close_trigger_m"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 6,
+    "mean_cv_log_loss": 0.5705035948676321,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 10.0,
+      "alpha": 0.05
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  },
+  {
+    "candidate_index": 11,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.005174749996513128,
+        "fold": 0,
+        "log_loss": 0.6366171574423781,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.04369808461527602,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.1228950202829997,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": -2.5019110414088035e-17,
+          "lasso_intercept": 0.4278169014084499,
+          "lasso_iterations": 3,
+          "logistic_coefficients": {
+            "mass_kg": -0.8314885836498273,
+            "sliding_friction": 1.185195600611655
+          },
+          "logistic_intercept": -0.4039230882734096,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0058466249611228704,
+        "fold": 1,
+        "log_loss": 0.4600219167297388,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0016740189339238642,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.06252791545457376,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 0.0,
+          "lasso_intercept": 0.5026408450704226,
+          "lasso_iterations": 3,
+          "logistic_coefficients": {
+            "mass_kg": -0.49002628226445916,
+            "sliding_friction": 0.7319135189988106
+          },
+          "logistic_intercept": 0.004920451973361284,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.005552916903980076,
+        "fold": 2,
+        "log_loss": 0.6463659889260954,
+        "selection": {
+          "coefficients": [
+            {
+              "lasso_coefficient": -0.0,
+              "name": "close_trigger_m",
+              "raw_feature": "close_trigger_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "closing_force_n",
+              "raw_feature": "closing_force_n",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "descent_speed_m_s",
+              "raw_feature": "descent_speed_m_s",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.03749071003634562,
+              "name": "mass_kg",
+              "raw_feature": "mass_kg",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "opening_m",
+              "raw_feature": "opening_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "scale",
+              "raw_feature": "scale",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.10135068723369287,
+              "name": "sliding_friction",
+              "raw_feature": "sliding_friction",
+              "selected": true
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bottle",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=bowl",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=glass",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "target=pen",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "target=spoon",
+              "raw_feature": "target",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "x_m",
+              "raw_feature": "x_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": -0.0,
+              "name": "y_m",
+              "raw_feature": "y_m",
+              "selected": false
+            },
+            {
+              "lasso_coefficient": 0.0,
+              "name": "yaw_rad",
+              "raw_feature": "yaw_rad",
+              "selected": false
+            }
+          ],
+          "encoded_count": 15,
+          "encoded_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "lasso_dual_gap": 4.2038348111203855e-11,
+          "lasso_intercept": 0.3637152777777768,
+          "lasso_iterations": 5,
+          "logistic_coefficients": {
+            "mass_kg": -0.8030537916880705,
+            "sliding_friction": 0.9734050809791496
+          },
+          "logistic_intercept": -0.7658798619036441,
+          "raw_count": 2,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 2,
+          "selected_encoded_count": 2,
+          "selected_names": [
+            "mass_kg",
+            "sliding_friction"
+          ],
+          "selected_raw_features": [
+            "mass_kg",
+            "sliding_friction"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "full_reference_minimum_mean_log_loss": 0.5512175485894465,
+    "max_raw_count": 2,
+    "mean_cv_log_loss": 0.5810016876994042,
+    "model_id": "lasso_sparse_v2",
+    "parameters": {
+      "C": 10.0,
+      "alpha": 0.1
+    },
+    "sparse_acceptable": false,
+    "stage": "outer_1",
+    "tolerance_absolute": 0.01
+  }
+]

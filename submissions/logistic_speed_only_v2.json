@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "logistic_speed_only_v2",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/sparse_feature_comparison_v2/models/logistic_speed_only_v2/validation_predictions.csv",
+      "sha256": "0536f68b5dab98fe34bce5f7603235e16022fe5f676babaa760781181e72eb98"
+    },
+    "run_report": {
+      "path": "../results/sparse_feature_comparison_v2/models/logistic_speed_only_v2/report.json",
+      "sha256": "57aed887818ee6c1d9f21f09b4764ac2fb5ea79776aca2ac3f514ce0ab2844c9"
+    },
+    "training_code": {
+      "path": "../run_sparse_comparison.py",
+      "sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+    },
+    "model_artifact": {
+      "path": "../results/sparse_feature_comparison_v2/models/logistic_speed_only_v2/model.joblib",
+      "sha256": "4379b97c0476e221bed16a5a5260d1e1b62bd04462dde1828288250e30f5849d"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "lasso_sparse_v2",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/sparse_feature_comparison_v2/models/lasso_sparse_v2/validation_predictions.csv",
+      "sha256": "c0fad7ddc5945b8e002ce128a7bfc613fc4cd1d4725d130e273cd11c05ef461c"
+    },
+    "run_report": {
+      "path": "../results/sparse_feature_comparison_v2/models/lasso_sparse_v2/report.json",
+      "sha256": "e3d2900c375a2936b88191caddf42f3d5e981a52c1b2a48396f5a9767251ff43"
+    },
+    "training_code": {
+      "path": "../run_sparse_comparison.py",
+      "sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+    },
+    "model_artifact": {
+      "path": "../results/sparse_feature_comparison_v2/models/lasso_sparse_v2/model.joblib",
+      "sha256": "595a02584191b8481506a212a571565d28e18999e9792dc7adf31a2a3cd9c7bd"
+    }
+  }
+}

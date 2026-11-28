@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "logistic_full_v2",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/sparse_feature_comparison_v2/models/logistic_full_v2/validation_predictions.csv",
+      "sha256": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f"
+    },
+    "run_report": {
+      "path": "../results/sparse_feature_comparison_v2/models/logistic_full_v2/report.json",
+      "sha256": "272c28671bd4996274a3a48acdc8a7b9bc77984be46e1c57cc6f71335ee6e7d5"
+    },
+    "training_code": {
+      "path": "../run_sparse_comparison.py",
+      "sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+    },
+    "model_artifact": {
+      "path": "../results/sparse_feature_comparison_v2/models/logistic_full_v2/model.joblib",
+      "sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d"
+    }
+  }
+}

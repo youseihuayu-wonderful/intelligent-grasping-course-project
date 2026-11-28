@@ -1,0 +1,96 @@
+{
+  "candidate": {
+    "candidate_index": 4,
+    "eligible": true,
+    "folds": [
+      {
+        "elapsed_s": 0.0025464999489486217,
+        "fold": 0,
+        "log_loss": 0.687801839139412,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.06056669812402986
+          },
+          "logistic_intercept": -0.2874199472816141,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0026455000042915344,
+        "fold": 1,
+        "log_loss": 0.6940252415872676,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.036062468524264875
+          },
+          "logistic_intercept": -0.326925145122629,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      },
+      {
+        "elapsed_s": 0.0023351660929620266,
+        "fold": 2,
+        "log_loss": 0.6770480046623896,
+        "selection": {
+          "encoded_count": 1,
+          "encoded_names": [
+            "descent_speed_m_s"
+          ],
+          "logistic_coefficients": {
+            "descent_speed_m_s": 0.028783354279576897
+          },
+          "logistic_intercept": -0.18458679908024622,
+          "raw_count": 1,
+          "raw_feature_selected_if_any_encoded_column_retained": true,
+          "selected_count": 1,
+          "selected_encoded_count": 1,
+          "selected_names": [
+            "descent_speed_m_s"
+          ],
+          "selected_raw_features": [
+            "descent_speed_m_s"
+          ]
+        },
+        "status": "completed"
+      }
+    ],
+    "max_raw_count": 1,
+    "mean_cv_log_loss": 0.6862916951296897,
+    "model_id": "logistic_speed_only_v2",
+    "parameters": {
+      "C": 0.01
+    },
+    "stage": "outer_0"
+  },
+  "full_reference_minimum_mean_log_loss": 0.518934026644374,
+  "status": "selected",
+  "tolerance_absolute": null
+}

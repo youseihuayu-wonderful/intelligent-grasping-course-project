@@ -1,0 +1,133 @@
+{
+  "outer_fold": 2,
+  "refit": {
+    "fit_elapsed_s": 0.0020613339729607105,
+    "producer_self_replay": {
+      "max_probability_absolute_difference": 0.0,
+      "model_sha256": "198fe286450dc819fe67d8b01f3d9f4e30d8a318defec16afc00659052c18273",
+      "retained_raw_inputs_only_max_probability_difference": 0.0,
+      "rows": 864,
+      "scope": "Producer replay only, not independent training verification",
+      "tolerance": 1e-12
+    },
+    "selection": {
+      "encoded_count": 1,
+      "encoded_names": [
+        "descent_speed_m_s"
+      ],
+      "logistic_coefficients": {
+        "descent_speed_m_s": 0.025044076849499462
+      },
+      "logistic_intercept": -0.2633434382759754,
+      "raw_count": 1,
+      "raw_feature_selected_if_any_encoded_column_retained": true,
+      "selected_count": 1,
+      "selected_encoded_count": 1,
+      "selected_names": [
+        "descent_speed_m_s"
+      ],
+      "selected_raw_features": [
+        "descent_speed_m_s"
+      ]
+    },
+    "status": "completed",
+    "total_elapsed_s": 0.00458870898000896
+  },
+  "selection": {
+    "candidate": {
+      "candidate_index": 4,
+      "eligible": true,
+      "folds": [
+        {
+          "elapsed_s": 0.001999708008952439,
+          "fold": 0,
+          "log_loss": 0.7069857515931077,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.022951825449692622
+            },
+            "logistic_intercept": -0.379538460297337,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.0023374169832095504,
+          "fold": 1,
+          "log_loss": 0.6786150299807033,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.013651258320308595
+            },
+            "logistic_intercept": -0.20139130174533237,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "elapsed_s": 0.00219258398283273,
+          "fold": 2,
+          "log_loss": 0.6795577666200933,
+          "selection": {
+            "encoded_count": 1,
+            "encoded_names": [
+              "descent_speed_m_s"
+            ],
+            "logistic_coefficients": {
+              "descent_speed_m_s": 0.03237228568950549
+            },
+            "logistic_intercept": -0.21211226939494668,
+            "raw_count": 1,
+            "raw_feature_selected_if_any_encoded_column_retained": true,
+            "selected_count": 1,
+            "selected_encoded_count": 1,
+            "selected_names": [
+              "descent_speed_m_s"
+            ],
+            "selected_raw_features": [
+              "descent_speed_m_s"
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "max_raw_count": 1,
+      "mean_cv_log_loss": 0.6883861827313015,
+      "model_id": "logistic_speed_only_v2",
+      "parameters": {
+        "C": 0.01
+      },
+      "stage": "outer_2"
+    },
+    "full_reference_minimum_mean_log_loss": 0.5213742742417132,
+    "status": "selected",
+    "tolerance_absolute": null
+  },
+  "status": "completed"
+}
