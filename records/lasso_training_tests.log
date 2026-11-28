@@ -1,0 +1,13 @@
+test_altered_search_plan_is_rejected_before_fitting (test_train_lasso.LassoTrainingTests.test_altered_search_plan_is_rejected_before_fitting) ... ok
+test_exact_tie_uses_predeclared_index_not_input_order_or_partial_score (test_train_lasso.LassoTrainingTests.test_exact_tie_uses_predeclared_index_not_input_order_or_partial_score) ... ok
+test_fold_local_vocabulary_and_scaling_do_not_learn_heldout_context (test_train_lasso.LassoTrainingTests.test_fold_local_vocabulary_and_scaling_do_not_learn_heldout_context) ... ok
+test_real_screening_keeps_signal_not_constant_and_predicts_both_classes (test_train_lasso.LassoTrainingTests.test_real_screening_keeps_signal_not_constant_and_predicts_both_classes) ... ok
+test_saved_pipeline_predicts_in_fresh_process_without_main_module_classes (test_train_lasso.LassoTrainingTests.test_saved_pipeline_predicts_in_fresh_process_without_main_module_classes) ... ok
+test_threshold_is_strict_and_zero_features_never_restore_all_inputs (test_train_lasso.LassoTrainingTests.test_threshold_is_strict_and_zero_features_never_restore_all_inputs) ... ok
+test_unexpected_fit_error_is_preserved_and_aborts_search (test_train_lasso.LassoTrainingTests.test_unexpected_fit_error_is_preserved_and_aborts_search) ... ok
+test_zero_feature_candidates_retain_all_fold_failures_without_partial_mean (test_train_lasso.LassoTrainingTests.test_zero_feature_candidates_retain_all_fold_failures_without_partial_mean) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.569s
+
+OK
