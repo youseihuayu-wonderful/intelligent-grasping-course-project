@@ -13,7 +13,7 @@ Predict the probability of **single-object grasp-and-hold success** from the sam
 
 B/C/D can work **in parallel now** on the CSV. They do not need a running simulator or the private final plan. A reviews run plans before searches and reviews the resulting evidence before accepting comparisons. Each member must understand and disclose reused code/AI assistance according to course rules.
 
-**Current implementation boundary:** only the existing Logistic Regression reference and the shared evaluator have been executed here. This specification supplies no trained LASSO, Random Forest or XGBoost, no fabricated predictions, and no new training CLI.
+**Current implementation boundary:** the full-feature Logistic reference, shared evaluator and [LASSO-selector-plus-Logistic route](#9-executed-lasso-route) have been executed. The LASSO route is an explicitly disclosed assistant-produced reference, not an independently authored student submission. Random Forest, XGBoost, supplemental feature experiments, learning curves and model-driven robot execution remain unexecuted here.
 
 ## 2. Freeze inputs before training
 
@@ -134,3 +134,37 @@ Only after that model-freeze gate should A consider the [independent final-test 
 ## 8. Specification verification record
 
 The [verification log](../records/model_training_spec_check.log) records frozen-data/CV consistency, deterministic grid cardinality/order, the available scikit-learn estimator parameter checks, local documentation links, and a real execution of the packaging/evaluation example with temporary outputs. These checks do not fit any new model or runtime-validate XGBoost. The latter remains D's explicitly assigned environment/training task, not a completed result.
+
+## 9. Executed LASSO route
+
+The actual [training summary](../results/lasso_logistic_v1/summary.md), [run report](../results/lasso_logistic_v1/report.json), [coefficients and fold selection frequencies](../results/lasso_logistic_v1/feature_selection.csv), [CV records](../results/lasso_logistic_v1/cv_results.json) and [fitted pipeline](../results/lasso_logistic_v1/model.joblib) are preserved. The source was committed before fitting; source/helper/lock/plan hashes, hardware, thread environment and actual timing are in `run_config.json`. All 12 candidates were eligible: 36 fold pipeline fits and one TRAIN refit.
+
+The chosen parameters are **alpha=0.0001 and C=0.1**. Encoding turns the 11 raw inputs into 15 columns; LASSO retains 14 columns and **all 11 raw inputs remain represented**. The omitted column is `target=bottle`, while the remaining family indicators and intercept still distinguish the reference family. This is not evidence that bottle grasps are irrelevant, that an entire original feature can be removed, or that the selected inputs are causally important. Correlated one-hot columns and the intercept make sparse representations nonunique.
+
+Selection frequencies describe the selected hyperparameters' three overlapping training folds, not independent stability repetitions. All ten numeric main effects survive all three folds in this run. No engineered interaction terms, supplemental ablations or learning curves were trained.
+
+The [unified comparison](../results/lasso_validation_comparison_v1/summary.md) scores the same 640 validation rows and includes the TRAIN-prior constant. LASSO+Logistic has nearly identical probabilistic performance to the old full-feature Logistic reference. Its candidate-minus-reference log-loss difference is +0.00016885, with descriptive 95% paired group-bootstrap bounds [-0.00029352, +0.00068692]. This does not establish improved predictive performance or equivalence. The old reference searched only three candidates; this LASSO search used twelve joint candidates, so it is not an equal-budget superiority experiment.
+
+Reproduce with **new output paths**, retaining numerical/convergence errors rather than suppressing them:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+uv run --locked python train_lasso.py --output results/lasso_logistic_local
+uv run --locked python evaluation_submission.py create \
+  --model-id lasso_logistic \
+  --predictions results/lasso_logistic_local/validation_predictions.csv \
+  --run-report results/lasso_logistic_local/report.json \
+  --training-code train_lasso.py \
+  --model-artifact results/lasso_logistic_local/model.joblib \
+  --output submissions/lasso_logistic_local.json
+uv run --locked python evaluate_models.py \
+  --submission submissions/logistic_baseline_v1.json \
+  --submission submissions/lasso_logistic_local.json \
+  --reference logistic \
+  --output results/lasso_comparison_local
+```
+
+Execution evidence: [eight boundary tests](../records/lasso_training_tests.log), [actual training stdout/stderr](../records/lasso_training_run.log), [strict submission creation](../records/lasso_submission_create.log), and [actual unified evaluation](../records/lasso_unified_evaluation.log). The trainer reloaded only its own newly created model artifact and reproduced every validation probability with maximum difference zero. This is a producer self-replay, not an independent training audit; the separate original-reference verifier remains restricted to its original trusted artifact.
+
+The frozen data, old reference, pilot and private final inputs were not modified. Validation remains development evidence. These results do not demonstrate faster robotic execution, completed supplemental experiments, or performance on the sealed final test. Team members must cite the assistant implementation/execution and follow the instructor's actual rules on use in their own work.

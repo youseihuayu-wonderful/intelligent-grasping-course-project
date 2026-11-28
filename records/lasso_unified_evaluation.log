@@ -1,0 +1,34 @@
+{
+  "status": "passed_validation_prediction_and_metric_checks",
+  "support": {
+    "rows": 640,
+    "groups": 40,
+    "failures_0": 397,
+    "successes_1": 243
+  },
+  "models": {
+    "constant_train_prior": {
+      "log_loss": 0.6698121072842929,
+      "brier": 0.23838882446289061,
+      "roc_auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "failure_recall": 1.0
+    },
+    "lasso_logistic": {
+      "log_loss": 0.4941780309964766,
+      "brier": 0.1635783377612221,
+      "roc_auc": 0.8379772159509077,
+      "balanced_accuracy": 0.7135460397425133,
+      "failure_recall": 0.871536523929471
+    },
+    "logistic": {
+      "log_loss": 0.49400918341243527,
+      "brier": 0.16358147344570706,
+      "roc_auc": 0.838225995376849,
+      "balanced_accuracy": 0.7094308134050646,
+      "failure_recall": 0.871536523929471
+    }
+  },
+  "bootstrap_resamples": 2000,
+  "output": "results/lasso_validation_comparison_v1"
+}

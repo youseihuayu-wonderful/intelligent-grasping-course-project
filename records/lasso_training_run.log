@@ -1,0 +1,52 @@
+{"candidate_index": 0, "parameters": {"C": 0.1, "alpha": 0.0001}, "eligible": true, "mean_cv_log_loss": 0.5152444230055558}
+{"candidate_index": 1, "parameters": {"C": 0.1, "alpha": 0.001}, "eligible": true, "mean_cv_log_loss": 0.5152444230055558}
+{"candidate_index": 2, "parameters": {"C": 0.1, "alpha": 0.01}, "eligible": true, "mean_cv_log_loss": 0.5195992880558319}
+{"candidate_index": 3, "parameters": {"C": 0.1, "alpha": 0.1}, "eligible": true, "mean_cv_log_loss": 0.5642619020070431}
+{"candidate_index": 4, "parameters": {"C": 1.0, "alpha": 0.0001}, "eligible": true, "mean_cv_log_loss": 0.5170410785755961}
+{"candidate_index": 5, "parameters": {"C": 1.0, "alpha": 0.001}, "eligible": true, "mean_cv_log_loss": 0.5170410785755961}
+{"candidate_index": 6, "parameters": {"C": 1.0, "alpha": 0.01}, "eligible": true, "mean_cv_log_loss": 0.5224436460418785}
+{"candidate_index": 7, "parameters": {"C": 1.0, "alpha": 0.1}, "eligible": true, "mean_cv_log_loss": 0.56497515786478}
+{"candidate_index": 8, "parameters": {"C": 10.0, "alpha": 0.0001}, "eligible": true, "mean_cv_log_loss": 0.5174116784020227}
+{"candidate_index": 9, "parameters": {"C": 10.0, "alpha": 0.001}, "eligible": true, "mean_cv_log_loss": 0.5174116784020227}
+{"candidate_index": 10, "parameters": {"C": 10.0, "alpha": 0.01}, "eligible": true, "mean_cv_log_loss": 0.5228981771049653}
+{"candidate_index": 11, "parameters": {"C": 10.0, "alpha": 0.1}, "eligible": true, "mean_cv_log_loss": 0.5650749748341224}
+{
+  "status": "completed",
+  "output": "results/lasso_logistic_v1",
+  "selection": {
+    "C": 0.1,
+    "alpha": 0.0001,
+    "candidate_index": 0,
+    "mean_cv_log_loss": 0.5152444230055558
+  },
+  "encoded_features_retained": 14,
+  "validation": {
+    "roc_auc": 0.8379772159509077,
+    "balanced_accuracy": 0.7135460397425133,
+    "failure_recall": 0.871536523929471,
+    "brier": 0.1635783377612221,
+    "log_loss": 0.4941780309964766,
+    "confusion_matrix": [
+      [
+        346,
+        51
+      ],
+      [
+        108,
+        135
+      ]
+    ],
+    "confusion_matrix_labels": [
+      0,
+      1
+    ],
+    "undefined": {}
+  },
+  "producer_self_replay": {
+    "model_sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a",
+    "validation_rows": 640,
+    "max_probability_absolute_difference": 0.0,
+    "tolerance": 1e-12,
+    "scope": "Producer replay, not an independent training audit"
+  }
+}

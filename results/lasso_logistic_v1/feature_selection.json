@@ -1,0 +1,188 @@
+{
+  "coefficients": [
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": -0.09793730642804326,
+      "logistic_coefficient": -0.5683094253486625,
+      "name": "close_trigger_m",
+      "raw_feature": "close_trigger_m",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.04300486541354051,
+      "logistic_coefficient": 0.24946261079019924,
+      "name": "closing_force_n",
+      "raw_feature": "closing_force_n",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.008451867289072343,
+      "logistic_coefficient": 0.046588589244402914,
+      "name": "descent_speed_m_s",
+      "raw_feature": "descent_speed_m_s",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": -0.18809772871962224,
+      "logistic_coefficient": -1.1132749820566439,
+      "name": "mass_kg",
+      "raw_feature": "mass_kg",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.04062623738229357,
+      "logistic_coefficient": 0.27499348535901214,
+      "name": "opening_m",
+      "raw_feature": "opening_m",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.02724287374809429,
+      "logistic_coefficient": 0.1667671887751001,
+      "name": "scale",
+      "raw_feature": "scale",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.20696845930995417,
+      "logistic_coefficient": 1.136293808006439,
+      "name": "sliding_friction",
+      "raw_feature": "sliding_friction",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 0.3333333333333333,
+      "lasso_coefficient": 0.0,
+      "logistic_coefficient": null,
+      "name": "target=bottle",
+      "raw_feature": "target",
+      "selected": false,
+      "selected_cv_folds": 1
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.016550693612618884,
+      "logistic_coefficient": 0.13113816446267906,
+      "name": "target=bowl",
+      "raw_feature": "target",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 0.6666666666666666,
+      "lasso_coefficient": 0.013109404646885474,
+      "logistic_coefficient": 0.1198570153312353,
+      "name": "target=glass",
+      "raw_feature": "target",
+      "selected": true,
+      "selected_cv_folds": 2
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": -0.04597830035653647,
+      "logistic_coefficient": -0.21945367260485854,
+      "name": "target=pen",
+      "raw_feature": "target",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": -0.10419259597063833,
+      "logistic_coefficient": -0.5268455805572453,
+      "name": "target=spoon",
+      "raw_feature": "target",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.01684878701914524,
+      "logistic_coefficient": 0.07968402711252129,
+      "name": "x_m",
+      "raw_feature": "x_m",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": 0.0010333475248062319,
+      "logistic_coefficient": -0.031060759224755555,
+      "name": "y_m",
+      "raw_feature": "y_m",
+      "selected": true,
+      "selected_cv_folds": 3
+    },
+    {
+      "cv_fold_selection_fraction": 1.0,
+      "lasso_coefficient": -0.034317117101816015,
+      "logistic_coefficient": -0.2045246225015259,
+      "name": "yaw_rad",
+      "raw_feature": "yaw_rad",
+      "selected": true,
+      "selected_cv_folds": 3
+    }
+  ],
+  "encoded_count": 15,
+  "lasso_dual_gap": 7.927306041599636e-08,
+  "lasso_intercept": 0.43320312500002073,
+  "lasso_iterations": 1207,
+  "raw_feature_selected_if_any_encoded_column_retained": true,
+  "raw_features": [
+    "target",
+    "scale",
+    "mass_kg",
+    "sliding_friction",
+    "x_m",
+    "y_m",
+    "yaw_rad",
+    "opening_m",
+    "closing_force_n",
+    "close_trigger_m",
+    "descent_speed_m_s"
+  ],
+  "selected_count": 14,
+  "selected_names": [
+    "close_trigger_m",
+    "closing_force_n",
+    "descent_speed_m_s",
+    "mass_kg",
+    "opening_m",
+    "scale",
+    "sliding_friction",
+    "target=bowl",
+    "target=glass",
+    "target=pen",
+    "target=spoon",
+    "x_m",
+    "y_m",
+    "yaw_rad"
+  ],
+  "selected_raw_features": [
+    "target",
+    "scale",
+    "mass_kg",
+    "sliding_friction",
+    "x_m",
+    "y_m",
+    "yaw_rad",
+    "opening_m",
+    "closing_force_n",
+    "close_trigger_m",
+    "descent_speed_m_s"
+  ],
+  "stability_scope": "Three overlapping training folds at the selected hyperparameters, not independent repeats or causal importance"
+}

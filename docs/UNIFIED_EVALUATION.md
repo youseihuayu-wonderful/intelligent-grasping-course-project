@@ -150,7 +150,7 @@ The [actual trusted-reference replay record](../records/reference_prediction_rep
 
 ## Team next action
 
-Members B/C/D should develop and tune their assigned methods under the same frozen data/folds and shared training rules, then submit actual artifacts/reports/predictions. A can run one comparison over all submitted manifests without changing metric code. The current smoke contains only the real Logistic Regression and training-prior reference; Random Forest, XGBoost and LASSO results are not implied to exist.
+Members B/C/D should develop and tune their assigned methods under the same frozen data/folds and shared training rules, then submit actual artifacts/reports/predictions. A can run one comparison over all submitted manifests without changing metric code. The original smoke contains the real full-feature Logistic and training-prior reference. A subsequent [real LASSO comparison](../results/lasso_validation_comparison_v1/summary.md) adds the assistant-produced LASSO-selector-plus-Logistic route; Random Forest and XGBoost results are not implied to exist.
 
 Start with the [training and delivery specification](MODEL_TRAINING_AND_DELIVERY.md), including its predeclared route budgets and A's acceptance gate. It distinguishes automatically checked submission fields from source/CV/environment evidence that still requires review.
 

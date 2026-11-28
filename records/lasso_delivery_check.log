@@ -1,0 +1,7 @@
+{
+  "status": "passed_local_documentation_links",
+  "files": 6,
+  "links": 70,
+  "new_model_training": false,
+  "scope": "Documentation delivery check only; actual training/evaluation evidence is preserved separately."
+}

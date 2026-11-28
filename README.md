@@ -1,6 +1,6 @@
 # Intelligent Grasping — Course Project
 
-A lightweight, reproducible machine-learning foundation for predicting whether a simulated Panda grasp will succeed. This repository supplies a frozen CSV, shared evaluation rules, and one Logistic Regression reference baseline. Training remains CSV-only; the recorded demonstration below links to the separate live simulation runtime.
+A lightweight, reproducible machine-learning foundation for predicting whether a simulated Panda grasp will succeed. This repository supplies a frozen CSV, shared evaluation rules, a full-feature Logistic Regression reference and an executed LASSO-selector-plus-Logistic route. Training remains CSV-only; the recorded demonstration below links to the separate live simulation runtime. Assistant-produced reference work is disclosed, not presented as independently authored student submissions.
 
 ## Simulation demo
 
@@ -13,6 +13,7 @@ The animation loops through the complete recorded Experiment 2 mission. It uses 
 ## Start here
 
 - **[Revised proposal and supplementary study plan — share with the team](docs/proposal/README.md)** — English I–VI proposal and explicit experiment additions; readable Markdown, reviewed PDF, editable Word and LaTeX. Planned work is distinguished from completed evidence.
+- **[Executed LASSO selection + Logistic Regression](results/lasso_logistic_v1/summary.md)** — real 12-candidate grouped CV, fitted model, all coefficients and validation predictions; [reproduce and interpret](docs/MODEL_TRAINING_AND_DELIVERY.md#9-executed-lasso-route), [shared comparison](results/lasso_validation_comparison_v1/summary.md). All 11 raw predictors remain represented; this is not a claim of useful raw-feature reduction.
 - **[Download all v1 data as one ZIP](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/refs/heads/main/grasp_dataset_v1.zip)** — complete CSV, fixed splits/CV, source metadata and feature/label documentation; no videos or model artifacts.
 - **[Download the raw v1 CSV](https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/main/data/v1/dataset.csv)** · [Browse the data](data/v1/dataset.csv) · [Frozen manifest](data/v1/manifest.json)
 - [Dataset, feature units, physical labels, and provenance](docs/DATASET.md)
@@ -78,7 +79,7 @@ Experiment 2 is fixed-controller engineering evidence, not a new classifier-trai
 
 1. Everyone validates the same frozen v1 package and reproduces the reference baseline before changing a method.
 2. Agree on one feature list, fold manifest, prediction schema, metrics, and tuning budget. Fit all preprocessing and any feature selection on the current training fold only.
-3. Proposed ownership: **A** data/shared evaluation; **B** Logistic Regression and fold-local LASSO selection; **C** Random Forest; **D** XGBoost. These are assignments, not claims that LASSO, Random Forest, or XGBoost have been implemented or run here.
+3. Proposed ownership: **A** data/shared evaluation; **B** Logistic Regression and fold-local LASSO selection; **C** Random Forest; **D** XGBoost. The executed Logistic and LASSO routes are disclosed references; Random Forest and XGBoost have not been trained in this checkout. Members must follow the course's actual source-reuse and AI-assistance rules.
 4. Work in branches and review changes with run commands, dependency versions, data hashes, and actual validation artifacts. Never silently change shared data, splits, labels, or metrics.
 5. Cite reused upstream code/results and disclose AI assistance and collaboration as required by the course. Existing implementations and outputs are references, not final student submissions.
 

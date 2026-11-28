@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "lasso_logistic",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/lasso_logistic_v1/validation_predictions.csv",
+      "sha256": "b88fdfb47330ef4cfaa6a39f7b9a1c96d5a0c9c675d2df8cf7cd59d63b014566"
+    },
+    "run_report": {
+      "path": "../results/lasso_logistic_v1/report.json",
+      "sha256": "dc228efc90b31aa792237375c61c7df9bcbb302fcbf98f0bf498728c0f1fa41c"
+    },
+    "training_code": {
+      "path": "../train_lasso.py",
+      "sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c"
+    },
+    "model_artifact": {
+      "path": "../results/lasso_logistic_v1/model.joblib",
+      "sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a"
+    }
+  }
+}
