@@ -1,0 +1,17 @@
+{
+  "audited_attempts": 176,
+  "csv_every_field_roundtrip_equal": true,
+  "exporter_sha256": "bd18ca63fc1a2aaa368138c71838f3fe3a739c6d0f5532f9ec82c2b2a0f61a20",
+  "metrics_match_audited_summary": true,
+  "original_summary_sha256": "89156d07bda0174ae5f05780ab3800b9ab9a949626f3e99533ee699bb8fa1c38",
+  "plan_sha256": "60918a41dddbfb6a1bc9e73ba30c40ad318cc7705beab9bcab4cd1a90cabf60b",
+  "raw_bytes": 186941450,
+  "raw_files": 520,
+  "rows": 200,
+  "shared_prefixes_are_not_additional_physics_calls": true,
+  "shared_settling_ticks": 20000,
+  "source_commit": "ce6aea20ad2594c38a3108b22682b303e13b9286",
+  "unique_physical_ticks": 1189813,
+  "unique_trial_ids": 200,
+  "verified_tick_lower_bound": 1189813
+}

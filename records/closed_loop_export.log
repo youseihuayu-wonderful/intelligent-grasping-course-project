@@ -1,0 +1,7 @@
+{
+  "output": "/Users/shihuayu/Projects/intelligent-grasping-course-project/results/closed_loop_policy_v1",
+  "rows": 200,
+  "audited_attempts": 176,
+  "complete_matched_comparison": true,
+  "csv_every_field_roundtrip_equal": true
+}

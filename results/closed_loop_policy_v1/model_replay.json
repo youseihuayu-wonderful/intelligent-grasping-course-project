@@ -1,0 +1,7 @@
+{
+  "all_recorded_candidate_scores_and_decisions_equal": true,
+  "maximum_absolute_probability_difference": 0.0,
+  "model_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+  "pairs_replayed": 40,
+  "skipped_nonlabel_pairs": []
+}

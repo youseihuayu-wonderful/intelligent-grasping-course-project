@@ -1,0 +1,9 @@
+{
+  "file": "closed_loop_policy_v1_evidence.tar.gz",
+  "bytes": 182920208,
+  "sha256": "1d22d7a7979b3733586b1f873df5a882ee897ee54acf53580c8eb15368e8f4ed",
+  "verified_files": 520,
+  "all_520_files_match_frozen_evidence_manifest": true,
+  "member_sizes_and_sha256_match": true,
+  "source_commit": "ce6aea20ad2594c38a3108b22682b303e13b9286"
+}
