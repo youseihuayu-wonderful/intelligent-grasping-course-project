@@ -1,0 +1,18 @@
+test_altered_exploration_plan_fails_before_any_fitting (test_sparse_comparison.SparseComparisonTests.test_altered_exploration_plan_fails_before_any_fitting) ... ok
+test_bootstrap_is_paired_family_grouped_replayable_and_descriptive (test_sparse_comparison.SparseComparisonTests.test_bootstrap_is_paired_family_grouped_replayable_and_descriptive) ... ok
+test_importable_subset_pipeline_reloads_in_fresh_process (test_sparse_comparison.SparseComparisonTests.test_importable_subset_pipeline_reloads_in_fresh_process) ... ok
+test_nested_folds_are_contained_grouped_and_cover_outer_training_only (test_sparse_comparison.SparseComparisonTests.test_nested_folds_are_contained_grouped_and_cover_outer_training_only) ... ok
+test_oof_metrics_preserve_train_metadata_and_require_whole_coverage (test_sparse_comparison.SparseComparisonTests.test_oof_metrics_preserve_train_metadata_and_require_whole_coverage) ... ok
+test_raw_count_collapses_target_dummies_and_rejects_undeclared_products (test_sparse_comparison.SparseComparisonTests.test_raw_count_collapses_target_dummies_and_rejects_undeclared_products) ... ok
+test_small_end_to_end_keeps_incomplete_sparse_honest_and_frozen_final_folds (test_sparse_comparison.SparseComparisonTests.test_small_end_to_end_keeps_incomplete_sparse_honest_and_frozen_final_folds) ... {"status": "incomplete_routes", "output": "/var/folders/7b/d1s4j6zs5hv2lpmq_6j6tg8r0000gn/T/tmpdgvd4yzy/results", "elapsed_s": 0.13657883391715586}
+ok
+test_sparse_predictions_do_not_require_raw_inputs_claimed_to_be_removed (test_sparse_comparison.SparseComparisonTests.test_sparse_predictions_do_not_require_raw_inputs_claimed_to_be_removed) ... ok
+test_sparse_selection_respects_tolerance_complexity_and_exact_ties (test_sparse_comparison.SparseComparisonTests.test_sparse_selection_respects_tolerance_complexity_and_exact_ties) ... ok
+test_subsets_and_vocabulary_scaling_are_fit_inside_the_fold (test_sparse_comparison.SparseComparisonTests.test_subsets_and_vocabulary_scaling_are_fit_inside_the_fold) ... ok
+test_unexpected_fit_failure_journals_and_reraises (test_sparse_comparison.SparseComparisonTests.test_unexpected_fit_failure_journals_and_reraises) ... ok
+test_zero_feature_candidate_retains_every_fold_and_no_partial_average (test_sparse_comparison.SparseComparisonTests.test_zero_feature_candidate_retains_every_fold_and_no_partial_average) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.737s
+
+OK

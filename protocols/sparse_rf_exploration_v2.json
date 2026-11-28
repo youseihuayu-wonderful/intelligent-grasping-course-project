@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "protocol_id": "sparse_rf_exploration_v2",
+  "status": "exploratory_after_inspecting_v1_lasso_not_confirmatory_preregistration",
+  "base_plan": "protocols/model_training_v1.json",
+  "base_plan_sha256": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+  "dataset_version": "v1",
+  "fit_partition": "train",
+  "development_score_partition": "validation",
+  "use_historical_test": false,
+  "use_pilot": false,
+  "open_private_final": false,
+  "seed": 5644,
+  "decision_threshold": 0.5,
+  "threshold_tie_class": 1,
+  "probability_class": 1,
+  "cpu_only": true,
+  "jobs": 1,
+  "candidate_order": "sklearn ParameterGrid: sorted keys, declared value-list order",
+  "score_aggregation": "unweighted arithmetic mean across held-out folds",
+  "log_loss_tolerance_absolute": 0.01,
+  "tolerance_scope": "Exploratory predictive-loss budget, not an application-derived safety guarantee; chosen after v1 inspection but before these runs",
+  "outer_cv": "unchanged three frozen grouped TRAIN folds from baseline.load_dataset()['cv']",
+  "inner_cv": {
+    "estimator": "sklearn.model_selection.GroupKFold",
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 5644,
+    "scope": "constructed separately inside each outer TRAIN side only; use global condition group identities",
+    "checks": "each held-out row exactly once, group disjointness, both label classes on both sides; save exact global row identities"
+  },
+  "linear_routes": [
+    {
+      "model_id": "logistic_full_v2",
+      "kind": "full_logistic",
+      "raw_features": "all 11 base-plan inputs",
+      "parameter_grid_source": "base logistic route; all 12 C candidates",
+      "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+    },
+    {
+      "model_id": "lasso_sparse_v2",
+      "kind": "lasso_logistic",
+      "parameter_grid": {"C": [0.1, 1.0, 10.0], "alpha": [0.01, 0.02, 0.05, 0.1]},
+      "fixed_parameters_source": "base lasso_logistic route, including strict 1e-8 coefficient screening",
+      "raw_feature_count": "count distinct raw names represented by selected encoded columns; any retained target dummy counts target once",
+      "acceptance": "all three inner folds nonzero; maximum raw count across inner folds < 11; mean inner-CV log loss <= contemporaneous full-model minimum + 0.01",
+      "selection": "among acceptable candidates minimize maximum inner-fold raw count, then mean inner-CV log loss, then candidate index",
+      "no_acceptable_candidate": "explicitly report no acceptable sparse candidate; never fall back to all features, relax tolerance, drop a fold or fabricate a model",
+      "refit": "refit chosen full encoding/scaling/LASSO/Logistic pipeline on current fitting rows; record actual final raw/encoded counts, which may differ from inner folds"
+    },
+    {
+      "model_id": "logistic_speed_only_v2",
+      "kind": "subset_logistic",
+      "raw_features": ["descent_speed_m_s"],
+      "parameter_grid_source": "base logistic route; all 12 C candidates",
+      "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+    },
+    {
+      "model_id": "logistic_object_only_v2",
+      "kind": "subset_logistic",
+      "raw_features": ["target", "scale", "mass_kg", "sliding_friction"],
+      "parameter_grid_source": "base logistic route; all 12 C candidates",
+      "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index"
+    }
+  ],
+  "linear_fit_budget": {
+    "outer_folds": 3,
+    "routes": 4,
+    "candidates_each": 12,
+    "inner_folds": 3,
+    "planned_nested_candidate_fits": 432,
+    "planned_outer_refits": 12,
+    "planned_full_train_cv_candidate_fits": 144,
+    "planned_final_train_refits": 4,
+    "limits": "Planned maxima assuming candidates/routes are eligible; every attempt and ineligibility is recorded. No fit uses outer-held-out or development-validation labels for selection."
+  },
+  "final_linear_fit": "Repeat the same three-fold candidate selection on all TRAIN using the frozen CV, then refit TRAIN only and emit all 640 development-validation probabilities. No model or alpha is selected by those validation results.",
+  "oof_evaluation": {
+    "partition": "TRAIN outer-held-out out-of-fold predictions; never relabel them as validation/test",
+    "coverage": "all 2560 TRAIN rows exactly once per complete route; no convenient-subset scoring",
+    "metrics": ["log_loss", "brier", "roc_auc", "accuracy", "balanced_accuracy", "failure_recall", "confusion_matrix"],
+    "uncertainty": "2000 paired whole-condition bootstrap draws within target family, seed 5644; save group multiplicities",
+    "interpretation": "Record whether the 95% percentile upper bound of candidate-minus-full log loss is below 0.01; this is descriptive development evidence conditional on fitted overlapping-fold predictions, not confirmatory noninferiority, retraining uncertainty, or a guarantee.",
+    "stability": "report each outer-refit selected raw/encoded feature set and selection counts across three overlapping outer fits; not independent repeated samples"
+  },
+  "random_forest": {
+    "base_route": "random_forest",
+    "input_features": "all 11 raw inputs; fold-local dense DictVectorizer, no scaler",
+    "candidate_grid_and_fixed_settings": "exact original 12-candidate RF base route, 300 trees, random_state 5644, n_jobs=1",
+    "cv": "unchanged three frozen grouped TRAIN folds, not the nested linear inner folds",
+    "candidate_pipeline_fits": 36,
+    "model_ids": {"log_loss_selected": "random_forest", "accuracy_selected": "random_forest_accuracy"},
+    "selection_1": "minimum mean CV log loss; exact tie lowest candidate index",
+    "selection_2": "maximum mean CV accuracy using p_success >= 0.5; exact tie lowest candidate index",
+    "refits": "TRAIN-only; fit each distinct chosen candidate once, sharing it if the two selection rules choose the same parameters",
+    "validation": "score only the two CV-chosen candidates on the same 640 validation rows; do not score all candidates and cherry-pick the best validation accuracy",
+    "accuracy_claim": "best among the declared finite candidates by TRAIN-CV accuracy, not a globally maximal achievable accuracy or untouched-test result"
+  },
+  "failure_rules": "ConvergenceWarning, RuntimeWarning, invalid probabilities, unexpected fitting/serialization errors fail and preserve evidence. Known zero-feature LASSO candidates are ineligible with full records. No retry-for-score or silent budget expansion.",
+  "artifacts": "Full per-fold candidate records, exact fold membership, source/plan/data/lock hashes, versions, hardware/thread settings, actual timings, selected features, fitted serializable pipelines, aligned predictions, producer artifact replay, reports and logs.",
+  "assistance": "Assistant-produced reference experiments at the user's request, not independently authored student submissions.",
+  "final_test_gate": "Existing independent classification-final protocol remains sealed and unexecuted until all intended pipelines/settings are frozen; this delivery does not implement or claim that final confirmation."
+}
