@@ -1,0 +1,24 @@
+Installed 10 packages in 90ms
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "/Users/shihuayu/Projects/robot-grasp-simulation/grasp_study_physics.py", line 20, in <module>
+    from benchmark import initial_state_fingerprint
+  File "/Users/shihuayu/Projects/robot-grasp-simulation/benchmark.py", line 16, in <module>
+    from planner import PlannerConfig, PlannerError, request_decision, validate_context, validate_decision
+  File "/Users/shihuayu/Projects/robot-grasp-simulation/planner.py", line 15, in <module>
+    from dotenv import dotenv_values
+ModuleNotFoundError: No module named 'dotenv'
+Installed 11 packages in 27ms
+{
+  "python": "3.12.12 (main, Jan 27 2026, 23:41:44) [Clang 21.1.4 ]",
+  "executable": "/Users/shihuayu/.cache/uv/builds-v0/.tmpIIdIc8/bin/python",
+  "source_module": "/Users/shihuayu/Projects/robot-grasp-simulation/grasp_study_physics.py",
+  "versions": {
+    "mujoco": "3.3.7",
+    "numpy": "2.5.0",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "pillow": "12.3.0",
+    "python-dotenv": "1.2.4"
+  }
+}
