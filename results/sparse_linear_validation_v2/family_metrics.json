@@ -110,50 +110,6 @@
         "log_loss": 0.6853327645955765,
         "roc_auc": 0.5146329365079365,
         "undefined": {}
-      },
-      "random_forest": {
-        "balanced_accuracy": 0.7956349206349207,
-        "brier": 0.14415411060444464,
-        "confusion_matrix": [
-          [
-            67,
-            5
-          ],
-          [
-            19,
-            37
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.9305555555555556,
-        "log_loss": 0.4420804653674417,
-        "roc_auc": 0.9057539682539683,
-        "undefined": {}
-      },
-      "random_forest_accuracy": {
-        "balanced_accuracy": 0.7956349206349207,
-        "brier": 0.14415411060444464,
-        "confusion_matrix": [
-          [
-            67,
-            5
-          ],
-          [
-            19,
-            37
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.9305555555555556,
-        "log_loss": 0.4420804653674417,
-        "roc_auc": 0.9057539682539683,
-        "undefined": {}
       }
     },
     "support": {
@@ -273,50 +229,6 @@
         "failure_recall": 1.0,
         "log_loss": 0.6559781117951478,
         "roc_auc": 0.4905869324473976,
-        "undefined": {}
-      },
-      "random_forest": {
-        "balanced_accuracy": 0.7093023255813953,
-        "brier": 0.1360083040844376,
-        "confusion_matrix": [
-          [
-            79,
-            7
-          ],
-          [
-            21,
-            21
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.9186046511627907,
-        "log_loss": 0.42084232821470213,
-        "roc_auc": 0.9042081949058693,
-        "undefined": {}
-      },
-      "random_forest_accuracy": {
-        "balanced_accuracy": 0.7093023255813953,
-        "brier": 0.1360083040844376,
-        "confusion_matrix": [
-          [
-            79,
-            7
-          ],
-          [
-            21,
-            21
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.9186046511627907,
-        "log_loss": 0.42084232821470213,
-        "roc_auc": 0.9042081949058693,
         "undefined": {}
       }
     },
@@ -438,50 +350,6 @@
         "log_loss": 0.6308515221472848,
         "roc_auc": 0.40476190476190477,
         "undefined": {}
-      },
-      "random_forest": {
-        "balanced_accuracy": 0.9333333333333333,
-        "brier": 0.06517496381158078,
-        "confusion_matrix": [
-          [
-            98,
-            0
-          ],
-          [
-            4,
-            26
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 1.0,
-        "log_loss": 0.2501337241214195,
-        "roc_auc": 0.9836734693877551,
-        "undefined": {}
-      },
-      "random_forest_accuracy": {
-        "balanced_accuracy": 0.9333333333333333,
-        "brier": 0.06517496381158078,
-        "confusion_matrix": [
-          [
-            98,
-            0
-          ],
-          [
-            4,
-            26
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 1.0,
-        "log_loss": 0.2501337241214195,
-        "roc_auc": 0.9836734693877551,
-        "undefined": {}
       }
     },
     "support": {
@@ -602,50 +470,6 @@
         "log_loss": 0.7336462598213815,
         "roc_auc": 0.5090415913200723,
         "undefined": {}
-      },
-      "random_forest": {
-        "balanced_accuracy": 0.6816068199431671,
-        "brier": 0.18535728172757818,
-        "confusion_matrix": [
-          [
-            24,
-            25
-          ],
-          [
-            10,
-            69
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.4897959183673469,
-        "log_loss": 0.5524627625978622,
-        "roc_auc": 0.7833893050891242,
-        "undefined": {}
-      },
-      "random_forest_accuracy": {
-        "balanced_accuracy": 0.6816068199431671,
-        "brier": 0.18535728172757818,
-        "confusion_matrix": [
-          [
-            24,
-            25
-          ],
-          [
-            10,
-            69
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.4897959183673469,
-        "log_loss": 0.5524627625978622,
-        "roc_auc": 0.7833893050891242,
-        "undefined": {}
       }
     },
     "support": {
@@ -765,50 +589,6 @@
         "failure_recall": 1.0,
         "log_loss": 0.64334796151492,
         "roc_auc": 0.5090579710144928,
-        "undefined": {}
-      },
-      "random_forest": {
-        "balanced_accuracy": 0.7016908212560387,
-        "brier": 0.14829358854043645,
-        "confusion_matrix": [
-          [
-            78,
-            14
-          ],
-          [
-            16,
-            20
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.8478260869565217,
-        "log_loss": 0.4520524707972331,
-        "roc_auc": 0.8405797101449276,
-        "undefined": {}
-      },
-      "random_forest_accuracy": {
-        "balanced_accuracy": 0.7016908212560387,
-        "brier": 0.14829358854043645,
-        "confusion_matrix": [
-          [
-            78,
-            14
-          ],
-          [
-            16,
-            20
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.8478260869565217,
-        "log_loss": 0.4520524707972331,
-        "roc_auc": 0.8405797101449276,
         "undefined": {}
       }
     },

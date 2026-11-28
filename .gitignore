@@ -4,3 +4,6 @@ __pycache__/
 .pytest_cache/
 .env
 .DS_Store
+
+# Archived RF weights may remain locally; publish them only on the RF branch.
+/results/random_forest_v1/

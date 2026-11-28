@@ -41,22 +41,8 @@
       "roc_auc": 0.49067077152719474,
       "balanced_accuracy": 0.5,
       "failure_recall": 1.0
-    },
-    "random_forest": {
-      "log_loss": 0.42351435021973166,
-      "brier": 0.13579764975369552,
-      "roc_auc": 0.8922940572814628,
-      "balanced_accuracy": 0.7917353401540359,
-      "failure_recall": 0.871536523929471
-    },
-    "random_forest_accuracy": {
-      "log_loss": 0.42351435021973166,
-      "brier": 0.13579764975369552,
-      "roc_auc": 0.8922940572814628,
-      "balanced_accuracy": 0.7917353401540359,
-      "failure_recall": 0.871536523929471
     }
   },
   "bootstrap_resamples": 2000,
-  "output": "results/sparse_rf_validation_v2"
+  "output": "results/sparse_linear_validation_v2"
 }

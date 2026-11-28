@@ -1,6 +1,6 @@
 # Intelligent Grasping — Course Project
 
-A lightweight, reproducible machine-learning foundation for predicting whether a simulated Panda grasp will succeed. This repository supplies a frozen CSV, shared evaluation rules and executed Logistic, LASSO-selector-plus-Logistic and Random Forest reference routes, including a nested sparse-feature exploration. Training remains CSV-only; the recorded demonstration below links to the separate live simulation runtime. Assistant-produced reference work is disclosed, not presented as independently authored student submissions.
+A lightweight, reproducible machine-learning foundation for predicting whether a simulated Panda grasp will succeed. This repository supplies a frozen CSV, shared evaluation rules and executed Logistic and LASSO-selector-plus-Logistic reference routes, including a nested sparse-feature exploration. Training remains CSV-only; the recorded demonstration below links to the separate live simulation runtime. Assistant-produced reference work is disclosed, not presented as independently authored student submissions.
 
 ## Simulation demo
 
@@ -14,8 +14,7 @@ The animation loops through the complete recorded Experiment 2 mission. It uses 
 
 - **[Revised proposal and supplementary study plan — share with the team](docs/proposal/README.md)** — English I–VI proposal and explicit experiment additions; readable Markdown, reviewed PDF, editable Word and LaTeX. Planned work is distinguished from completed evidence.
 - **[Executed LASSO selection + Logistic Regression](results/lasso_logistic_v1/summary.md)** — real 12-candidate grouped CV, fitted model, all coefficients and validation predictions; [reproduce and interpret](docs/MODEL_TRAINING_AND_DELIVERY.md#9-executed-lasso-route), [shared comparison](results/lasso_validation_comparison_v1/summary.md). All 11 raw predictors remain represented; this is not a claim of useful raw-feature reduction.
-- **[New: nested fewer-feature comparison and full-feature Random Forest](docs/SPARSE_RF_EXPERIMENT.md#executed-results)** — 11-to-5 raw-input refit, conditional OOF uncertainty, and RF development-validation accuracy of 81.09%; feature-quality preservation is not yet established and the final test remains sealed. [All shared validation results](results/sparse_rf_validation_v2/summary.md).
-- **[Executed model-to-MuJoCo closed-loop validation](results/closed_loop_policy_v1/summary.md)** — 200 paired policy opportunities, 176 actual grasps and 24 abstentions; frozen RF selection did not outperform fixed fast in this small study. [All recommendations and outcomes](results/closed_loop_policy_v1/policy_opportunities.csv) · [Reproduce the physics and evidence audit](docs/CLOSED_LOOP_VALIDATION.md).
+- **[Nested fewer-feature Logistic/LASSO comparison](docs/SPARSE_FEATURE_EXPERIMENT.md#executed-results)** — 11-to-5 raw-input refit and conditional OOF uncertainty; feature-quality preservation is not yet established and the final test remains sealed. [LR-only shared validation results](results/sparse_linear_validation_v2/summary.md).
 - **[Download all v1 data as one ZIP](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/refs/heads/main/grasp_dataset_v1.zip)** — complete CSV, fixed splits/CV, source metadata and feature/label documentation; no videos or model artifacts.
 - **[Download the raw v1 CSV](https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/main/data/v1/dataset.csv)** · [Browse the data](data/v1/dataset.csv) · [Frozen manifest](data/v1/manifest.json)
 - [Dataset, feature units, physical labels, and provenance](docs/DATASET.md)
@@ -26,6 +25,10 @@ The animation loops through the complete recorded Experiment 2 mission. It uses 
 - **[Start model work: training, tuning and delivery specification](docs/MODEL_TRAINING_AND_DELIVERY.md)** — B/C/D assignments, predeclared 12-candidate searches per route, fold-local leakage controls and A's acceptance checklist; a plan, not new model results.
 - [Team roles, leakage prevention, metrics, and attribution rules](docs/TEAM_PROTOCOL.md)
 - **[Both original simulations: Experiment 1 and Experiment 2](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/blob/main/docs/SIMULATIONS.md)** — runnable code, assets and authoritative execution evidence remain upstream; this repository mirrors the recorded Experiment 2 demo above.
+
+### Classifier branches
+
+`main` and [`logistic-lasso`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/logistic-lasso) provide LR+LASSO work. [`random-forest`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/random-forest) archives the complete RF snapshot at [`367c033`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb), including RF classification/physical-execution evidence and its original reproducible comparison and baseline dependencies. RF results and execution tools are withdrawn from `main`, not erased from history or retrained in isolation. Original team plans remain planned scope.
 
 ## Install, validate, and run
 
@@ -81,7 +84,7 @@ Experiment 2 is fixed-controller engineering evidence, not a new classifier-trai
 
 1. Everyone validates the same frozen v1 package and reproduces the reference baseline before changing a method.
 2. Agree on one feature list, fold manifest, prediction schema, metrics, and tuning budget. Fit all preprocessing and any feature selection on the current training fold only.
-3. Proposed ownership: **A** data/shared evaluation; **B** Logistic Regression and fold-local LASSO selection; **C** Random Forest; **D** XGBoost. Executed Logistic, LASSO and Random Forest routes are disclosed references; XGBoost has not been trained in this checkout. Members must follow the course's actual source-reuse and AI-assistance rules.
+3. Proposed ownership: **A** data/shared evaluation; **B** Logistic Regression and fold-local LASSO selection; **C** Random Forest; **D** XGBoost. Executed Logistic and LASSO routes on this branch are disclosed references; RF evidence is archived separately as described above, and XGBoost has not been trained in this checkout. Members must follow the course's actual source-reuse and AI-assistance rules.
 4. Work in branches and review changes with run commands, dependency versions, data hashes, and actual validation artifacts. Never silently change shared data, splits, labels, or metrics.
 5. Cite reused upstream code/results and disclose AI assistance and collaboration as required by the course. Existing implementations and outputs are references, not final student submissions.
 

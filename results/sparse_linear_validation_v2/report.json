@@ -1,27 +1,23 @@
 {
   "artifacts_sha256": {
     "bootstrap_group_weights.csv": "2e03357db8a59d3e121dd53464bb2687dbb8118f612329d61591db37ebfcb6d1",
-    "calibration_bins.json": "22cbbfcfc36c24897e948264c083b45c90aee99dee3f381fd0230697a0782363",
-    "comparison.csv": "88e177ee7aa468c44536428dd5e255291350add91e0b38711afd8c72ff35f664",
-    "confusion_matrices.json": "3ccffd56e2e1a72a526bac6a201dbb94dd1961d55836c10066f717644ea4225e",
-    "error_summary.json": "c51f7eade86f944d435938969a1c821732e34d5a89509aa1ae664eeea88555d3",
+    "calibration_bins.json": "254a91e83c1a6730d5888f5050d7fb8974c48f8196556a62b38e78e85cb7d853",
+    "comparison.csv": "3da4330d045610760eedab243f6948b7ca2a01d81b73b811cc7c991100b5b43c",
+    "confusion_matrices.json": "6f6fd6a4007af75d5a122f850d6f963eacfce38edd9871f80645c21aba979c43",
+    "error_summary.json": "7855f6796a48a0b07a35e247940aba90da76afa29e9c93d2e251190e4aeaad2e",
     "errors/constant_train_prior.csv": "72606673f8767422851af6f94717dee641ac904130f6932872524bb72b7cdc82",
     "errors/lasso_sparse_v2.csv": "a173f2c77c1c98c361c91cb34dcad06186e5dfc21a93f22fa2851c032f9fe4e1",
     "errors/logistic_full_v2.csv": "37ba83ca0defc1e8851dd5e046a8825d61317373d5437c090c3a0a2f891c0daa",
     "errors/logistic_object_only_v2.csv": "5c2f92cc37adf8c8f4ef4e81dfc3bec74aa78dd61e4606fc849e24f9bfa2b82f",
     "errors/logistic_speed_only_v2.csv": "7e5cb5561a83b8bb0544c1a64a3bcb6d8a0ccf2a60ff5943fb665f76bd83d5fe",
-    "errors/random_forest.csv": "6d8fbaedb0067b92a65cbfcddd8c69b93a4bda7912268d1efe82de321111373c",
-    "errors/random_forest_accuracy.csv": "6d8fbaedb0067b92a65cbfcddd8c69b93a4bda7912268d1efe82de321111373c",
-    "family_metrics.json": "8fcb33de33c74b0134a0585cf4ad280a363174450521af9711767cd512d84dfe",
+    "family_metrics.json": "912dfe0e2306be0b71424cbfa8097ffd11d1525d99400b3f1e17be828a9d01b5",
     "predictions/constant_train_prior.csv": "dc1459682553b82261f71e13da9a4490a0a2d17c4a36ec5475d29f51d128e109",
     "predictions/lasso_sparse_v2.csv": "c0fad7ddc5945b8e002ce128a7bfc613fc4cd1d4725d130e273cd11c05ef461c",
     "predictions/logistic_full_v2.csv": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f",
     "predictions/logistic_object_only_v2.csv": "7dfd4fe1073772e61c62b61385c7bd457118f901b0f926b9ea8380b79d41d383",
     "predictions/logistic_speed_only_v2.csv": "0536f68b5dab98fe34bce5f7603235e16022fe5f676babaa760781181e72eb98",
-    "predictions/random_forest.csv": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
-    "predictions/random_forest_accuracy.csv": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
-    "summary.md": "2d23d38eb64fc48feecdb0c4dfa06bd8f603a861b327075a8526ad8ed316ed18",
-    "uncertainty.json": "b7a9044845bbe3ac7c8556dcca4be5fdc2965104380d626e95bdf6704165397a"
+    "summary.md": "6dd125825c3912ff87cc27de272ac4f3e1d99d0dfb3880174f67e0b22716940c",
+    "uncertainty.json": "ff066cf71c24909405d410c31f2de3b7c133f79e762e315a1c61e8b331413618"
   },
   "command": [
     "evaluate_models.py",
@@ -33,14 +29,10 @@
     "submissions/logistic_speed_only_v2.json",
     "--submission",
     "submissions/logistic_object_only_v2.json",
-    "--submission",
-    "submissions/random_forest.json",
-    "--submission",
-    "submissions/random_forest_accuracy.json",
     "--reference",
     "logistic_full_v2",
     "--output",
-    "results/sparse_rf_validation_v2"
+    "results/sparse_linear_validation_v2"
   ],
   "constant_train_prior": {
     "fit_support": {
@@ -1444,200 +1436,6 @@
         "schema_version": 1,
         "training_execution_independently_verified": false
       }
-    },
-    "random_forest": {
-      "declared_cv_candidate_count": 12,
-      "declared_training_metadata": {
-        "protocol": {
-          "decision_threshold": 0.5,
-          "features": [
-            "target",
-            "scale",
-            "mass_kg",
-            "sliding_friction",
-            "x_m",
-            "y_m",
-            "yaw_rad",
-            "opening_m",
-            "closing_force_n",
-            "close_trigger_m",
-            "descent_speed_m_s"
-          ],
-          "fit_partition": "train",
-          "probability_class": 1,
-          "score_partition": "validation",
-          "seed": 5644,
-          "selection": "minimum mean TRAIN-CV log loss; fixed 12 candidates and three frozen grouped folds; exact ties lowest candidate index",
-          "threshold_tie_class": 1
-        },
-        "selection": {
-          "candidate_index": 8,
-          "max_depth": null,
-          "max_features": "sqrt",
-          "mean_cv_accuracy": 0.7696540880503145,
-          "mean_cv_log_loss": 0.48016985113668015,
-          "min_samples_leaf": 1,
-          "objective": "log_loss"
-        },
-        "versions": {
-          "joblib": "1.6.0",
-          "numpy": "2.5.0",
-          "python": "3.12.12",
-          "scikit-learn": "1.9.1",
-          "scipy": "1.18.1"
-        }
-      },
-      "metrics": {
-        "balanced_accuracy": 0.7917353401540359,
-        "brier": 0.13579764975369552,
-        "confusion_matrix": [
-          [
-            346,
-            51
-          ],
-          [
-            70,
-            173
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.871536523929471,
-        "log_loss": 0.42351435021973166,
-        "roc_auc": 0.8922940572814628,
-        "undefined": {}
-      },
-      "provenance": {
-        "feature_declaration_checked": true,
-        "files": {
-          "model_artifact": {
-            "path": "../results/random_forest_v1/models/random_forest/model.joblib",
-            "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
-          },
-          "predictions": {
-            "path": "../results/random_forest_v1/models/random_forest/validation_predictions.csv",
-            "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740"
-          },
-          "run_report": {
-            "path": "../results/random_forest_v1/models/random_forest/report.json",
-            "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d"
-          },
-          "training_code": {
-            "path": "../train_random_forest.py",
-            "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
-          }
-        },
-        "limitations": [
-          "Feature names and training protocol are checked declarations, not model introspection.",
-          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
-          "Prediction validation cannot rule out malicious or misreported training leakage."
-        ],
-        "manifest_path_relative_to_repository": "submissions/random_forest.json",
-        "manifest_sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
-        "model_artifact_deserialized": false,
-        "probability_class": 1,
-        "schema_version": 1,
-        "training_execution_independently_verified": false
-      }
-    },
-    "random_forest_accuracy": {
-      "declared_cv_candidate_count": 12,
-      "declared_training_metadata": {
-        "protocol": {
-          "decision_threshold": 0.5,
-          "features": [
-            "target",
-            "scale",
-            "mass_kg",
-            "sliding_friction",
-            "x_m",
-            "y_m",
-            "yaw_rad",
-            "opening_m",
-            "closing_force_n",
-            "close_trigger_m",
-            "descent_speed_m_s"
-          ],
-          "fit_partition": "train",
-          "probability_class": 1,
-          "score_partition": "validation",
-          "seed": 5644,
-          "selection": "maximum mean TRAIN-CV probability-threshold accuracy; fixed 12 candidates and three frozen grouped folds; exact ties lowest candidate index",
-          "threshold_tie_class": 1
-        },
-        "selection": {
-          "candidate_index": 8,
-          "max_depth": null,
-          "max_features": "sqrt",
-          "mean_cv_accuracy": 0.7696540880503145,
-          "mean_cv_log_loss": 0.48016985113668015,
-          "min_samples_leaf": 1,
-          "objective": "accuracy"
-        },
-        "versions": {
-          "joblib": "1.6.0",
-          "numpy": "2.5.0",
-          "python": "3.12.12",
-          "scikit-learn": "1.9.1",
-          "scipy": "1.18.1"
-        }
-      },
-      "metrics": {
-        "balanced_accuracy": 0.7917353401540359,
-        "brier": 0.13579764975369552,
-        "confusion_matrix": [
-          [
-            346,
-            51
-          ],
-          [
-            70,
-            173
-          ]
-        ],
-        "confusion_matrix_labels": [
-          0,
-          1
-        ],
-        "failure_recall": 0.871536523929471,
-        "log_loss": 0.42351435021973166,
-        "roc_auc": 0.8922940572814628,
-        "undefined": {}
-      },
-      "provenance": {
-        "feature_declaration_checked": true,
-        "files": {
-          "model_artifact": {
-            "path": "../results/random_forest_v1/models/random_forest_accuracy/model.joblib",
-            "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
-          },
-          "predictions": {
-            "path": "../results/random_forest_v1/models/random_forest_accuracy/validation_predictions.csv",
-            "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740"
-          },
-          "run_report": {
-            "path": "../results/random_forest_v1/models/random_forest_accuracy/report.json",
-            "sha256": "32ae385d393daeb6eed0eaea69fc92fb4a571a49b7d76e63459f6421d2415610"
-          },
-          "training_code": {
-            "path": "../train_random_forest.py",
-            "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
-          }
-        },
-        "limitations": [
-          "Feature names and training protocol are checked declarations, not model introspection.",
-          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
-          "Prediction validation cannot rule out malicious or misreported training leakage."
-        ],
-        "manifest_path_relative_to_repository": "submissions/random_forest_accuracy.json",
-        "manifest_sha256": "83e18eda57c763c207381bcd0ffb66adc383f91c6b31e5db2a636cbdecf3b546",
-        "model_artifact_deserialized": false,
-        "probability_class": 1,
-        "schema_version": 1,
-        "training_execution_independently_verified": false
-      }
     }
   },
   "protocol": {
@@ -1695,5 +1493,5 @@
     "rows": 640,
     "successes_1": 243
   },
-  "wall_s": 21.453136584023014
+  "wall_s": 15.793225417030044
 }
