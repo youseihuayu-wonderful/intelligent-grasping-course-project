@@ -1,0 +1,2 @@
+# Preserve frozen dataset files byte-for-byte for SHA-256 validation.
+data/v1/** -text
