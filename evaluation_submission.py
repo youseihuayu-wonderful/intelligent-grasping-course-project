@@ -262,7 +262,7 @@ def create_submission(*, model_id: str, predictions: Path, run_report: Path,
             raise ValueError(f"Submission input is not a regular file: {name}")
         if path == output.resolve():
             raise ValueError("Submission output cannot replace an input")
-        files[name] = {"path": os.path.relpath(path, output.parent.resolve()),
+        files[name] = {"path": Path(os.path.relpath(path, output.parent.resolve())).as_posix(),
                        "sha256": _digest(path)}
     manifest = {"schema_version": 1, "model_id": model_id, "probability_class": 1,
                 "files": files}
