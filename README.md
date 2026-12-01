@@ -21,6 +21,7 @@ The animation loops through the complete recorded Experiment 2 mission. It uses 
 - **[Data-quality audit: actual findings, raw-evidence traceability and limitations](docs/DATA_QUALITY.md)** — exhaustive recorded-evidence checks with reproducible code; frozen labels and splits unchanged.
 - **[Independent test preregistration and collection handoff](docs/INDEPENDENT_TEST_PROTOCOL.md)** — frozen design; the final test remains sealed and unexecuted.
 - **[Executed development pilot: results, CSV and complete raw evidence](docs/DEVELOPMENT_PILOT.md)** — all 320 attempts audited at every 2 ms physics tick; development-only data, not final-test or classifier performance.
+- **[Reviewed models → locked predictions → label scoring](docs/FINAL_EVALUATION.md)** — separate evaluation entry points, verified on the public 320-trial development pilot only; no final collection, new model training, or sealed-input access.
 - **[Unified model evaluation: submission format, verified comparison and uncertainty](docs/UNIFIED_EVALUATION.md)** — one validation-only scorer, strict row/provenance checks, paired group intervals and complete error cases; current real reference is Logistic Regression plus the training-prior baseline.
 - **[Start model work: training, tuning and delivery specification](docs/MODEL_TRAINING_AND_DELIVERY.md)** — B/C/D assignments, predeclared 12-candidate searches per route, fold-local leakage controls and A's acceptance checklist; a plan, not new model results.
 - [Team roles, leakage prevention, metrics, and attribution rules](docs/TEAM_PROTOCOL.md)
