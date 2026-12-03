@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "plan_id": "rule_proxy_v1",
+  "status": "draft_pending_lead_review",
+  "assignment": "docs/TASK_RULE_VS_RF.md (team/simple-rule-vs-rf)",
+  "owner": "Francesco Di Mise",
+  "reviewer": "project lead",
+  "base_protocol": {
+    "path": "protocols/model_training_v1.json",
+    "sha256": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+    "reused_sections": [
+      "data",
+      "cross_validation",
+      "common_training",
+      "routes[model_id=logistic].fixed_parameters",
+      "routes[model_id=logistic].parameter_grid"
+    ]
+  },
+  "data": {
+    "package": "data/v1",
+    "fit_partition": "train",
+    "score_partition": "validation",
+    "cv": "the three frozen grouped TRAIN folds from data/v1/cv_manifest.json, unchanged"
+  },
+  "rule": {
+    "name": "grip_margin_log",
+    "definition": "ln(sliding_friction * closing_force_n / (mass_kg * 9.81))",
+    "inputs": [
+      "sliding_friction",
+      "closing_force_n",
+      "mass_kg"
+    ],
+    "excluded_inputs": "all other frozen features, including target, scale, pose, opening_m, close_trigger_m and descent_speed_m_s",
+    "physical_rationale": "Commanded friction capacity of the grip relative to object weight. Larger values should make a held grasp more likely.",
+    "assumptions_and_limits": [
+      "Command-based heuristic, not a measured contact-force law, force-closure certificate or safety guarantee.",
+      "Ignores object geometry, pose, gripper opening, trigger distance and approach speed.",
+      "All three inputs are strictly positive in TRAIN (min mass 0.005 kg, min friction 0.2, min force 2.0 N); a non-positive or non-finite value at any stage fails the run."
+    ],
+    "fixed_constants": {
+      "g_m_s2": 9.81
+    }
+  },
+  "model": {
+    "output_type": "probabilistic",
+    "pipeline": [
+      "deterministic transform: compute grip_margin_log from the three raw inputs (no fitted parameters)",
+      "StandardScaler fitted inside each CV training fold only, and on all TRAIN rows for the final refit",
+      "sklearn.linear_model.LogisticRegression with the base protocol's logistic fixed_parameters"
+    ],
+    "parameter_grid": {
+      "C": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0,
+        10.0,
+        30.0
+      ]
+    },
+    "expected_candidates": 12,
+    "candidate_index_order": "list order of C above, zero-based"
+  },
+  "selection": {
+    "objective": "minimum unweighted mean of the three held-out fold log losses",
+    "tie_rule": "lowest candidate_index",
+    "refit": "selected candidate refit once on all 2,560 TRAIN rows",
+    "validation_used_for_selection": false,
+    "warning_policy": "as base protocol common_training.numerical_warning_policy"
+  },
+  "prediction_contract": {
+    "columns": [
+      "row_index",
+      "trial_id",
+      "group_id",
+      "split",
+      "success",
+      "p_success",
+      "predicted_success"
+    ],
+    "p_success": "estimated class-1 probability",
+    "decision": "predicted_success = 1 if p_success >= 0.5 else 0"
+  },
+  "submission_metadata": {
+    "protocol_features": "report.protocol.features lists the full frozen 11-feature allowlist, because evaluation_submission.py requires that exact interface declaration; it describes the allowed input interface, not the inputs this model uses",
+    "actual_features": "a separate top-level report.features block records raw_inputs [sliding_friction, closing_force_n, mass_kg], the derived feature grip_margin_log, and the fitted coefficient and intercept, following the logistic_speed_only_v2 precedent",
+    "shared_schema_changes": "none"
+  },
+  "rf_reference": {
+    "status": "proposed, pending lead decision",
+    "choice": "x86 rerun of the reviewed RF code, log-loss route",
+    "source_branch": "random-forest",
+    "source_commit": "7f52bc3d6c5b17fd2e73436ae02dbf95c38fc466",
+    "command": "uv run --locked python train_random_forest.py --output results/random_forest_rerun_v1",
+    "selected_candidate": {
+      "candidate_index": 4,
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "note": "The archived macOS arm64 run selected candidate 8 instead (near-tie in mean CV log loss). Windows x86 and Linux x86 reruns agree exactly; the difference is platform-associated numerical variation, exact cause not isolated. The reference is fixed here before any rule result is seen and will not be swapped afterwards.",
+    "artifact_sha256": {
+      "results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
+      "results/random_forest_rerun_v1/models/random_forest/report.json": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681",
+      "results/random_forest_rerun_v1/models/random_forest/model.joblib": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
+      "submissions/random_forest_rerun_v1.json": "486f82b740eba9102e9536c94b18e3b9ad2f537a208c9a4bc35f3083ebf42feb"
+    },
+    "artifact_root": "results/random_forest_rerun_v1 and submissions/random_forest_rerun_v1.json, retained unchanged and never regenerated; paths are repo-relative",
+    "storage": "pending lead decision: committed evidence files or external reference by the hashes above"
+  },
+  "evaluation": {
+    "tool": "evaluate_models.py with both strict submissions",
+    "paired_reference": "random_forest",
+    "metrics_in_order": [
+      "log_loss",
+      "brier",
+      "roc_auc",
+      "balanced_accuracy",
+      "failure_recall",
+      "confusion_matrix"
+    ],
+    "uncertainty": "shared paired whole-condition-group bootstrap"
+  },
+  "disagreement_analysis": {
+    "definition": "validation rows where rule predicted_success != RF predicted_success",
+    "report": "total count, counts by object and by which model was correct",
+    "example_selection": "the disagreement row with the largest |p_rule - p_rf|; ties broken by lowest row_index; additional examples only if chosen by the same rule",
+    "fields_shown": [
+      "row_index",
+      "trial_id",
+      "target",
+      "mass_kg",
+      "sliding_friction",
+      "closing_force_n",
+      "grip_margin_log",
+      "p_rule",
+      "p_rf",
+      "both decisions",
+      "success"
+    ],
+    "if_none": "report that no disagreement occurred"
+  },
+  "approval_record": "after review, the approved plan commit and this file's SHA-256 are recorded in the run report; the training script refuses to run if the plan file's hash differs",
+  "boundaries": [
+    "Exactly one rule is fitted and reported; no alternative rules are tried.",
+    "No threshold, feature or grid change after seeing any validation result.",
+    "No changes to data, labels, splits, folds or reference RF results.",
+    "A failed or unexpected run is preserved, not rerun with changes; any change requires a new versioned plan."
+  ]
+}
