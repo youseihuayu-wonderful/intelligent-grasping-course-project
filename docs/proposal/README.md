@@ -3,7 +3,7 @@
 **EECE 5644: Machine Learning — Fall 2026**  
 Matthew Mikalsen · Benjamin Heep · Francesco Di Mise · Shihua YU
 
-This directory publishes the reviewed English revision, preserving the I–VI research-question structure. The proposal and supplement describe the intended study; new learner results, ablations, policy execution and final-test scores are **not** implied to exist. Publication does not change the frozen dataset or run an experiment.
+This directory publishes the reviewed English revision, preserving the I–VI research-question structure. The 2026-12-03 amendment aligns the interaction extension with [Matt's PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5): original-feature L1 Logistic versus the same model with 45 numeric pairwise terms. Only the old interaction extension is replaced; the primary LASSO-selector-plus-L2 model remains. This publication runs no training and changes no frozen data or sealed final-test design.
 
 ## Read or download
 
@@ -18,15 +18,15 @@ Share **this directory link** with teammates so both documents stay together. Th
 
 1. Read the proposal for the research questions, actual 11-feature contract, classifier rationale and claim boundaries.
 2. Use the existing [training and delivery specification](../MODEL_TRAINING_AND_DELIVERY.md) and [base search plan](../../protocols/model_training_v1.json) for the four primary full-feature routes: Logistic Regression, LASSO selection plus Logistic Regression, Random Forest, and XGBoost. The supplement cites the immutable base revision and file hash.
-3. Use the [supplement](Study_Plan.md) for additional speed-only/object-only models, the physics-inspired proxy baseline, explicit interactions, and the separate matched policy-execution study. These are planned extensions, not silently changed completed results or replacements for the base protocol.
-4. B/C/D develop the primary models in parallel. A manages data and shared evaluation. Review the supplemental implementation/assignment details together before executing additional routes or collecting policy-study labels.
+3. Use the [supplement](Study_Plan.md) for the speed-only/object-only models, physics proxy, paired L1 extension and separate matched execution study. Its updated route list and budget replace only the older interaction extension, not the four primary routes or completed reference results.
+4. [Matt (PR #5)](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5) owns the paired L1 experiment; [Franco (PR #4)](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/4) the proxy/RF comparison; [Ben (PR #3)](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3) XGBoost. Shihua manages simulation, data quality, integration and shared evaluation. Review source/environment plans before fitting.
 5. Keep the [independent final-test protocol](../INDEPENDENT_TEST_PROTOCOL.md) separate. Final collection waits for model freeze; neither the old published test partition nor development validation is an untouched final assessment.
 
-The existing [unified evaluator](../UNIFIED_EVALUATION.md) scores complete frozen validation submissions and checks declarations/hashes. Its checks alone do not prove fold-local training execution. New final scoring and model-guided policy execution are still required implementation work, not capabilities established by the demo videos.
+The existing [unified evaluator](../UNIFIED_EVALUATION.md) scores frozen validation submissions; its declaration/hash checks do not establish fold-local training execution. The separate [final-evaluation branch](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/team/final-evaluation-pipeline) has a public-development rehearsal, not independent-final results or approval of classmates' unfinished models. Neither a video nor this method amendment establishes model-driven execution performance.
 
 ## Document verification and rebuilding
 
-The retained [document verification record](verification.json) identifies the eight reviewed document files by SHA-256 and records the original checks: Word text matches Markdown, Word has native equation objects, PDFs have no missing glyphs or overfull boxes, and the original Word/base training plan were unchanged. The prior visual review covered the rendered PDF pages, not Microsoft Word layout. This record is document evidence, not training or grasp-performance evidence.
+The [verification record](verification.json) identifies the current eight document files and actual conversion/compilation checks. Word text/equation structure and rendered PDF layout are checked; Microsoft Word application layout is not visually certified. Frozen training/data/final-policy identities are checked without opening any private final plan. This is document evidence, not training or grasp-performance evidence.
 
 Final compilation logs are retained for [the proposal](proposal_compile_final.log) and [the supplement](study_plan_compile_final.log). Font-request notices were present; they are not hidden. To rebuild the PDF from LaTeX, with Tectonic installed, run in a scratch copy of this directory:
 
@@ -35,4 +35,6 @@ tectonic --keep-logs Proposal.tex
 tectonic --keep-logs Study_Plan.tex
 ```
 
-Do not overwrite reviewed artifacts and leave stale hashes when revising. Preserve the source, regenerate the affected formats, review equations/content/layout, and publish new verification identities. The [publication check](../../records/proposal_publication_check.log) records byte-for-byte transfer integrity and local-link checks for this repository delivery.
+Word copies are regenerated from Markdown using Pandoc and a scratch copy of the previous DOCX as the style reference. For example, save `Proposal-reference.docx` outside the reviewed directory, then run `pandoc Proposal.md --reference-doc=Proposal-reference.docx -o Proposal.docx` in the scratch directory. Apply the same process to `Study_Plan`. This revision also preserves the two unchanged native equation objects from the prior reviewed Word copy. No project training dependency or root lockfile is changed.
+
+Do not overwrite reviewed artifacts and leave stale hashes when revising. Preserve sources, regenerate affected formats and review equations/content/layout. The [method-alignment check](../../records/proposal_method_alignment_check.log) records this revision's content, link and frozen-input checks; the older publication log remains historical evidence.

@@ -1,10 +1,10 @@
 # Supplementary study plan — proposal revision
 
-Status: planned extension, not implementation or completed results. The original data, first-comparison training protocol and independent-final design remain unchanged. This supplement must accompany the revised proposal when assigning the additional work.
+Revision 2026-12-03 — planned work, not results. The paired L1 comparison replaces only the former `lasso_interactions` extension. The four primary models, frozen data/base protocol and sealed final-test design remain unchanged.
 
 ## Source and budget
 
-The base is `protocols/model_training_v1.json` at course commit `17ad7fe70441d004587558a5c75092c20e0805bd`, file SHA-256 `a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156`. It specifies the frozen v1 data, all three grouped folds, seed 5644, 12 candidate configurations per primary model route, deterministic mean-log-loss selection, and TRAIN-only refitting. Its fixed settings, warning/zero-feature policies and candidate ordering apply to the extensions below too. Grids cannot be changed after inspecting a preferred outcome without a new documented version.
+The base is `protocols/model_training_v1.json` at course commit `17ad7fe70441d004587558a5c75092c20e0805bd`, file SHA-256 `a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156`. Keep its frozen data, three grouped folds, seed 5644, 12-candidate budget, mean-log-loss selection, candidate ordering and TRAIN-only refitting. General training/warning rules remain; the L1 exceptions below do not change primary routes. Any later grid change needs a new version.
 
 The old committed three-candidate Logistic result is a reference, not a newly trained budget-matched result. XGBoost's extra version/environment must be pinned and reviewed before fitting. Equal candidate counts do not mean equal computation.
 
@@ -17,11 +17,14 @@ Keep the common 11-raw-input interface. Record the actual internal representatio
 | `logistic_speed_only` | `descent_speed_m_s` only | All 12 `C` values from the base `logistic` route |
 | `logistic_object_only` | `target`, `scale`, `mass_kg`, `sliding_friction`; no pose or commands | Base `logistic` grid |
 | `physics_proxy_logistic` | One scalar: log(sliding_friction × closing_force_n / (mass_kg × 9.81)); fold-local standardization then L2 Logistic | Base `logistic` grid |
-| `lasso_interactions` | Original main effects plus all unordered pairwise products of the 10 numeric predictors, no squares or categorical products; fold-local scaling, LASSO selection, L2 Logistic | All 12 (`C`, `alpha`) combinations from base `lasso_logistic` |
+| `l1_logistic` | Original main effects and encoded family; L1 Logistic | All 12 `C` values from base `logistic` |
+| `l1_interactions` | Same main effects plus all 45 numeric pairwise products; L1 Logistic | Same 12-C grid |
 
-The proxy is finite for the positive parameter values in frozen v1. It is a command-based heuristic, not an analytical test of force closure or contact safety. Its Logistic mapping provides comparable probabilities; raw proxy values are not probabilities. The interaction route adds 45 predefined numeric terms without consulting labels. Report per-fold/final selected names and selection frequencies; do not interpret correlated coefficients causally.
+The proxy is a command-based heuristic, not a force-closure or safety law; its Logistic mapping supplies probabilities. Its positive raw inputs permit the log, but log/scaled values may be zero or negative and must remain finite.
 
-The four primary full-feature routes plus these four extensions are eight learned routes: at most 288 fold-level pipeline fits and eight selected TRAIN refits, excluding the old reference and automatic constant prior. This is a planned maximum, not a claim that training occurred. The generic evaluator checks declarations/hashes and scores; A must also review source, full CV outcomes, failed attempts, versions and provenance.
+For the L1 pair, form all unordered products of the ten raw numeric inputs before fold-local scaling; exclude squares and categorical products. Match encoding/scaling, fixed L1-compatible solver/convergence settings and seed. Select each route's C independently; exact ties use the lowest candidate index. Freeze the pair list and coefficient-reporting tolerance before fitting. Report fold/final coefficients and retention, not causal importance. All-zero L1 coefficients are valid intercept-only models; the LASSO-selector zero-column failure rule does not apply.
+
+Four primary routes plus five extensions give nine learned routes: at most 324 fold-level pipeline fits and nine selected TRAIN refits, excluding the old reference and constant prior. Any fixed XGBoost-baseline TRAIN fit is recorded separately, not an extra search candidate. These are planned counts; report actual timings and failures. A reviews source, versions and CV history, not just declared hashes.
 
 ## Matched execution experiment
 
@@ -43,4 +46,4 @@ Preserve ordinary physical failures as negative outcomes. Invalid initialization
 
 Use 2,000 bootstrap draws, seed 5644, resampling whole condition groups within family and pairing the same draws across compared models/policies. Save the draws, valid/undefined counts and denominators. Validation and the small policy study provide descriptive evidence, not guaranteed power, population coverage, or multiplicity-adjusted proof.
 
-A should review the added route implementations and this supplement before collecting new policy labels. All learners/settings must freeze before the existing independent classification-final collection as well; its predictions are locked before label joining. The current shared evaluator is validation-only, so neither new final-scoring capability nor a policy runner is claimed to exist. They are required implementation/evaluation work in this proposal, not results from the existing videos.
+A reviews added implementations before new policy labels are collected. Freeze all learners/settings before independent-final collection and lock predictions before label joining. The primary final IDs remain `logistic`, `lasso_logistic`, `random_forest`, and `xgboost`; L1 routes do not replace them. Any expanded final model list needs a separately reviewed amendment before model freeze. This revision runs no experiments and opens no sealed plan.

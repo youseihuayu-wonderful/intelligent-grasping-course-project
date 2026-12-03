@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "revision": "2026-12-03-paired-l1-interactions",
+  "status": "passed",
+  "new_models_trained": 0,
+  "private_final_accessed": false,
+  "primary_routes_unchanged": [
+    "logistic",
+    "lasso_logistic",
+    "random_forest",
+    "xgboost"
+  ],
+  "supplemental_routes": [
+    "logistic_speed_only",
+    "logistic_object_only",
+    "physics_proxy_logistic",
+    "l1_logistic",
+    "l1_interactions"
+  ],
+  "planned_fold_pipeline_fits": 324,
+  "planned_selected_train_refits": 9,
+  "checked_local_links": 15,
+  "pandoc_version": "3.9",
+  "documents": [
+    {
+      "name": "Proposal",
+      "pdf_pages": 3,
+      "word_matches_markdown_text": true,
+      "word_math_objects": 2,
+      "word_equations_preserved": true,
+      "pdf_missing_glyphs": 0,
+      "pdf_overfull_boxes": 0,
+      "page_text_lengths": [
+        3676,
+        4045,
+        4197
+      ],
+      "files": {
+        "md": "7c7df2ee4bbd00e35003f3a956746d89167d82468a1398b4eb5474e548e4f147",
+        "docx": "9f0fbe14b05fa2fc2cb7ec9cc64af5d88612de5d03fb92b4e8a6fb6dc43c027a",
+        "tex": "099aa12e357a9781bda8eadee49c98d73523805c3c7258041a927366962eac7c",
+        "pdf": "a9f9a3b82ff448fbfa1b6bdd1be20578a8eeeb69f789dae80f3d52296b706774"
+      }
+    },
+    {
+      "name": "Study_Plan",
+      "pdf_pages": 2,
+      "word_matches_markdown_text": true,
+      "word_math_objects": 0,
+      "word_equations_preserved": true,
+      "pdf_missing_glyphs": 0,
+      "pdf_overfull_boxes": 0,
+      "page_text_lengths": [
+        3435,
+        3533
+      ],
+      "files": {
+        "md": "c22e93238a92a25a66402f418966e1ecdc4a30295fd9710125d84b11e79ed8ba",
+        "docx": "f5596ca11f54d158a23f81c7f71ba48bae229b353965ac00b08e6ba3f4805870",
+        "tex": "b0190b4270a2eb1016b864ca98f153147d16f25e221fa5697d0f2d57a6987260",
+        "pdf": "abae0ebc058a4f59858dccc3ed76b1a39d0d5e53a10d36f62d3b218fb0692a0f"
+      }
+    }
+  ],
+  "unchanged_frozen_inputs": {
+    "data/v1/source_environment.json": "9034867a74742c9b6bb03cff1b245962baf76b1bbb6827240a1f53801f40ec5b",
+    "data/v1/source_collection_summary.json": "bead2e020161b64cae7219c022f90e855ce90aec6d03ce42328eef9e0486aaac",
+    "data/v1/cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+    "data/v1/split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "data/v1/manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "data/v1/dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "protocols/model_training_v1.json": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+    "protocols/independent_test_v1/policy.json": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+    "protocols/independent_test_v1/final_commitment.json": "e4c9652d354db20ea603b9d0f25ad0dfd99ba5f4e00258f448a138111b3e5cb3",
+    "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "limits": [
+    "Word text/XML and native-equation structure checked; Microsoft Word application layout was not visually previewed.",
+    "PDF page images are rendered for visual inspection; compile logs retain notices.",
+    "This amendment replaces only the old interaction extension; primary models, data and sealed final design are unchanged.",
+    "No training, final collection, private-plan reads or new model performance claims."
+  ]
+}
+{"published_verification_matches_checks": true, "pdf_pages_visually_reviewed": 5, "document_artifacts_checked": 8, "frozen_input_identities_unchanged": 11, "status": "passed"}
