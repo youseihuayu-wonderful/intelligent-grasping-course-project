@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
   "plan_id": "rule_proxy_v1",
-  "status": "draft_pending_lead_review",
+  "status": "approved_frozen",
+  "review": {
+    "reviewer": "project lead",
+    "date": "2026-12-02",
+    "venue": "comment on the team/simple-rule-vs-rf pull request",
+    "approved": [
+      "proxy definition",
+      "frozen folds, fold-local scaling and 12-value C grid",
+      "separating the allowed-input declaration from the actual inputs"
+    ],
+    "changes_requested_and_applied": [
+      "primary RF reference is the original published run (candidate 8); the x86 run (candidate 4) is kept as a separate reproduction result",
+      "existing RF files are referenced by fixed commit links and hashes rather than committed",
+      "new predictions, reports and CV logs go in a separate folder on this branch",
+      "positivity check clarified to apply to the three raw physical inputs only"
+    ]
+  },
   "assignment": "docs/TASK_RULE_VS_RF.md (team/simple-rule-vs-rf)",
   "owner": "Francesco Di Mise",
   "reviewer": "project lead",
@@ -35,7 +51,7 @@
     "assumptions_and_limits": [
       "Command-based heuristic, not a measured contact-force law, force-closure certificate or safety guarantee.",
       "Ignores object geometry, pose, gripper opening, trigger distance and approach speed.",
-      "All three inputs are strictly positive in TRAIN (min mass 0.005 kg, min friction 0.2, min force 2.0 N); a non-positive or non-finite value at any stage fails the run."
+      "The three raw physical inputs (mass_kg, sliding_friction and closing_force_n) must be strictly positive and finite. The derived logarithmic feature and standardized values may be zero or negative, but must remain finite. Any violation fails the run."
     ],
     "fixed_constants": {
       "g_m_s2": 9.81
@@ -93,9 +109,50 @@
     "shared_schema_changes": "none"
   },
   "rf_reference": {
-    "status": "proposed, pending lead decision",
-    "choice": "x86 rerun of the reviewed RF code, log-loss route",
+    "role": "primary comparison",
+    "choice": "original published RF run, log-loss route, reused as published (not rerun)",
     "source_branch": "random-forest",
+    "source_commit": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+    "platform_of_original_run": "macOS arm64",
+    "selected_candidate": {
+      "candidate_index": 8,
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "artifacts": [
+      {
+        "path": "results/random_forest_v1/models/random_forest/validation_predictions.csv",
+        "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/results/random_forest_v1/models/random_forest/validation_predictions.csv"
+      },
+      {
+        "path": "results/random_forest_v1/models/random_forest/report.json",
+        "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/results/random_forest_v1/models/random_forest/report.json"
+      },
+      {
+        "path": "results/random_forest_v1/models/random_forest/model.joblib",
+        "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/results/random_forest_v1/models/random_forest/model.joblib"
+      },
+      {
+        "path": "submissions/random_forest.json",
+        "sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/submissions/random_forest.json"
+      },
+      {
+        "path": "train_random_forest.py",
+        "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/train_random_forest.py"
+      }
+    ],
+    "storage": "not committed to this branch; referenced by the fixed commit links and hashes above",
+    "local_retrieval": "git restore --source=367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb -- results/random_forest_v1/models/random_forest/validation_predictions.csv results/random_forest_v1/models/random_forest/report.json results/random_forest_v1/models/random_forest/model.joblib submissions/random_forest.json train_random_forest.py  (restored files stay uncommitted; hashes are checked before use)"
+  },
+  "rf_reproduction": {
+    "role": "secondary, reported separately as a reproduction result; not used for the disagreement analysis",
+    "choice": "x86 rerun of the same reviewed RF code",
     "source_commit": "7f52bc3d6c5b17fd2e73436ae02dbf95c38fc466",
     "command": "uv run --locked python train_random_forest.py --output results/random_forest_rerun_v1",
     "selected_candidate": {
@@ -104,19 +161,17 @@
       "max_features": "sqrt",
       "min_samples_leaf": 1
     },
-    "note": "The archived macOS arm64 run selected candidate 8 instead (near-tie in mean CV log loss). Windows x86 and Linux x86 reruns agree exactly; the difference is platform-associated numerical variation, exact cause not isolated. The reference is fixed here before any rule result is seen and will not be swapped afterwards.",
     "artifact_sha256": {
       "results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
       "results/random_forest_rerun_v1/models/random_forest/report.json": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681",
       "results/random_forest_rerun_v1/models/random_forest/model.joblib": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
       "submissions/random_forest_rerun_v1.json": "486f82b740eba9102e9536c94b18e3b9ad2f537a208c9a4bc35f3083ebf42feb"
     },
-    "artifact_root": "results/random_forest_rerun_v1 and submissions/random_forest_rerun_v1.json, retained unchanged and never regenerated; paths are repo-relative",
-    "storage": "pending lead decision: committed evidence files or external reference by the hashes above"
+    "storage": "retained locally unchanged and never regenerated; referenced by the hashes above",
+    "note": "Windows x86 and Linux x86 reruns agree exactly and select candidate 4; the original macOS arm64 run selected candidate 8. The two candidates are a near-tie in mean CV log loss (0.48017 vs 0.48077); the difference is platform-associated numerical variation, exact cause not isolated."
   },
   "evaluation": {
     "tool": "evaluate_models.py with both strict submissions",
-    "paired_reference": "random_forest",
     "metrics_in_order": [
       "log_loss",
       "brier",
@@ -125,7 +180,9 @@
       "failure_recall",
       "confusion_matrix"
     ],
-    "uncertainty": "shared paired whole-condition-group bootstrap"
+    "uncertainty": "shared paired whole-condition-group bootstrap",
+    "primary": "evaluate_models.py with the rule submission and the original RF submission; paired reference random_forest (candidate 8)",
+    "secondary": "a separate evaluate_models.py run with the rule submission and the x86 reproduction submission (both RF submissions share model_id random_forest, so they cannot be scored in one run)"
   },
   "disagreement_analysis": {
     "definition": "validation rows where rule predicted_success != RF predicted_success",
@@ -144,7 +201,18 @@
       "both decisions",
       "success"
     ],
-    "if_none": "report that no disagreement occurred"
+    "if_none": "report that no disagreement occurred",
+    "reference": "primary RF only (candidate 8)"
+  },
+  "outputs": {
+    "committed_on_this_branch": [
+      "results/rule_proxy_v1/ (report, CV results, validation predictions, run log, fitted model; the logistic model is small)",
+      "submissions/rule_proxy_v1.json",
+      "results/rule_vs_rf_v1/ (primary evaluation output)",
+      "results/rule_vs_rf_x86_reproduction_v1/ (secondary evaluation output)"
+    ],
+    "large_files": "any file too large to commit is replaced by a fixed download link and SHA-256",
+    "never_overwritten": "output folders must not already exist; a run never writes into an existing folder"
   },
   "approval_record": "after review, the approved plan commit and this file's SHA-256 are recorded in the run report; the training script refuses to run if the plan file's hash differs",
   "boundaries": [
@@ -152,5 +220,6 @@
     "No threshold, feature or grid change after seeing any validation result.",
     "No changes to data, labels, splits, folds or reference RF results.",
     "A failed or unexpected run is preserved, not rerun with changes; any change requires a new versioned plan."
-  ]
+  ],
+  "assistance": "Plan drafted with AI assistance; reviewed and owned by the student named above."
 }
