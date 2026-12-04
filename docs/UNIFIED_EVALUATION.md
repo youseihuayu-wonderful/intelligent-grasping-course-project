@@ -6,6 +6,8 @@ Use one entry point to compare submitted success probabilities against the **sam
 
 The evaluator uses 640 validation rows in 40 condition groups. It does not score historical test rows, the separate 320-trial development pilot, or the sealed independent final test. All data/fold hashes and the 11-feature allowlist remain unchanged. The classification decision is success when **`p_success >= 0.5`**, including exact ties.
 
+For separately collected batch exports, see [reviewed-model inference and locked-prediction scoring](FINAL_EVALUATION.md). That runner has only a public-development rehearsal so far; this validation entry point and its partition guards remain unchanged.
+
 ## What each member submits
 
 Provide four real files, bound by a portable JSON submission manifest:

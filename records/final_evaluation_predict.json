@@ -1,0 +1,21 @@
+{
+  "family_groups": {
+    "bottle": 4,
+    "bowl": 4,
+    "glass": 4,
+    "pen": 4,
+    "spoon": 4
+  },
+  "final_plan_opened": false,
+  "groups": 20,
+  "labels_joined": false,
+  "lock_sha256": "14e49739adb08673b7b9f00b789b7450734da9b79c315cdd72c33babe988971e",
+  "models": [
+    "logistic_reference"
+  ],
+  "models_trained": 0,
+  "new_simulation_trials": 0,
+  "prediction_directory": "results/final_evaluation_development_v1/predictions",
+  "purpose": "development",
+  "rows": 320
+}

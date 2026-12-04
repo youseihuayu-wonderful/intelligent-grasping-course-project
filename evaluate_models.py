@@ -19,6 +19,7 @@ import numpy as np
 
 from baseline import FEATURES, load_dataset, validation_metrics
 from evaluation_submission import load_submission
+from evaluation_statistics import calibration_statistics
 from evaluation_uncertainty import METRICS, grouped_bootstrap
 
 ROOT = Path(__file__).resolve().parent
@@ -71,19 +72,11 @@ def support(rows):
 
 def calibration_bins(rows, probabilities):
     require(len(rows) == len(probabilities) and bool(rows), "Calibration needs aligned nonempty rows")
-    buckets = [[] for _ in range(10)]
     for row, p in zip(rows, probabilities, strict=True):
         require(row["split"] == "validation" and math.isfinite(p) and 0 <= p <= 1
                 and row["success"] in ("0", "1", 0, 1),
                 "Calibration requires validation labels and valid probabilities")
-        buckets[min(int(p*10), 9)].append((float(p), int(row["success"])))
-    result = []
-    for index, pairs in enumerate(buckets):
-        result.append({"bin": index, "lower": index/10, "upper": (index+1)/10,
-                       "right_closed": index == 9, "count": len(pairs),
-                       "mean_p_success": math.fsum(p for p, _ in pairs)/len(pairs) if pairs else None,
-                       "observed_success_fraction": sum(y for _, y in pairs)/len(pairs) if pairs else None})
-    return result
+    return calibration_statistics([row["success"] for row in rows], probabilities)
 
 
 def error_cases(rows, probabilities, source):

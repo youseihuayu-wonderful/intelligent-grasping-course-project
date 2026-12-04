@@ -1,0 +1,44 @@
+{
+  "scope": "Development-only trusted inference of two specifically known archived artifacts; no new training or final approval.",
+  "reviewed_by": "Assistant-led source review at Shihua Yu's request",
+  "original_rf": {
+    "artifact_snapshot": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+    "reported_source_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+    "declared_source_and_environment_files_matched": 9,
+    "training_protocol_hashes_matched": 2,
+    "python_helpers_in_review_registry": 7,
+    "selected_candidate": 8,
+    "candidate_count": 12,
+    "fold_fits_recorded": 36,
+    "original_submission_helper_sha256": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+    "reproduction_helper_not_substituted": true
+  },
+  "logistic_reference": {
+    "source_snapshot_resolved_by_code_hash": "22e31eed35a1640b03a0c0008633a81ef874165a",
+    "code_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "source_revision_recorded_by_producer": false,
+    "candidate_C_values": [0.1, 1.0, 10.0],
+    "selected_C": 0.1,
+    "project_local_imports_in_archived_training_entry": [],
+    "new_twelve_C_primary_route": false
+  },
+  "source_findings": [
+    "Both fitting paths filter TRAIN before constructing training features and labels.",
+    "The frozen grouped folds are validated and remapped to TRAIN-local indices.",
+    "Each RF fold constructs a fresh DictVectorizer/RandomForest pipeline; LR searches the full DictVectorizer/StandardScaler/Logistic pipeline.",
+    "feature_dict projects exactly the eleven allowed pre-grasp inputs; identities, labels and diagnostics are excluded.",
+    "Validation prediction follows selection and TRAIN-only refitting.",
+    "Original helper identities were independently checked rather than assumed equal to the Windows reproduction."
+  ],
+  "limitations": [
+    "Source/report/hash consistency does not prove the complete historical training execution.",
+    "The LR report lacks recorded source-revision and lock identities; archived matching files are context, not invented producer records.",
+    "Prior known-artifact inference replay was not rerun by the source reviewer; the new public-pilot integration is a separate execution.",
+    "Binary hashes and sizes are pinned from published declarations; materialization must independently verify the downloaded bytes before inference.",
+    "This basis does not authorize arbitrary pickle files, other models or independent-final purpose."
+  ],
+  "model_deserialization_during_source_review": false,
+  "training_runs_during_source_review": 0,
+  "simulation_runs_during_source_review": 0,
+  "sealed_final_inputs_accessed": false
+}

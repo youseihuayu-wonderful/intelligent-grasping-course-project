@@ -2,6 +2,8 @@
 
 Execution update: the separate development pilot has now been completed and audited; see [its actual results and evidence](DEVELOPMENT_PILOT.md). This page preserves the preregistered design and its design-only verification history. The independent final test remains unexecuted and sealed.
 
+Evaluation-runner update: [the separate reviewed-model/locked-prediction entry points](FINAL_EVALUATION.md) have been implemented and rehearsed only on the public development pilot. This does not execute, reveal or replace this preregistered final design.
+
 ## 1. Research question and scope
 
 How well do the frozen course classifiers predict **single-object grasp-and-hold success** under new initial poses and new latent execution errors in the existing five-family MuJoCo/Panda domain?
