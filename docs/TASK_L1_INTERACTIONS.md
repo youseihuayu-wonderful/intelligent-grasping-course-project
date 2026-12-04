@@ -23,7 +23,9 @@ The conclusion should explain whether interactions helped and whether retained t
 
 - Before fitting, record the 45-pair list, a fixed L1-compatible solver, convergence settings, coefficient-reporting tolerance and environment in a reviewed plan.
 - Use frozen `data/v1` and its three grouped TRAIN folds. Fit encoding and scaling inside each training fold only.
-- Match solver settings, seed 5644, CPU/one job and the existing [12-value Logistic C grid](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/blob/main/protocols/model_training_v1.json) across both routes. Select each route independently by mean CV log loss; exact ties use the lowest candidate index.
+- **Model settings:** Set `C` on `LogisticRegression` for each candidate. Keep the same L1-compatible solver, convergence settings and `random_state=5644` across routes (e.g. `solver="saga", l1_ratio=1.0`).
+- **C search:** Reuse only the [12-value Logistic C grid](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/blob/main/protocols/model_training_v1.json), not its L2 fixed settings. Search outside the classifier using the same frozen folds; choose each route's C independently by mean CV log loss, breaking exact ties by lowest candidate index.
+- **Execution:** Run on CPU with one search job (`GridSearchCV(n_jobs=1)` or a sequential loop). `LogisticRegression.n_jobs` has no effect in sklearn 1.9.1.
 - Refit each selected model once on TRAIN, then score the same 640 validation rows. Keep original identities and the shared prediction schema; predict success at `p_success >= 0.5`.
 - Do not tune on validation, use either test set or append the pilot. Preserve frozen data and earlier results. All-zero L1 coefficients are a valid intercept-only model; do not force feature retention.
 
