@@ -1,0 +1,2 @@
+{"event": "refit", "model_id": "random_forest", "candidate_index": 4, "status": "completed", "elapsed_s": 0.5458436999906553}
+{"event": "refit_reused", "model_id": "random_forest_accuracy", "candidate_index": 4, "status": "completed"}

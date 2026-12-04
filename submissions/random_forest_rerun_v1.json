@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "random_forest",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv",
+      "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11"
+    },
+    "run_report": {
+      "path": "../results/random_forest_rerun_v1/models/random_forest/report.json",
+      "sha256": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681"
+    },
+    "training_code": {
+      "path": "../train_random_forest.py",
+      "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+    },
+    "model_artifact": {
+      "path": "../results/random_forest_rerun_v1/models/random_forest/model.joblib",
+      "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14"
+    }
+  }
+}
