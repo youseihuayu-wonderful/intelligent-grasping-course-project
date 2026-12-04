@@ -1,2 +1,5 @@
 # Preserve frozen dataset files byte-for-byte for SHA-256 validation.
 data/v1/** -text
+
+# Preserve the derived split CSVs and their hash manifest on Windows too.
+results/data_access_v1/** -text

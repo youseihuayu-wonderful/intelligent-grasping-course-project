@@ -12,6 +12,7 @@ The animation loops through the complete recorded Experiment 2 mission. It uses 
 
 ## Start here
 
+- **[Data quick start — X, y, groups and fixed CV](docs/DATA_ACCESS.md)** — shared loader, fold-local sklearn preprocessing example, and [separate raw train/validation/historical-test CSVs](results/data_access_v1/). Original data, labels and split assignments are unchanged.
 - **[Revised proposal and supplementary study plan — share with the team](docs/proposal/README.md)** — English I–VI proposal and explicit experiment additions; readable Markdown, reviewed PDF, editable Word and LaTeX. Planned work is distinguished from completed evidence.
 - **[Executed LASSO selection + Logistic Regression](results/lasso_logistic_v1/summary.md)** — real 12-candidate grouped CV, fitted model, all coefficients and validation predictions; [reproduce and interpret](docs/MODEL_TRAINING_AND_DELIVERY.md#9-executed-lasso-route), [shared comparison](results/lasso_validation_comparison_v1/summary.md). All 11 raw predictors remain represented; this is not a claim of useful raw-feature reduction.
 - **[Nested fewer-feature Logistic/LASSO comparison](docs/SPARSE_FEATURE_EXPERIMENT.md#executed-results)** — 11-to-5 raw-input refit and conditional OOF uncertainty; feature-quality preservation is not yet established and the final test remains sealed. [LR-only shared validation results](results/sparse_linear_validation_v2/summary.md).

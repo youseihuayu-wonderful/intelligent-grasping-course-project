@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "kind": "derived_raw_csv_views_of_frozen_v1",
+  "dataset_version": "v1",
+  "source_package_sha256": {
+    "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+  },
+  "files": {
+    "train.csv": {
+      "source_split": "train",
+      "rows": 2560,
+      "groups": 160,
+      "bytes": 941428,
+      "sha256": "6089e6bcc5960539e32a2cf2afd2c17e3494c36a7d187b4728af1f3452cfe390",
+      "readback_verified": true,
+      "development_use": true
+    },
+    "validation.csv": {
+      "source_split": "validation",
+      "rows": 640,
+      "groups": 40,
+      "bytes": 238563,
+      "sha256": "549b2624071e3bce9ad8d7db7ef48f8360a37702a988eebe01441e07742456fa",
+      "readback_verified": true,
+      "development_use": true
+    },
+    "historical_test.csv": {
+      "source_split": "test",
+      "rows": 640,
+      "groups": 40,
+      "bytes": 234873,
+      "sha256": "c3fe192a07df5e08c99b7968f69426b2cb82e6884deb886d549e6467dc9b2fce",
+      "readback_verified": true,
+      "development_use": false
+    }
+  },
+  "columns": [
+    "row_index",
+    "trial_id",
+    "group_id",
+    "split",
+    "target",
+    "scale",
+    "mass_kg",
+    "sliding_friction",
+    "x_m",
+    "y_m",
+    "yaw_rad",
+    "opening_m",
+    "closing_force_n",
+    "close_trigger_m",
+    "descent_speed_m_s",
+    "success",
+    "execution_sim_s",
+    "evidence_source"
+  ],
+  "approved_features": [
+    "target",
+    "scale",
+    "mass_kg",
+    "sliding_friction",
+    "x_m",
+    "y_m",
+    "yaw_rad",
+    "opening_m",
+    "closing_force_n",
+    "close_trigger_m",
+    "descent_speed_m_s"
+  ],
+  "label": "success",
+  "tracking_columns": [
+    "row_index",
+    "trial_id",
+    "group_id",
+    "split"
+  ],
+  "cv": "Use load_development_data()['cv']: frozen TRAIN-local arrays, never global IDs on train.csv",
+  "source_sha256": {
+    "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+    "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "original_row_order_and_values_preserved": true,
+  "resplit": false,
+  "encoding_or_scaling_applied": false,
+  "new_trials": 0,
+  "historical_test_notice": "Already public/inspected; not for current tuning/scoring and not the sealed final test.",
+  "sealed_final_inputs_accessed": false
+}
