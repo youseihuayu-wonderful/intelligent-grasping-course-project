@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "excludes_self": true,
+  "files": {
+    "audit_conclusion.json": "258ce2dd970c4d012d8f0e8f766c5b5d66b5de45a19d8d904767206a2cb9644b",
+    "comparison.csv": "e855bd8861283cca7f4a7a9a8ee0f8e589fa25a8e1715684a3fa39d8017c9fb1",
+    "disagreements.csv": "2773b7d7004e3a05d4d27a9e316a0b0b0de346faa8d3941da7d2dac0b96274a3",
+    "input_integrity.json": "aeb228ce5d96da3ebecfddc47e33e5a03195aadc83f20800e51451c1f2260b77",
+    "paired_uncertainty.json": "66897a6d8d0fcbbe57a018a568d3cefb3c501d774cac8a33dda40053e78e96f9",
+    "replay/franco_x86_reproduction.diagnostics.json": "2e82c41eee36a31c3854c4cb443cd58f29b366e64269055e7c04dad5c10bf4f9",
+    "replay/original_published_rf.diagnostics.json": "2e82c41eee36a31c3854c4cb443cd58f29b366e64269055e7c04dad5c10bf4f9",
+    "replay_record.json": "90e0672cea962c6f7c55d823bd481754f49281a989b3e7c53cafc32dad508e49",
+    "source_cv_review.json": "957dc19e57598262b2e568cd3c4f71474a94b2d62d332d050d00aed92c51f701"
+  }
+}

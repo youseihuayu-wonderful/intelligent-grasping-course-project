@@ -1,0 +1,5 @@
+{
+  "text": "<python-prefix>/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 1] Operation not permitted.  joblib will operate in serial mode\n  warnings.warn(\"%s.  joblib will operate in serial mode\" % (e,))\n",
+  "raw_sha256": "45ae4470150c3fe846be7008ff6e3a48b0245d0ef06128fb67e5cd43b87ee2cd",
+  "normalized": true
+}
