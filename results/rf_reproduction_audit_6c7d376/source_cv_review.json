@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "candidate_count": 12,
+  "fold_records": 36,
+  "selected_candidate": 4,
+  "selected_parameters": {
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  "selected_mean_cv_log_loss": 0.4807694448574072,
+  "selected_mean_cv_accuracy": 0.770454810156068,
+  "distinct_refits": 1,
+  "refit_reuses": 1,
+  "evidence": {
+    "canonical_global_and_train_local_folds": true,
+    "train_rows_held_out_once": 2560,
+    "fit_rows": [
+      1712,
+      1712,
+      1696
+    ],
+    "held_out_rows": [
+      848,
+      848,
+      864
+    ],
+    "cv_journal_events": 48,
+    "refit_journal_events": 2,
+    "source_inventory_files": 9,
+    "source_parsed_not_executed": true,
+    "encoded_features": [
+      "close_trigger_m",
+      "closing_force_n",
+      "descent_speed_m_s",
+      "mass_kg",
+      "opening_m",
+      "scale",
+      "sliding_friction",
+      "target=bottle",
+      "target=bowl",
+      "target=glass",
+      "target=pen",
+      "target=spoon",
+      "x_m",
+      "y_m",
+      "yaw_rad"
+    ],
+    "recorded_search_jobs": 1,
+    "recorded_estimator_jobs": 1,
+    "recorded_native_threadpool_capacities": [
+      22,
+      22,
+      22
+    ],
+    "process_wide_single_threading_demonstrated": false,
+    "complete_console_evidence_supplied": false
+  },
+  "limits": [
+    "Source and saved-record consistency do not prove historical training execution.",
+    "No complete stdout/stderr was supplied; structured journals cannot establish universal warning absence.",
+    "Recorded n_jobs=1 does not guarantee whole-process single threading; native pool capacities are not observed utilization.",
+    "No training, model deserialization, independent Linux run or sealed-test evaluation is performed by this CV audit."
+  ]
+}
