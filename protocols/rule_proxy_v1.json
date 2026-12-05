@@ -113,6 +113,8 @@
     "choice": "original published RF run, log-loss route, reused as published (not rerun)",
     "source_branch": "random-forest",
     "source_commit": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+    "training_source_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+    "provenance_note": "source_commit is where the run's files were archived; training_source_revision is the revision the original run recorded as its training source. The RF training code is unchanged between the two.",
     "platform_of_original_run": "macOS arm64",
     "selected_candidate": {
       "candidate_index": 8,
@@ -154,6 +156,8 @@
     "role": "secondary, reported separately as a reproduction result; not used for the disagreement analysis",
     "choice": "x86 rerun of the same reviewed RF code",
     "source_commit": "7f52bc3d6c5b17fd2e73436ae02dbf95c38fc466",
+    "artifact_commit": "6c7d376864e12508034a537f0fb6fb5d97bff1f7",
+    "provenance_note": "source_commit is the code revision the reproduction was run from; artifact_commit is where its files were committed on the random-forest branch.",
     "command": "uv run --locked python train_random_forest.py --output results/random_forest_rerun_v1",
     "selected_candidate": {
       "candidate_index": 4,
@@ -161,14 +165,36 @@
       "max_features": "sqrt",
       "min_samples_leaf": 1
     },
-    "artifact_sha256": {
-      "results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
-      "results/random_forest_rerun_v1/models/random_forest/report.json": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681",
-      "results/random_forest_rerun_v1/models/random_forest/model.joblib": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
-      "submissions/random_forest_rerun_v1.json": "486f82b740eba9102e9536c94b18e3b9ad2f537a208c9a4bc35f3083ebf42feb"
-    },
-    "storage": "retained locally unchanged and never regenerated; referenced by the hashes above",
-    "note": "Windows x86 and Linux x86 reruns agree exactly and select candidate 4; the original macOS arm64 run selected candidate 8. The two candidates are a near-tie in mean CV log loss (0.48017 vs 0.48077); the difference is platform-associated numerical variation, exact cause not isolated."
+    "note": "Windows x86 and Linux x86 reruns agree exactly and select candidate 4; the original macOS arm64 run selected candidate 8. The two candidates are a near-tie in mean CV log loss (0.48017 vs 0.48077); the difference is platform-associated numerical variation, exact cause not isolated.",
+    "artifacts": [
+      {
+        "path": "results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv",
+        "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/6c7d376864e12508034a537f0fb6fb5d97bff1f7/results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv"
+      },
+      {
+        "path": "results/random_forest_rerun_v1/models/random_forest/report.json",
+        "sha256": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/6c7d376864e12508034a537f0fb6fb5d97bff1f7/results/random_forest_rerun_v1/models/random_forest/report.json"
+      },
+      {
+        "path": "results/random_forest_rerun_v1/models/random_forest/model.joblib",
+        "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/6c7d376864e12508034a537f0fb6fb5d97bff1f7/results/random_forest_rerun_v1/models/random_forest/model.joblib"
+      },
+      {
+        "path": "submissions/random_forest_rerun_v1.json",
+        "sha256": "486f82b740eba9102e9536c94b18e3b9ad2f537a208c9a4bc35f3083ebf42feb",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/6c7d376864e12508034a537f0fb6fb5d97bff1f7/submissions/random_forest_rerun_v1.json"
+      },
+      {
+        "path": "train_random_forest.py",
+        "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+        "download": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/6c7d376864e12508034a537f0fb6fb5d97bff1f7/train_random_forest.py"
+      }
+    ],
+    "storage": "committed on the random-forest branch at artifact_commit; not committed to this branch",
+    "local_retrieval": "git restore --source=6c7d376864e12508034a537f0fb6fb5d97bff1f7 -- results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv results/random_forest_rerun_v1/models/random_forest/report.json results/random_forest_rerun_v1/models/random_forest/model.joblib submissions/random_forest_rerun_v1.json train_random_forest.py  (restored files stay uncommitted; hashes are checked before use)"
   },
   "evaluation": {
     "tool": "evaluate_models.py with both strict submissions",
