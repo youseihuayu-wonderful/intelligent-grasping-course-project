@@ -1,0 +1,382 @@
+{
+  "bottle": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.24611221313476564,
+        "confusion_matrix": [
+          [
+            72,
+            0
+          ],
+          [
+            56,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6853517757604666,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.7956349206349207,
+        "brier": 0.14415528871227887,
+        "confusion_matrix": [
+          [
+            67,
+            5
+          ],
+          [
+            19,
+            37
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9305555555555556,
+        "log_loss": 0.44464954951540925,
+        "roc_auc": 0.9002976190476191,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.7440476190476191,
+        "brier": 0.17252997940368414,
+        "confusion_matrix": [
+          [
+            66,
+            6
+          ],
+          [
+            24,
+            32
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9166666666666666,
+        "log_loss": 0.520345177919746,
+        "roc_auc": 0.886656746031746,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 72,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 56
+    }
+  },
+  "bowl": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.23150039672851563,
+        "confusion_matrix": [
+          [
+            86,
+            0
+          ],
+          [
+            42,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6559524029677052,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.6378737541528239,
+        "brier": 0.14131495694411733,
+        "confusion_matrix": [
+          [
+            79,
+            7
+          ],
+          [
+            27,
+            15
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9186046511627907,
+        "log_loss": 0.43324856264936207,
+        "roc_auc": 0.893687707641196,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.5714285714285714,
+        "brier": 0.16629996300701247,
+        "confusion_matrix": [
+          [
+            86,
+            0
+          ],
+          [
+            36,
+            6
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.50502989116436,
+        "roc_auc": 0.9523809523809523,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 86,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 42
+    }
+  },
+  "glass": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.21897598266601562,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6307529405739095,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.9333333333333333,
+        "brier": 0.06372279863935237,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            4,
+            26
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.2534148448547857,
+        "roc_auc": 0.980952380952381,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.5666666666666667,
+        "brier": 0.1101229006254428,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            26,
+            4
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.36943123962230684,
+        "roc_auc": 0.9802721088435374,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 98,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 30
+    }
+  },
+  "pen": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.2701173400878906,
+        "confusion_matrix": [
+          [
+            49,
+            0
+          ],
+          [
+            79,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.7336507453485754,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.7058899509170757,
+        "brier": 0.18799680054681628,
+        "confusion_matrix": [
+          [
+            27,
+            22
+          ],
+          [
+            11,
+            68
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5510204081632653,
+        "log_loss": 0.5598617707007739,
+        "roc_auc": 0.7580728493929217,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.44342547145440453,
+        "brier": 0.2760733085084523,
+        "confusion_matrix": [
+          [
+            5,
+            44
+          ],
+          [
+            17,
+            62
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.10204081632653061,
+        "log_loss": 0.7607893005308792,
+        "roc_auc": 0.3589511754068716,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 49,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 79
+    }
+  },
+  "spoon": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.2252381896972656,
+        "confusion_matrix": [
+          [
+            92,
+            0
+          ],
+          [
+            36,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6433526717708073,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.7016908212560387,
+        "brier": 0.14238420035583296,
+        "confusion_matrix": [
+          [
+            78,
+            14
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8478260869565217,
+        "log_loss": 0.4383889077314229,
+        "roc_auc": 0.857487922705314,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.6352657004830917,
+        "brier": 0.21985603038438042,
+        "confusion_matrix": [
+          [
+            53,
+            39
+          ],
+          [
+            11,
+            25
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5760869565217391,
+        "log_loss": 0.6299403921765678,
+        "roc_auc": 0.7176932367149759,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 92,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 36
+    }
+  }
+}

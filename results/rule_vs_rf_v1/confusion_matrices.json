@@ -1,0 +1,62 @@
+{
+  "constant_train_prior": {
+    "matrix": [
+      [
+        397,
+        0
+      ],
+      [
+        243,
+        0
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "random_forest": {
+    "matrix": [
+      [
+        346,
+        51
+      ],
+      [
+        70,
+        173
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  },
+  "rule_proxy": {
+    "matrix": [
+      [
+        308,
+        89
+      ],
+      [
+        114,
+        129
+      ]
+    ],
+    "predicted_column_labels": [
+      0,
+      1
+    ],
+    "true_row_labels": [
+      0,
+      1
+    ]
+  }
+}
