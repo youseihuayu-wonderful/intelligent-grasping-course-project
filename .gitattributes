@@ -1,3 +1,6 @@
+# Preserve the standalone research page and its checked archive bytes.
+research/rsi/** -text
+
 # Preserve the raw handoff evidence, including producer line endings.
 results/rf_reproduction_audit_handoff_v1/** -text
 

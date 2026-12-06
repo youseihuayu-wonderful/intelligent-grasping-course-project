@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "simulation_only_rsi_research_archive",
+  "branch": "research/rsi-for-robotics",
+  "base_commit": "fefd588b38bb554cb98640c4edd735beeeebf578",
+  "status": "literature_analysis_and_proposed_plan_not_implemented_rsi",
+  "source_paper": {
+    "title": "MolRSI: A Recursive Self-Improving AI agent for Molecular Discovery",
+    "arxiv": "2610.39714",
+    "version": "v2",
+    "version_date": "2026-10-30",
+    "url": "https://arxiv.org/html/2610.39714v2"
+  },
+  "current_scope": "MuJoCo simulation only; hardware is not a current milestone or acceptance requirement",
+  "existing_course_dataset_sha256": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+  "existing_course_data_or_splits_modified": false,
+  "sealed_final_inputs_accessed": false,
+  "new_implemented_agent_components": [],
+  "math_renderer": {
+    "name": "KaTeX",
+    "version": "0.16.22",
+    "prerendered": true,
+    "embedded_woff2_fonts": 20,
+    "licenses": "Original MIT license texts are embedded in the HTML."
+  },
+  "excludes_self": true,
+  "files": {
+    "MolRSI_Robotics_RSI_Research_Directions.html": {
+      "bytes": 492581,
+      "sha256": "9a45765da53c84702e2f5080f5a0fe93dd61249d4f76ca4a68165f2293be0787"
+    },
+    "README.md": {
+      "bytes": 2656,
+      "sha256": "1f89cfc976df94694f1635b9196fe2477b18205230ffcf5566de333519e712f8"
+    },
+    "RESEARCH_PLAN.md": {
+      "bytes": 15560,
+      "sha256": "c6a21f393926ee5c0df647ae05b6a9cc99e449fc1c4aafe9f22a42ab930c6e2e"
+    },
+    "verification.json": {
+      "bytes": 2428,
+      "sha256": "6f4d09ac61606bdad980cbecb41d480e921aae5849a7e9cd3c79b70b893e1bd5"
+    }
+  }
+}

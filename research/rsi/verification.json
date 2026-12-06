@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-06T23:26:22.685458+00:00",
+  "scope": "HTML/document archive verification only, not RSI implementation or robotics experiment evidence",
+  "page": "MolRSI_Robotics_RSI_Research_Directions.html",
+  "page_sha256": "9a45765da53c84702e2f5080f5a0fe93dd61249d4f76ca4a68165f2293be0787",
+  "observed_browser_checks": {
+    "engine": "Chromium; native CDP media emulation used for preference testing",
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "direction_panels_checked_per_language": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5"
+    ],
+    "fields_per_direction": 8,
+    "chapter_navigation_links_checked": 8,
+    "rendered_equations": 7,
+    "controls": [
+      "single-step",
+      "seven-stage cycle",
+      "play",
+      "pause",
+      "reset",
+      "language-state preservation",
+      "live reduced-motion preference",
+      "offscreen pause"
+    ],
+    "mobile_viewports_css_pixels": [
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 287,
+        "height": 844
+      }
+    ],
+    "mobile_languages_checked": [
+      "zh-CN",
+      "en"
+    ],
+    "horizontal_page_overflow_observed": false,
+    "offline_reloads_checked": [
+      {
+        "copy": "Downloads",
+        "languages": [
+          "zh-CN",
+          "en"
+        ]
+      },
+      {
+        "copy": "Desktop",
+        "languages": [
+          "zh-CN",
+          "en"
+        ]
+      }
+    ],
+    "external_runtime_resource_requests": 0,
+    "uncaught_browser_errors_observed": 0,
+    "simulation_only_scope_notice_rendered": true,
+    "raw_latex_placeholders_visible": false
+  },
+  "local_copy_identity": {
+    "desktop_downloads_repository_bytes_equal": true,
+    "sha256": "9a45765da53c84702e2f5080f5a0fe93dd61249d4f76ca4a68165f2293be0787"
+  },
+  "research_status": {
+    "agent_implementation_delivered": false,
+    "new_classifier_fits": 0,
+    "new_simulation_trials": 0,
+    "llm_calls_from_page": 0,
+    "hardware_trials": 0,
+    "sealed_test_accessed": false
+  },
+  "limits": [
+    "Browser checks validate the reading surface, not the scientific hypotheses.",
+    "The conceptual animation is not a running robot, LLM or workflow optimizer.",
+    "Source papers were read but their systems and experiments were not reproduced.",
+    "External citation links require network access; the reading surface and its controls do not."
+  ]
+}

@@ -1,5 +1,7 @@
 # Intelligent Grasping — Course Project
 
+> **Simulation-only RSI research branch:** [Read the bilingual analysis and next-step plan](research/rsi/README.md). This is a separate, unimplemented research extension; it does not change the frozen course data or report new RSI results.
+
 A lightweight, reproducible machine-learning foundation for predicting whether a simulated Panda grasp will succeed. This repository supplies a frozen CSV, shared evaluation rules and executed Logistic and LASSO-selector-plus-Logistic reference routes, including a nested sparse-feature exploration. Training remains CSV-only; the recorded demonstration below links to the separate live simulation runtime. Assistant-produced reference work is disclosed, not presented as independently authored student submissions.
 
 ## Simulation demo
