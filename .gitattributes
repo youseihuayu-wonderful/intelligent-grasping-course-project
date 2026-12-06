@@ -1,2 +1,5 @@
 # Preserve frozen dataset files byte-for-byte for SHA-256 validation.
 data/v1/** -text
+
+# Preserve the raw handoff evidence, including producer line endings.
+results/rf_reproduction_audit_handoff_v1/** -text

@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "record_id": "rf_reproduction_audit_handoff_v1",
+  "recorded_at_utc": "2026-12-06T14:42:36.878909+00:00",
+  "status": "rf_audit_handoff_resolved_with_documented_limits",
+  "scope": "Supplement to PR #6 RF reproduction audit only; not acceptance of the physical-proxy model in PR #4, a new training run, or a final-test result.",
+  "original_audit": {
+    "path": "results/rf_reproduction_audit_6c7d376/audit_conclusion.json",
+    "sha256": "258ce2dd970c4d012d8f0e8f766c5b5d66b5de45a19d8d904767206a2cb9644b",
+    "audited_at_utc": "2026-12-04T04:58:21.961708+00:00",
+    "status_preserved": "accepted_as_secondary_rf_reproduction",
+    "manifest_path": "results/rf_reproduction_audit_6c7d376/evidence_manifest.json",
+    "manifest_sha256": "cc24f6467a36eb7f295c31c23ec876d1f52393c21f7acd2d2a140b1bbee3a80d",
+    "snapshot_modified": false,
+    "historical_files_verified": 9,
+    "interpretation": "The old remaining_handoff list is an as-of-audit snapshot. This supplement resolves the producer-output request with limits and clarifies the current plan reference; PR #4 remains separate."
+  },
+  "producer_response": {
+    "file": "evidence/franco_pr6_comment.json",
+    "author": "FrancescoDM6",
+    "comment_id": 7429986070,
+    "created_at": "2026-12-05T02:10:36Z",
+    "updated_at": "2026-12-05T02:10:36Z",
+    "url": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/6#issuecomment-7429986070",
+    "capture_note": "GitHub comment API response archived as received; the live comment is mutable, so its snapshot is hashed in the evidence manifest."
+  },
+  "producer_output_handoff": {
+    "status": "resolved_by_console_copy_and_explicit_retention_limits",
+    "console_file": "evidence/random_forest_rerun_v1_console.txt",
+    "console_revision": "3615369312749e77da7db79b3a61c4095b66824c",
+    "provenance": "Producer-declared copy of stdout displayed in a PowerShell session, not an independently captured stdout/stderr stream.",
+    "independent_static_checks": {
+      "complete_console_summary_matches_pinned_report": true,
+      "candidate_rows_match_pinned_cv_csv": 12,
+      "fold_pipeline_fits_recorded": 36,
+      "selected_candidate_index": 4,
+      "elapsed_s": 39.46771670000453,
+      "validation_metrics_match_original_audit": true
+    },
+    "stderr_retained_separately": false,
+    "producer_declaration": "PowerShell displayed both streams in the same window; the producer reports nothing else appeared.",
+    "warning_absence_independently_established": false,
+    "historical_attempts": [
+      {
+        "description": "Earlier same-machine attempt failed the plan-bytes check because of line endings before fitting.",
+        "evidence_class": "producer_declaration",
+        "independently_replayed": false
+      },
+      {
+        "description": "Another complete run before the Windows path fix reportedly had identical CV losses and predictions; its output folder was deleted and replaced by the committed run.",
+        "evidence_class": "producer_declaration",
+        "earlier_output_folder_retained": false,
+        "reported_equality_independently_verified": false
+      }
+    ],
+    "budget_interpretation": "The 12 candidates, 36 folds and one selected refit describe the committed run, not every historical attempt or the total development compute."
+  },
+  "physical_proxy_plan_reference": {
+    "status": "reference_corrected_without_methodology_change",
+    "historical_recorded_commit": "3ac9025b61bf3fc0433db416f3650d6b9ba04611",
+    "current_frozen_plan_commit": "fe92f861002c19763e4f26f057eed383153c5be8",
+    "current_frozen_plan_sha256": "b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77",
+    "old_snapshot": "evidence/rule_proxy_plan_3ac9025.json",
+    "new_snapshot": "evidence/rule_proxy_plan_fe92f86.json",
+    "independent_structural_comparison": {
+      "unchanged_top_level_sections": [
+        "approval_record",
+        "assignment",
+        "assistance",
+        "base_protocol",
+        "boundaries",
+        "data",
+        "disagreement_analysis",
+        "evaluation",
+        "model",
+        "outputs",
+        "owner",
+        "plan_id",
+        "prediction_contract",
+        "review",
+        "reviewer",
+        "rule",
+        "schema_version",
+        "selection",
+        "status",
+        "submission_metadata"
+      ],
+      "primary_rf_reference_identical_after_removing_added_training_revision_and_provenance_note": true,
+      "secondary_rf_configuration_identical_after_normalizing_provenance_and_artifact_storage": true,
+      "previously_pinned_artifact_hashes_unchanged": 4,
+      "additional_training_code_hash_matches_previously_audited_source": true,
+      "download_urls_pin_the_recorded_artifact_commit": true,
+      "old_storage_description": "retained locally unchanged and never regenerated; referenced by the hashes above",
+      "new_storage_description": "committed on the random-forest branch at artifact_commit; not committed to this branch"
+    },
+    "training_timing": {
+      "claim": "The producer states fe92f86 was committed before physical-proxy fitting.",
+      "evidence_class": "producer_declaration",
+      "independently_proves_complete_training_history": false
+    },
+    "accepts_pr4_model_or_results": false
+  },
+  "sources": [
+    {
+      "file": "evidence/random_forest_rerun_v1_console.txt",
+      "bytes": 4599,
+      "sha256": "4f841da29e899d076fb827870fd5798c91f7db7ed3456ba08724b29c1b4a2aae",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/3615369312749e77da7db79b3a61c4095b66824c/results/random_forest_rerun_v1_console.txt",
+      "revision": "3615369312749e77da7db79b3a61c4095b66824c",
+      "repository_path": "results/random_forest_rerun_v1_console.txt"
+    },
+    {
+      "file": "evidence/rule_proxy_plan_3ac9025.json",
+      "bytes": 11649,
+      "sha256": "6634bf7151fbf0dbb07e37f2d8ad6fad8c026e8a02b9d5ad81a8d6e2c24ae671",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/3ac9025b61bf3fc0433db416f3650d6b9ba04611/protocols/rule_proxy_v1.json",
+      "revision": "3ac9025b61bf3fc0433db416f3650d6b9ba04611",
+      "repository_path": "protocols/rule_proxy_v1.json"
+    },
+    {
+      "file": "evidence/rule_proxy_plan_fe92f86.json",
+      "bytes": 13955,
+      "sha256": "b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/fe92f861002c19763e4f26f057eed383153c5be8/protocols/rule_proxy_v1.json",
+      "revision": "fe92f861002c19763e4f26f057eed383153c5be8",
+      "repository_path": "protocols/rule_proxy_v1.json"
+    },
+    {
+      "file": "evidence/rf_reproduction_report.json",
+      "bytes": 2230,
+      "sha256": "2f7e75d07724e833b7cce603a3b83defd860fa70b515db679f25b952ad7be32b",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/6c7d376864e12508034a537f0fb6fb5d97bff1f7/results/random_forest_rerun_v1/report.json",
+      "revision": "6c7d376864e12508034a537f0fb6fb5d97bff1f7",
+      "repository_path": "results/random_forest_rerun_v1/report.json"
+    },
+    {
+      "file": "evidence/rf_reproduction_cv_results.csv",
+      "bytes": 2122,
+      "sha256": "99bec034a380f1480d7313a3f5cbdf4dba4c0a2ad7c36581d4da6443e4b660e5",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/6c7d376864e12508034a537f0fb6fb5d97bff1f7/results/random_forest_rerun_v1/cv_results.csv",
+      "revision": "6c7d376864e12508034a537f0fb6fb5d97bff1f7",
+      "repository_path": "results/random_forest_rerun_v1/cv_results.csv"
+    },
+    {
+      "file": "evidence/franco_pr6_comment.json",
+      "bytes": 2877,
+      "sha256": "fae07d9ada0b2776a2687eb2049fae8cc664daf97765366ccdf35973c9b11011",
+      "url": "https://api.github.com/repos/youseihuayu-wonderful/intelligent-grasping-course-project/issues/comments/7429986070",
+      "html_url": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/6#issuecomment-7429986070",
+      "revision": null,
+      "source_kind": "mutable_comment_snapshot"
+    }
+  ],
+  "merge_recommendation": {
+    "pr_number": 6,
+    "scope": "RF audit tooling, existing acceptance evidence, and this handoff supplement only.",
+    "blocking_rf_handoff_items_remaining": [],
+    "recommendation": "Suitable for user review and merge while retaining the stated limits; original RF candidate 8 remains primary and the reproduction candidate 4 remains secondary.",
+    "pr4_acceptance": "Separate independent model/source/prediction review still required.",
+    "merge_performed": false
+  },
+  "limits": [
+    "Copied terminal output is supporting evidence, not a complete independent raw capture of both producer streams.",
+    "Deleted early-run artifacts cannot be independently compared; complete historical run count and warning absence are not established.",
+    "Plan-difference checks establish unchanged recorded methodology, not complete historical training execution.",
+    "The original audit interpretation, uncertainty limits and scope remain unchanged.",
+    "No new independent generalization, physical-execution or private-final-test claim is made."
+  ],
+  "execution": {
+    "training_runs": 0,
+    "simulation_runs": 0,
+    "model_deserializations": 0,
+    "sealed_final_inputs_accessed": false
+  }
+}
