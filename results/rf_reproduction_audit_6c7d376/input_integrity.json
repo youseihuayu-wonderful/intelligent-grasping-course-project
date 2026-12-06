@@ -1,0 +1,311 @@
+{
+  "protocol_sha256": "aee0f7274af6474413402fb497dde2c629e06a321034f2efa885092bee4dd45e",
+  "files": [
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/artifact_hashes.json",
+      "bytes": 1447,
+      "sha256": "aaf521abee5647f1d96affdcfb70b4990d247556db8d39725629206831f630d2",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_folds.json",
+      "bytes": 699470,
+      "sha256": "d58a261f27d6b13b2e5d9b23b9297448834c6355f7b9af354ee1d7ede4b3ef88",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_progress.jsonl",
+      "bytes": 73397,
+      "sha256": "e0be8d8652be1870fb511e51dc96e555c543132933586380f51cd4dee9d94105",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_results.csv",
+      "bytes": 2122,
+      "sha256": "99bec034a380f1480d7313a3f5cbdf4dba4c0a2ad7c36581d4da6443e4b660e5",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_results.json",
+      "bytes": 61482,
+      "sha256": "6deefa84b188ce44948da0406359aca60606d799316fc1a0349ffd99425025b8",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest/report.json",
+      "bytes": 88250,
+      "sha256": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv",
+      "bytes": 103327,
+      "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest_accuracy/report.json",
+      "bytes": 88281,
+      "sha256": "62430e260d25b67e564730016d02ed50c9e727579609a6099c1d69215727e72a",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest_accuracy/validation_predictions.csv",
+      "bytes": 103327,
+      "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/refit_progress.jsonl",
+      "bytes": 237,
+      "sha256": "9a54d409fc6e956b13915b35b812a462bfc2482eb62dba4f0283e95c6233fb9f",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/report.json",
+      "bytes": 2230,
+      "sha256": "2f7e75d07724e833b7cce603a3b83defd860fa70b515db679f25b952ad7be32b",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/run_config.json",
+      "bytes": 5139,
+      "sha256": "392e20fca3817e39f4818582ac14f8f05bb75e532f902da115244ad30f837023",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/selected_candidates.json",
+      "bytes": 10294,
+      "sha256": "11f416fee66496f75ea537200f53d6f5dab325b3635e135dc6d11e2b4f6573aa",
+      "passed": true
+    },
+    {
+      "file": "published/franco/submissions/random_forest_rerun_v1.json",
+      "bytes": 882,
+      "sha256": "486f82b740eba9102e9536c94b18e3b9ad2f537a208c9a4bc35f3083ebf42feb",
+      "passed": true
+    },
+    {
+      "file": "source/baseline.py",
+      "bytes": 14374,
+      "sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "passed": true
+    },
+    {
+      "file": "source/evaluate_models.py",
+      "bytes": 14765,
+      "sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "passed": true
+    },
+    {
+      "file": "source/evaluation_submission.py",
+      "bytes": 15378,
+      "sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+      "passed": true
+    },
+    {
+      "file": "source/evaluation_uncertainty.py",
+      "bytes": 10054,
+      "sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "passed": true
+    },
+    {
+      "file": "source/lasso_features.py",
+      "bytes": 2346,
+      "sha256": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+      "passed": true
+    },
+    {
+      "file": "source/pyproject.toml",
+      "bytes": 330,
+      "sha256": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "passed": true
+    },
+    {
+      "file": "source/train_lasso.py",
+      "bytes": 17150,
+      "sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+      "passed": true
+    },
+    {
+      "file": "source/train_random_forest.py",
+      "bytes": 21262,
+      "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+      "passed": true
+    },
+    {
+      "file": "source/uv.lock",
+      "bytes": 13316,
+      "sha256": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+      "passed": true
+    },
+    {
+      "file": "source/protocols/model_training_v1.json",
+      "bytes": 7052,
+      "sha256": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+      "passed": true
+    },
+    {
+      "file": "source/protocols/sparse_rf_exploration_v2.json",
+      "bytes": 7133,
+      "sha256": "3cc99c91cde7e355d19efdbab12f4cebc483084e6e1773eb0a0ef77d1b3cf627",
+      "passed": true
+    },
+    {
+      "file": "source/data/v1/dataset.csv",
+      "bytes": 1418329,
+      "sha256": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "passed": true
+    },
+    {
+      "file": "source/data/v1/split_assignments.csv",
+      "bytes": 510668,
+      "sha256": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+      "passed": true
+    },
+    {
+      "file": "source/data/v1/cv_manifest.json",
+      "bytes": 128595,
+      "sha256": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "passed": true
+    },
+    {
+      "file": "source/data/v1/manifest.json",
+      "bytes": 7292,
+      "sha256": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "passed": true
+    },
+    {
+      "file": "published/original/submissions/random_forest.json",
+      "bytes": 841,
+      "sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
+      "passed": true
+    },
+    {
+      "file": "published/original/train_random_forest.py",
+      "bytes": 21262,
+      "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+      "passed": true
+    },
+    {
+      "file": "published/original/results/random_forest_v1/models/random_forest/validation_predictions.csv",
+      "bytes": 103077,
+      "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+      "passed": true
+    },
+    {
+      "file": "published/original/results/random_forest_v1/models/random_forest/report.json",
+      "bytes": 83816,
+      "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d",
+      "passed": true
+    },
+    {
+      "file": "rule_plan.json",
+      "bytes": 11649,
+      "sha256": "6634bf7151fbf0dbb07e37f2d8ad6fad8c026e8a02b9d5ad81a8d6e2c24ae671",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest/model.joblib",
+      "bytes": 21254450,
+      "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest_accuracy/model.joblib",
+      "bytes": 21254450,
+      "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
+      "passed": true
+    },
+    {
+      "file": "published/original/results/random_forest_v1/models/random_forest/model.joblib",
+      "bytes": 22267618,
+      "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "passed": true
+    },
+    {
+      "file": "published/franco/train_random_forest.py",
+      "bytes": 21262,
+      "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+      "passed": true
+    }
+  ],
+  "producer_artifact_index": [
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_folds.json",
+      "sha256": "d58a261f27d6b13b2e5d9b23b9297448834c6355f7b9af354ee1d7ede4b3ef88",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_progress.jsonl",
+      "sha256": "e0be8d8652be1870fb511e51dc96e555c543132933586380f51cd4dee9d94105",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_results.csv",
+      "sha256": "99bec034a380f1480d7313a3f5cbdf4dba4c0a2ad7c36581d4da6443e4b660e5",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/cv_results.json",
+      "sha256": "6deefa84b188ce44948da0406359aca60606d799316fc1a0349ffd99425025b8",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest/model.joblib",
+      "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest/report.json",
+      "sha256": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv",
+      "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest_accuracy/model.joblib",
+      "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest_accuracy/report.json",
+      "sha256": "62430e260d25b67e564730016d02ed50c9e727579609a6099c1d69215727e72a",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/models/random_forest_accuracy/validation_predictions.csv",
+      "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/refit_progress.jsonl",
+      "sha256": "9a54d409fc6e956b13915b35b812a462bfc2482eb62dba4f0283e95c6233fb9f",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/report.json",
+      "sha256": "2f7e75d07724e833b7cce603a3b83defd860fa70b515db679f25b952ad7be32b",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/run_config.json",
+      "sha256": "392e20fca3817e39f4818582ac14f8f05bb75e532f902da115244ad30f837023",
+      "passed": true
+    },
+    {
+      "file": "published/franco/results/random_forest_rerun_v1/selected_candidates.json",
+      "sha256": "11f416fee66496f75ea537200f53d6f5dab325b3635e135dc6d11e2b4f6573aa",
+      "passed": true
+    }
+  ],
+  "frozen_repository_data_sha256": {
+    "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+  }
+}
