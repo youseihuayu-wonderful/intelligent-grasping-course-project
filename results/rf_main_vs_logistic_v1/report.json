@@ -1,0 +1,601 @@
+{
+  "artifacts_sha256": {
+    "bootstrap_group_weights.csv": "2e03357db8a59d3e121dd53464bb2687dbb8118f612329d61591db37ebfcb6d1",
+    "calibration_bins.json": "c2929deae4d3f0befbcdd5fcd6d35d8bd4927ec42921c9a2bcbc855b4fead433",
+    "comparison.csv": "3c56f10b9f12a60ecd3443b39b3261b58a50dec302297242344e23b352a606e2",
+    "confusion_matrices.json": "d59f861247ced783bb8c54d244effdcc141d729b3aa184a89c6d3e52c6923f29",
+    "error_summary.json": "9771c88935a35e182f9f5287773000e269687c781fb7c45cb46771c45f0771f3",
+    "errors/constant_train_prior.csv": "72606673f8767422851af6f94717dee641ac904130f6932872524bb72b7cdc82",
+    "errors/logistic_full_v2.csv": "de93c6d961c926a045552e13d6aeccea9a6e57c9d18ef1bd3112341ab45b9967",
+    "errors/random_forest.csv": "6d8fbaedb0067b92a65cbfcddd8c69b93a4bda7912268d1efe82de321111373c",
+    "family_metrics.json": "3fb30cdcef27c816398d2eaa96b997d2aa4e827a82b6ea16e6f2366a9f456a99",
+    "predictions/constant_train_prior.csv": "dc1459682553b82261f71e13da9a4490a0a2d17c4a36ec5475d29f51d128e109",
+    "predictions/logistic_full_v2.csv": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f",
+    "predictions/random_forest.csv": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+    "summary.md": "e86f59836d019bb93239a1b3325ef7edfc8659f194db23c0a150ec2e33f9d5dd",
+    "uncertainty.json": "4c99b6a62910fa8d9d8dec8e9e67aae82bd9fae3c0aebe86f6726c5c3ae02920"
+  },
+  "command": [
+    "evaluate_models.py",
+    "--submission",
+    "submissions/logistic_full_v2.json",
+    "--submission",
+    "submissions/random_forest.json",
+    "--reference",
+    "logistic_full_v2",
+    "--output",
+    "results/rf_main_vs_logistic_v1"
+  ],
+  "constant_train_prior": {
+    "fit_support": {
+      "failures_0": 1451,
+      "groups": 160,
+      "rows": 2560,
+      "successes_1": 1109
+    },
+    "metrics": {
+      "balanced_accuracy": 0.5,
+      "brier": 0.23838882446289061,
+      "confusion_matrix": [
+        [
+          397,
+          0
+        ],
+        [
+          243,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 1.0,
+      "log_loss": 0.6698121072842929,
+      "roc_auc": 0.5,
+      "undefined": {}
+    },
+    "p_success": 0.433203125
+  },
+  "frozen_data_audit": {
+    "counts": {
+      "test": {
+        "failures": 423,
+        "groups": 40,
+        "rows": 640,
+        "successes": 217
+      },
+      "train": {
+        "failures": 1451,
+        "groups": 160,
+        "rows": 2560,
+        "successes": 1109
+      },
+      "validation": {
+        "failures": 397,
+        "groups": 40,
+        "rows": 640,
+        "successes": 243
+      }
+    },
+    "cv_folds": 3,
+    "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+    "historical_test_already_inspected": true,
+    "sha256": {
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+    }
+  },
+  "implementation_sha256": {
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+    "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "limitations": [
+    "This is repeatedly usable development validation, not an untouched final assessment or proof of real-robot success.",
+    "Only submitted models have results. No LASSO/Random Forest/XGBoost run is fabricated or inferred from another model.",
+    "Artifact hashes and feature/training declarations are checked, but arbitrary training execution, fold-local transformations and prediction origin are not independently proven from CSV/report files.",
+    "No artifact is unpickled. Review producer code and training evidence before claiming fully controlled or leakage-free model development.",
+    "Tuning budgets and hardware may differ; provenance records actual supplied information, not a certification of equal training effort.",
+    "Group-bootstrap intervals are approximate descriptive uncertainty, not row-IID or multiplicity-adjusted significance guarantees.",
+    "Failure recall alone can favour a constant all-failure classifier; interpret it with the other metrics and supports.",
+    "Calibration bins are descriptive diagnostics, not a fitted calibrator or proof of calibrated probabilities."
+  ],
+  "models": {
+    "logistic_full_v2": {
+      "declared_cv_candidate_count": 12,
+      "declared_training_metadata": {
+        "protocol": {
+          "decision_threshold": 0.5,
+          "features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "fit_partition": "train",
+          "score_partition": "validation",
+          "seed": 5644,
+          "selection": "minimum mean inner-CV log loss; exact tie lowest candidate index; final selection uses original frozen TRAIN folds only"
+        },
+        "selection": {
+          "candidate": {
+            "candidate_index": 6,
+            "eligible": true,
+            "folds": [
+              {
+                "elapsed_s": 0.007082958938553929,
+                "fold": 0,
+                "log_loss": 0.5506439320917517,
+                "selection": {
+                  "encoded_count": 15,
+                  "encoded_names": [
+                    "close_trigger_m",
+                    "closing_force_n",
+                    "descent_speed_m_s",
+                    "mass_kg",
+                    "opening_m",
+                    "scale",
+                    "sliding_friction",
+                    "target=bottle",
+                    "target=bowl",
+                    "target=glass",
+                    "target=pen",
+                    "target=spoon",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad"
+                  ],
+                  "logistic_coefficients": {
+                    "close_trigger_m": -0.7101725451978348,
+                    "closing_force_n": 0.23630712997005754,
+                    "descent_speed_m_s": 0.04203019177216829,
+                    "mass_kg": -1.0573393792530223,
+                    "opening_m": 0.3329579199389402,
+                    "scale": 0.24132168239886007,
+                    "sliding_friction": 1.2285538285953237,
+                    "target=bottle": 0.03828842367434486,
+                    "target=bowl": 0.29763849190281333,
+                    "target=glass": 0.3042417934690077,
+                    "target=pen": -0.14647928716754385,
+                    "target=spoon": -0.448948578626122,
+                    "x_m": 0.08711380036649624,
+                    "y_m": -0.0031156527174043547,
+                    "yaw_rad": -0.33756835704030996
+                  },
+                  "logistic_intercept": -0.41217627097965137,
+                  "raw_count": 11,
+                  "raw_feature_selected_if_any_encoded_column_retained": true,
+                  "selected_count": 15,
+                  "selected_encoded_count": 15,
+                  "selected_names": [
+                    "close_trigger_m",
+                    "closing_force_n",
+                    "descent_speed_m_s",
+                    "mass_kg",
+                    "opening_m",
+                    "scale",
+                    "sliding_friction",
+                    "target=bottle",
+                    "target=bowl",
+                    "target=glass",
+                    "target=pen",
+                    "target=spoon",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad"
+                  ],
+                  "selected_raw_features": [
+                    "target",
+                    "scale",
+                    "mass_kg",
+                    "sliding_friction",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad",
+                    "opening_m",
+                    "closing_force_n",
+                    "close_trigger_m",
+                    "descent_speed_m_s"
+                  ]
+                },
+                "status": "completed"
+              },
+              {
+                "elapsed_s": 0.007339749950915575,
+                "fold": 1,
+                "log_loss": 0.5041864472430051,
+                "selection": {
+                  "encoded_count": 15,
+                  "encoded_names": [
+                    "close_trigger_m",
+                    "closing_force_n",
+                    "descent_speed_m_s",
+                    "mass_kg",
+                    "opening_m",
+                    "scale",
+                    "sliding_friction",
+                    "target=bottle",
+                    "target=bowl",
+                    "target=glass",
+                    "target=pen",
+                    "target=spoon",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad"
+                  ],
+                  "logistic_coefficients": {
+                    "close_trigger_m": -0.45906015717762944,
+                    "closing_force_n": 0.1999597572404148,
+                    "descent_speed_m_s": 0.04261157374549535,
+                    "mass_kg": -1.0396879500933602,
+                    "opening_m": 0.2934824320594377,
+                    "scale": 0.16892389910522917,
+                    "sliding_friction": 1.0654981685770606,
+                    "target=bottle": 0.15950416372884504,
+                    "target=bowl": 0.15086856367824023,
+                    "target=glass": 0.07457947393589023,
+                    "target=pen": -0.03687031812956246,
+                    "target=spoon": -0.38469189758120026,
+                    "x_m": 0.11763529248196082,
+                    "y_m": -0.17018348284775925,
+                    "yaw_rad": -0.06941493373350156
+                  },
+                  "logistic_intercept": -0.4110312772341333,
+                  "raw_count": 11,
+                  "raw_feature_selected_if_any_encoded_column_retained": true,
+                  "selected_count": 15,
+                  "selected_encoded_count": 15,
+                  "selected_names": [
+                    "close_trigger_m",
+                    "closing_force_n",
+                    "descent_speed_m_s",
+                    "mass_kg",
+                    "opening_m",
+                    "scale",
+                    "sliding_friction",
+                    "target=bottle",
+                    "target=bowl",
+                    "target=glass",
+                    "target=pen",
+                    "target=spoon",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad"
+                  ],
+                  "selected_raw_features": [
+                    "target",
+                    "scale",
+                    "mass_kg",
+                    "sliding_friction",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad",
+                    "opening_m",
+                    "closing_force_n",
+                    "close_trigger_m",
+                    "descent_speed_m_s"
+                  ]
+                },
+                "status": "completed"
+              },
+              {
+                "elapsed_s": 0.007798624923452735,
+                "fold": 2,
+                "log_loss": 0.4896640207448055,
+                "selection": {
+                  "encoded_count": 15,
+                  "encoded_names": [
+                    "close_trigger_m",
+                    "closing_force_n",
+                    "descent_speed_m_s",
+                    "mass_kg",
+                    "opening_m",
+                    "scale",
+                    "sliding_friction",
+                    "target=bottle",
+                    "target=bowl",
+                    "target=glass",
+                    "target=pen",
+                    "target=spoon",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad"
+                  ],
+                  "logistic_coefficients": {
+                    "close_trigger_m": -0.5222917934140237,
+                    "closing_force_n": 0.2894103324171639,
+                    "descent_speed_m_s": 0.042650692342123334,
+                    "mass_kg": -1.1468621118422875,
+                    "opening_m": 0.20567735556393904,
+                    "scale": 0.1263725400532177,
+                    "sliding_friction": 1.086307893686367,
+                    "target=bottle": 0.10186326836270883,
+                    "target=bowl": 0.22226488128217986,
+                    "target=glass": 0.23106205767635454,
+                    "target=pen": -0.16578230965864468,
+                    "target=spoon": -0.40886689351116284,
+                    "x_m": 0.05138262139877584,
+                    "y_m": 0.04708496997919477,
+                    "yaw_rad": -0.20270116619435063
+                  },
+                  "logistic_intercept": -0.3903206711569977,
+                  "raw_count": 11,
+                  "raw_feature_selected_if_any_encoded_column_retained": true,
+                  "selected_count": 15,
+                  "selected_encoded_count": 15,
+                  "selected_names": [
+                    "close_trigger_m",
+                    "closing_force_n",
+                    "descent_speed_m_s",
+                    "mass_kg",
+                    "opening_m",
+                    "scale",
+                    "sliding_friction",
+                    "target=bottle",
+                    "target=bowl",
+                    "target=glass",
+                    "target=pen",
+                    "target=spoon",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad"
+                  ],
+                  "selected_raw_features": [
+                    "target",
+                    "scale",
+                    "mass_kg",
+                    "sliding_friction",
+                    "x_m",
+                    "y_m",
+                    "yaw_rad",
+                    "opening_m",
+                    "closing_force_n",
+                    "close_trigger_m",
+                    "descent_speed_m_s"
+                  ]
+                },
+                "status": "completed"
+              }
+            ],
+            "max_raw_count": 11,
+            "mean_cv_log_loss": 0.5148314666931875,
+            "model_id": "logistic_full_v2",
+            "parameters": {
+              "C": 0.1
+            },
+            "stage": "final_train_cv"
+          },
+          "full_reference_minimum_mean_log_loss": null,
+          "status": "selected",
+          "tolerance_absolute": null
+        },
+        "versions": {
+          "joblib": "1.6.0",
+          "numpy": "2.5.0",
+          "python": "3.12.12",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1"
+        }
+      },
+      "metrics": {
+        "balanced_accuracy": 0.7094308134050646,
+        "brier": 0.16358147344570706,
+        "confusion_matrix": [
+          [
+            346,
+            51
+          ],
+          [
+            110,
+            133
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.871536523929471,
+        "log_loss": 0.49400918341243527,
+        "roc_auc": 0.838225995376849,
+        "undefined": {}
+      },
+      "provenance": {
+        "feature_declaration_checked": true,
+        "files": {
+          "model_artifact": {
+            "path": "../results/sparse_feature_comparison_v2/models/logistic_full_v2/model.joblib",
+            "sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d"
+          },
+          "predictions": {
+            "path": "../results/sparse_feature_comparison_v2/models/logistic_full_v2/validation_predictions.csv",
+            "sha256": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f"
+          },
+          "run_report": {
+            "path": "../results/sparse_feature_comparison_v2/models/logistic_full_v2/report.json",
+            "sha256": "272c28671bd4996274a3a48acdc8a7b9bc77984be46e1c57cc6f71335ee6e7d5"
+          },
+          "training_code": {
+            "path": "../run_sparse_comparison.py",
+            "sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+          }
+        },
+        "limitations": [
+          "Feature names and training protocol are checked declarations, not model introspection.",
+          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
+          "Prediction validation cannot rule out malicious or misreported training leakage."
+        ],
+        "manifest_path_relative_to_repository": "submissions\\logistic_full_v2.json",
+        "manifest_sha256": "46a6e09265ebcce834866b7ae6fa184b6d9537c884e85914614958c58380e88d",
+        "model_artifact_deserialized": false,
+        "probability_class": 1,
+        "schema_version": 1,
+        "training_execution_independently_verified": false
+      }
+    },
+    "random_forest": {
+      "declared_cv_candidate_count": 12,
+      "declared_training_metadata": {
+        "protocol": {
+          "decision_threshold": 0.5,
+          "features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "fit_partition": "train",
+          "probability_class": 1,
+          "score_partition": "validation",
+          "seed": 5644,
+          "selection": "minimum mean TRAIN-CV log loss; fixed 12 candidates and three frozen grouped folds; exact ties lowest candidate index",
+          "threshold_tie_class": 1
+        },
+        "selection": {
+          "candidate_index": 8,
+          "max_depth": null,
+          "max_features": "sqrt",
+          "mean_cv_accuracy": 0.7696540880503145,
+          "mean_cv_log_loss": 0.48016985113668015,
+          "min_samples_leaf": 1,
+          "objective": "log_loss"
+        },
+        "versions": {
+          "joblib": "1.6.0",
+          "numpy": "2.5.0",
+          "python": "3.12.12",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1"
+        }
+      },
+      "metrics": {
+        "balanced_accuracy": 0.7917353401540359,
+        "brier": 0.13579764975369552,
+        "confusion_matrix": [
+          [
+            346,
+            51
+          ],
+          [
+            70,
+            173
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.871536523929471,
+        "log_loss": 0.42351435021973166,
+        "roc_auc": 0.8922940572814628,
+        "undefined": {}
+      },
+      "provenance": {
+        "feature_declaration_checked": true,
+        "files": {
+          "model_artifact": {
+            "path": "../results/random_forest_v1/models/random_forest/model.joblib",
+            "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
+          },
+          "predictions": {
+            "path": "../results/random_forest_v1/models/random_forest/validation_predictions.csv",
+            "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740"
+          },
+          "run_report": {
+            "path": "../results/random_forest_v1/models/random_forest/report.json",
+            "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d"
+          },
+          "training_code": {
+            "path": "../train_random_forest.py",
+            "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+          }
+        },
+        "limitations": [
+          "Feature names and training protocol are checked declarations, not model introspection.",
+          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
+          "Prediction validation cannot rule out malicious or misreported training leakage."
+        ],
+        "manifest_path_relative_to_repository": "submissions\\random_forest.json",
+        "manifest_sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
+        "model_artifact_deserialized": false,
+        "probability_class": 1,
+        "schema_version": 1,
+        "training_execution_independently_verified": false
+      }
+    }
+  },
+  "protocol": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 5644,
+    "dataset": "frozen_v1",
+    "decision_threshold": 0.5,
+    "features": [
+      "target",
+      "scale",
+      "mass_kg",
+      "sliding_friction",
+      "x_m",
+      "y_m",
+      "yaw_rad",
+      "opening_m",
+      "closing_force_n",
+      "close_trigger_m",
+      "descent_speed_m_s"
+    ],
+    "historical_test_rows_scored": 0,
+    "log_loss_clipping_epsilon": 2.220446049250313e-16,
+    "lower_is_better": [
+      "log_loss",
+      "brier"
+    ],
+    "metric_keys": [
+      "log_loss",
+      "brier",
+      "roc_auc",
+      "balanced_accuracy",
+      "failure_recall"
+    ],
+    "model_artifacts_deserialized": false,
+    "models_trained": 0,
+    "pilot_rows_scored": 0,
+    "primary_metric": "log_loss",
+    "probability_class": 1,
+    "reference": "logistic_full_v2",
+    "score_partition": "validation",
+    "sealed_final_plan_opened": false,
+    "threshold_tie_class": 1
+  },
+  "software": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "status": "passed_validation_prediction_and_metric_checks",
+  "support": {
+    "failures_0": 397,
+    "groups": 40,
+    "rows": 640,
+    "successes_1": 243
+  },
+  "wall_s": 61.79700000002049
+}
