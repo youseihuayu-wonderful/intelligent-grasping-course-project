@@ -1,0 +1,278 @@
+{
+  "constant_train_prior": [
+    {
+      "bin": 0,
+      "count": 0,
+      "lower": 0.0,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.1
+    },
+    {
+      "bin": 1,
+      "count": 0,
+      "lower": 0.1,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.2
+    },
+    {
+      "bin": 2,
+      "count": 0,
+      "lower": 0.2,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.3
+    },
+    {
+      "bin": 3,
+      "count": 0,
+      "lower": 0.3,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.4
+    },
+    {
+      "bin": 4,
+      "count": 640,
+      "lower": 0.4,
+      "mean_p_success": 0.433203125,
+      "observed_success_fraction": 0.3796875,
+      "right_closed": false,
+      "upper": 0.5
+    },
+    {
+      "bin": 5,
+      "count": 0,
+      "lower": 0.5,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.6
+    },
+    {
+      "bin": 6,
+      "count": 0,
+      "lower": 0.6,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.7
+    },
+    {
+      "bin": 7,
+      "count": 0,
+      "lower": 0.7,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.8
+    },
+    {
+      "bin": 8,
+      "count": 0,
+      "lower": 0.8,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.9
+    },
+    {
+      "bin": 9,
+      "count": 0,
+      "lower": 0.9,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": true,
+      "upper": 1.0
+    }
+  ],
+  "random_forest": [
+    {
+      "bin": 0,
+      "count": 116,
+      "lower": 0.0,
+      "mean_p_success": 0.06129790851173231,
+      "observed_success_fraction": 0.017241379310344827,
+      "right_closed": false,
+      "upper": 0.1
+    },
+    {
+      "bin": 1,
+      "count": 108,
+      "lower": 0.1,
+      "mean_p_success": 0.14158813681843008,
+      "observed_success_fraction": 0.0,
+      "right_closed": false,
+      "upper": 0.2
+    },
+    {
+      "bin": 2,
+      "count": 56,
+      "lower": 0.2,
+      "mean_p_success": 0.2533878068065762,
+      "observed_success_fraction": 0.17857142857142858,
+      "right_closed": false,
+      "upper": 0.3
+    },
+    {
+      "bin": 3,
+      "count": 82,
+      "lower": 0.3,
+      "mean_p_success": 0.348997028433942,
+      "observed_success_fraction": 0.3780487804878049,
+      "right_closed": false,
+      "upper": 0.4
+    },
+    {
+      "bin": 4,
+      "count": 64,
+      "lower": 0.4,
+      "mean_p_success": 0.4439940611656793,
+      "observed_success_fraction": 0.53125,
+      "right_closed": false,
+      "upper": 0.5
+    },
+    {
+      "bin": 5,
+      "count": 52,
+      "lower": 0.5,
+      "mean_p_success": 0.5504867035884637,
+      "observed_success_fraction": 0.5961538461538461,
+      "right_closed": false,
+      "upper": 0.6
+    },
+    {
+      "bin": 6,
+      "count": 82,
+      "lower": 0.6,
+      "mean_p_success": 0.6532503431876385,
+      "observed_success_fraction": 0.7926829268292683,
+      "right_closed": false,
+      "upper": 0.7
+    },
+    {
+      "bin": 7,
+      "count": 64,
+      "lower": 0.7,
+      "mean_p_success": 0.7486515020109666,
+      "observed_success_fraction": 0.890625,
+      "right_closed": false,
+      "upper": 0.8
+    },
+    {
+      "bin": 8,
+      "count": 14,
+      "lower": 0.8,
+      "mean_p_success": 0.8393424914800228,
+      "observed_success_fraction": 0.7857142857142857,
+      "right_closed": false,
+      "upper": 0.9
+    },
+    {
+      "bin": 9,
+      "count": 2,
+      "lower": 0.9,
+      "mean_p_success": 0.909888888888889,
+      "observed_success_fraction": 1.0,
+      "right_closed": true,
+      "upper": 1.0
+    }
+  ],
+  "rule_proxy": [
+    {
+      "bin": 0,
+      "count": 12,
+      "lower": 0.0,
+      "mean_p_success": 0.0950834065804416,
+      "observed_success_fraction": 0.0,
+      "right_closed": false,
+      "upper": 0.1
+    },
+    {
+      "bin": 1,
+      "count": 86,
+      "lower": 0.1,
+      "mean_p_success": 0.15664321524802863,
+      "observed_success_fraction": 0.023255813953488372,
+      "right_closed": false,
+      "upper": 0.2
+    },
+    {
+      "bin": 2,
+      "count": 126,
+      "lower": 0.2,
+      "mean_p_success": 0.24415193347334355,
+      "observed_success_fraction": 0.031746031746031744,
+      "right_closed": false,
+      "upper": 0.3
+    },
+    {
+      "bin": 3,
+      "count": 82,
+      "lower": 0.3,
+      "mean_p_success": 0.3301448181817159,
+      "observed_success_fraction": 0.4024390243902439,
+      "right_closed": false,
+      "upper": 0.4
+    },
+    {
+      "bin": 4,
+      "count": 116,
+      "lower": 0.4,
+      "mean_p_success": 0.4285397889906308,
+      "observed_success_fraction": 0.646551724137931,
+      "right_closed": false,
+      "upper": 0.5
+    },
+    {
+      "bin": 5,
+      "count": 120,
+      "lower": 0.5,
+      "mean_p_success": 0.5517503118850434,
+      "observed_success_fraction": 0.6083333333333333,
+      "right_closed": false,
+      "upper": 0.6
+    },
+    {
+      "bin": 6,
+      "count": 66,
+      "lower": 0.6,
+      "mean_p_success": 0.6512400685375133,
+      "observed_success_fraction": 0.6363636363636364,
+      "right_closed": false,
+      "upper": 0.7
+    },
+    {
+      "bin": 7,
+      "count": 20,
+      "lower": 0.7,
+      "mean_p_success": 0.7401327553080883,
+      "observed_success_fraction": 0.45,
+      "right_closed": false,
+      "upper": 0.8
+    },
+    {
+      "bin": 8,
+      "count": 12,
+      "lower": 0.8,
+      "mean_p_success": 0.852505148148811,
+      "observed_success_fraction": 0.4166666666666667,
+      "right_closed": false,
+      "upper": 0.9
+    },
+    {
+      "bin": 9,
+      "count": 0,
+      "lower": 0.9,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": true,
+      "upper": 1.0
+    }
+  ]
+}

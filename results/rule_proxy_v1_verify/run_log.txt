@@ -1,0 +1,18 @@
+plan rule_proxy_v1 sha256 b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77; revision 91840276831cc82d05875d39954223280f1226ec
+TRAIN 2560 rows, VALIDATION 640 rows, 3 folds, 12 candidates
+candidate  0  C=0.0001   mean CV log loss 0.677920
+candidate  1  C=0.0003   mean CV log loss 0.667357
+candidate  2  C=0.001    mean CV log loss 0.643870
+candidate  3  C=0.003    mean CV log loss 0.618832
+candidate  4  C=0.01     mean CV log loss 0.603667
+candidate  5  C=0.03     mean CV log loss 0.599943
+candidate  6  C=0.1      mean CV log loss 0.599280
+candidate  7  C=0.3      mean CV log loss 0.599213
+candidate  8  C=1.0      mean CV log loss 0.599207
+candidate  9  C=3.0      mean CV log loss 0.599206
+candidate 10  C=10.0     mean CV log loss 0.599206
+candidate 11  C=30.0     mean CV log loss 0.599206
+selected candidate 9 (C=3.0), refit on all TRAIN rows
+replay check passed: saved model reproduces all 640 saved probabilities exactly
+validation log loss 0.557107, Brier 0.188976, ROC-AUC 0.786345
+done in 0.4s; outputs in results\rule_proxy_v1_verify
