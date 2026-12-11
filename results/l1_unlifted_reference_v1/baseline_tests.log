@@ -1,0 +1,11 @@
+test_corrupt_frozen_csv_is_rejected (test_baseline.BaselineBoundaryTests.test_corrupt_frozen_csv_is_rejected) ... ok
+test_cv_rejects_group_overlap_and_repeated_validation (test_baseline.BaselineBoundaryTests.test_cv_rejects_group_overlap_and_repeated_validation) ... ok
+test_failure_recall_and_undefined_metrics (test_baseline.BaselineBoundaryTests.test_failure_recall_and_undefined_metrics) ... ok
+test_global_cv_ids_are_remapped_not_used_as_offsets (test_baseline.BaselineBoundaryTests.test_global_cv_ids_are_remapped_not_used_as_offsets) ... ok
+test_partition_group_leakage_is_rejected (test_baseline.BaselineBoundaryTests.test_partition_group_leakage_is_rejected) ... ok
+test_protected_columns_never_become_features (test_baseline.BaselineBoundaryTests.test_protected_columns_never_become_features) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.012s
+
+OK

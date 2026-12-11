@@ -1,0 +1,174 @@
+{
+  "status": "verified_for_publication",
+  "language": "English",
+  "training_source_revision": "54a64b3079fd5bca149687d9a28af9bee09925dc",
+  "training_plan_sha256": "eacbdc78b294eaa557738f0c3e4efe4dea44c050698da262b379c75b0e177522",
+  "branch": "experiment/l1-unlifted-reference-20261210",
+  "checks": [
+    {
+      "check": "selected_C_and_CV_mean_documented",
+      "passed": true
+    },
+    {
+      "check": "English_table_log_loss",
+      "passed": true
+    },
+    {
+      "check": "English_table_brier",
+      "passed": true
+    },
+    {
+      "check": "English_table_roc_auc",
+      "passed": true
+    },
+    {
+      "check": "English_table_balanced_accuracy",
+      "passed": true
+    },
+    {
+      "check": "English_table_failure_recall",
+      "passed": true
+    },
+    {
+      "check": "English_table_accuracy",
+      "passed": true
+    },
+    {
+      "check": "frozen_solver_settings_documented",
+      "passed": true
+    },
+    {
+      "check": "limits_documented",
+      "passed": true
+    },
+    {
+      "check": "all_document_links_resolve",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_coefficients.csv",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_cv_coefficients.csv",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_frozen_plan.json",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_cv_results.csv",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_report.json",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_validation_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_fold_records.csv",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_model.joblib",
+      "passed": true
+    },
+    {
+      "check": "producer_artifact_unchanged_run_config.json",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_l1_baseline.py",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_baseline.py",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_data_access.py",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_evaluate_models.py",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_evaluation_submission.py",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_evaluation_uncertainty.py",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_pyproject.toml",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_uv.lock",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_protocols/model_training_v1.json",
+      "passed": true
+    },
+    {
+      "check": "trained_source_unchanged_protocols/l1_unlifted_v1.json",
+      "passed": true
+    },
+    {
+      "check": "published_C_still_selected_from_twelve_candidates",
+      "passed": true
+    },
+    {
+      "check": "original_34_checks_preserved",
+      "passed": true
+    },
+    {
+      "check": "original_passing_log_l1_tests.log",
+      "passed": true
+    },
+    {
+      "check": "original_passing_log_baseline_tests.log",
+      "passed": true
+    },
+    {
+      "check": "original_passing_log_data_access_tests.log",
+      "passed": true
+    },
+    {
+      "check": "fifteen_focused_tests_recorded",
+      "passed": true
+    },
+    {
+      "check": "no_Chinese_in_published_text_artifacts",
+      "passed": true
+    }
+  ],
+  "new_training": false,
+  "matched_interaction_comparison": false,
+  "files_sha256": {
+    "artifact_hashes.json": "019282976e2ebfdeb819f42de036b4a65899b03274afb519e31be3fd8d94bddb",
+    "baseline_tests.log": "a11a6748f3ad17137831f40e46b85b10819e9e40b747bc77fda8cca00785cfd4",
+    "coefficients.csv": "61c40c08cd524a1f7cd850857f57cc1b8b452cd9ca59a7e00a48a9e699defab3",
+    "cv_coefficients.csv": "763ff445164457a1d15ad23970dc4f3908ac49be0aa905ffe5e23d936fc48bd0",
+    "cv_results.csv": "fe219da631a802716a9278acba27c7c53e7bf492f2200462517e8fc540461f02",
+    "data_access_tests.log": "d4104952118b44589afc6a6aaed7fa95cbee978eb4127cbed66520bffeedb746",
+    "fold_records.csv": "5fabbba58a0434e523c35cb804215e549c99d8c8f4c6bac81e8d4e928ed226fa",
+    "frozen_plan.json": "eacbdc78b294eaa557738f0c3e4efe4dea44c050698da262b379c75b0e177522",
+    "l1_tests.log": "1a26804af25fa5e1d2852a0ed56dd13403ad4e4d7bcd979d820a106ada526d99",
+    "model.joblib": "1d283c8374248db7e06264fa054171b85ffe9760d2d137f514a2b46ec8864e4b",
+    "producer_console.txt": "6c652bad93fca690cf63c67e745c5dd3c4fe7554de037a31ffae0a8d744d4524",
+    "report.json": "1c31dac202038444c19e2126f9f9ea8aac57123fefb831076e79d730b5c13f0c",
+    "run_config.json": "7bb11db2eafa9b6f5fc07dca1a6148b176af11802866017c7f06663a35f61881",
+    "run_log.txt": "fa69e363a6c85ed802185503bff873382639e7aebbcece3071b93d06a01f8766",
+    "summary.md": "3009b1394eed1e074b0d95a5884f9483bdd2652d3834acc36c7b1beccab00450",
+    "validation_predictions.csv": "f62d52c7773d603806689a2f7d0faa3c7ae9dfdc1d1fc8bd12b6a836827e61b9",
+    "verification.json": "ccb0e0e927cc72de9dda7baa066918deed1f04d6d3a88079cda73528ad169213"
+  }
+}

@@ -1,0 +1,11 @@
+test_export_does_not_overwrite_or_write_inside_frozen_inputs (test_data_access.DataAccessTests.test_export_does_not_overwrite_or_write_inside_frozen_inputs) ... ok
+test_labels_metadata_and_features_keep_original_filtered_row_order (test_data_access.DataAccessTests.test_labels_metadata_and_features_keep_original_filtered_row_order) ... ok
+test_loader_separates_outcomes_and_metadata_from_model_inputs (test_data_access.DataAccessTests.test_loader_separates_outcomes_and_metadata_from_model_inputs) ... ok
+test_preprocessing_does_not_learn_held_out_category_or_statistics (test_data_access.DataAccessTests.test_preprocessing_does_not_learn_held_out_category_or_statistics) ... ok
+test_returned_cv_indexes_match_global_manifest_rows_after_filtering (test_data_access.DataAccessTests.test_returned_cv_indexes_match_global_manifest_rows_after_filtering) ... ok
+test_split_exports_preserve_every_source_row_and_are_reproducible (test_data_access.DataAccessTests.test_split_exports_preserve_every_source_row_and_are_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.163s
+
+OK

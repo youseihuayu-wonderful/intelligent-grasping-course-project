@@ -1,0 +1,153 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "all_twelve_registered_C_values",
+      "passed": true
+    },
+    {
+      "check": "thirty_six_unique_C_fold_records",
+      "passed": true
+    },
+    {
+      "check": "candidate_0_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_1_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_2_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_3_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_4_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_5_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_6_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_7_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_8_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_9_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_10_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "candidate_11_unweighted_mean",
+      "passed": true
+    },
+    {
+      "check": "selection_is_minimum_TRAIN_CV_not_validation",
+      "passed": true
+    },
+    {
+      "check": "one_selected_candidate",
+      "passed": true
+    },
+    {
+      "check": "intercept_only_candidates_not_discarded",
+      "passed": true
+    },
+    {
+      "check": "all_fold_models_use_fifteen_main_effect_columns",
+      "passed": true
+    },
+    {
+      "check": "solver_iteration_limit_not_hit",
+      "passed": true
+    },
+    {
+      "check": "TRAIN_validation_groups_disjoint",
+      "passed": true,
+      "train_groups": 160,
+      "validation_groups": 40
+    },
+    {
+      "check": "cv_0_groups_disjoint",
+      "passed": true
+    },
+    {
+      "check": "cv_1_groups_disjoint",
+      "passed": true
+    },
+    {
+      "check": "cv_2_groups_disjoint",
+      "passed": true
+    },
+    {
+      "check": "exact_validation_identities_labels_and_order",
+      "passed": true
+    },
+    {
+      "check": "finite_probabilities_and_shared_threshold",
+      "passed": true
+    },
+    {
+      "check": "all_shared_metrics_recomputed_from_CSV",
+      "passed": true
+    },
+    {
+      "check": "confusion_matrix_and_accuracy",
+      "passed": true
+    },
+    {
+      "check": "independent_saved_model_replay",
+      "passed": true,
+      "rows": 640,
+      "max_absolute_error": 0.0
+    },
+    {
+      "check": "final_preprocessor_fit_on_2560_TRAIN_only",
+      "passed": true
+    },
+    {
+      "check": "exact_fifteen_unlifted_encoded_names",
+      "passed": true
+    },
+    {
+      "check": "frozen_SAGA_L1_parameters",
+      "passed": true
+    },
+    {
+      "check": "all_recorded_artifact_hashes_match",
+      "passed": true
+    },
+    {
+      "check": "all_recorded_source_hashes_match",
+      "passed": true
+    },
+    {
+      "check": "exact_plan_bytes_hash",
+      "passed": true
+    }
+  ],
+  "sealed_test_scored": false,
+  "historical_test_scored": false,
+  "new_simulations": false,
+  "new_training_in_audit": false,
+  "limits": [
+    "Matt interaction source/settings have not been supplied; a matched comparison is not yet established.",
+    "Validation scores are development classifier metrics, not physical grasp success rates."
+  ]
+}

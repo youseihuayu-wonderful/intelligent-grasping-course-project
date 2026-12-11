@@ -1,0 +1,363 @@
+{
+  "status": "completed_local_reference",
+  "model_id": "l1_unlifted_reference_v1",
+  "protocol": {
+    "method": "L1 Logistic Regression on original features; no interactions or LASSO selector",
+    "fit_partition": "train",
+    "score_partition": "validation",
+    "raw_features": [
+      "target",
+      "scale",
+      "mass_kg",
+      "sliding_friction",
+      "x_m",
+      "y_m",
+      "yaw_rad",
+      "opening_m",
+      "closing_force_n",
+      "close_trigger_m",
+      "descent_speed_m_s"
+    ],
+    "encoded_features": [
+      "close_trigger_m",
+      "closing_force_n",
+      "descent_speed_m_s",
+      "mass_kg",
+      "opening_m",
+      "scale",
+      "sliding_friction",
+      "target=bottle",
+      "target=bowl",
+      "target=glass",
+      "target=pen",
+      "target=spoon",
+      "x_m",
+      "y_m",
+      "yaw_rad"
+    ],
+    "decision_threshold": 0.5,
+    "plan_sha256": "eacbdc78b294eaa557738f0c3e4efe4dea44c050698da262b379c75b0e177522"
+  },
+  "audit": {
+    "counts": {
+      "train": {
+        "rows": 2560,
+        "groups": 160,
+        "successes": 1109,
+        "failures": 1451
+      },
+      "validation": {
+        "rows": 640,
+        "groups": 40,
+        "successes": 243,
+        "failures": 397
+      },
+      "test": {
+        "rows": 640,
+        "groups": 40,
+        "successes": 217,
+        "failures": 423
+      }
+    },
+    "sha256": {
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+    },
+    "cv_folds": 3,
+    "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+    "historical_test_already_inspected": true
+  },
+  "selection": {
+    "candidate_index": 6,
+    "C": 0.1,
+    "fold_0_log_loss": 0.5451283854848769,
+    "fold_1_log_loss": 0.5057646423578059,
+    "fold_2_log_loss": 0.4909918992854998,
+    "mean_cv_log_loss": 0.5139616423760608,
+    "selected": true
+  },
+  "cv_results": [
+    {
+      "candidate_index": 0,
+      "C": 0.0001,
+      "fold_0_log_loss": 0.6894011375981411,
+      "fold_1_log_loss": 0.6853783334503614,
+      "fold_2_log_loss": 0.6836712282432003,
+      "mean_cv_log_loss": 0.6861502330972343,
+      "selected": false
+    },
+    {
+      "candidate_index": 1,
+      "C": 0.0003,
+      "fold_0_log_loss": 0.6894011375981411,
+      "fold_1_log_loss": 0.6853783334503614,
+      "fold_2_log_loss": 0.6836712282432003,
+      "mean_cv_log_loss": 0.6861502330972343,
+      "selected": false
+    },
+    {
+      "candidate_index": 2,
+      "C": 0.001,
+      "fold_0_log_loss": 0.6837821013274175,
+      "fold_1_log_loss": 0.6854606419406696,
+      "fold_2_log_loss": 0.6836445820009927,
+      "mean_cv_log_loss": 0.6842957750896931,
+      "selected": false
+    },
+    {
+      "candidate_index": 3,
+      "C": 0.003,
+      "fold_0_log_loss": 0.6796581870559252,
+      "fold_1_log_loss": 0.6794829398203812,
+      "fold_2_log_loss": 0.6760964637594847,
+      "mean_cv_log_loss": 0.6784125302119305,
+      "selected": false
+    },
+    {
+      "candidate_index": 4,
+      "C": 0.01,
+      "fold_0_log_loss": 0.5662992193814445,
+      "fold_1_log_loss": 0.5761490981874035,
+      "fold_2_log_loss": 0.5694273542520196,
+      "mean_cv_log_loss": 0.5706252239402893,
+      "selected": false
+    },
+    {
+      "candidate_index": 5,
+      "C": 0.03,
+      "fold_0_log_loss": 0.5354677443500276,
+      "fold_1_log_loss": 0.5193857856196176,
+      "fold_2_log_loss": 0.5140941115265854,
+      "mean_cv_log_loss": 0.5229825471654101,
+      "selected": false
+    },
+    {
+      "candidate_index": 6,
+      "C": 0.1,
+      "fold_0_log_loss": 0.5451283854848769,
+      "fold_1_log_loss": 0.5057646423578059,
+      "fold_2_log_loss": 0.4909918992854998,
+      "mean_cv_log_loss": 0.5139616423760608,
+      "selected": true
+    },
+    {
+      "candidate_index": 7,
+      "C": 0.3,
+      "fold_0_log_loss": 0.5533728261939079,
+      "fold_1_log_loss": 0.5025193280904303,
+      "fold_2_log_loss": 0.4898658797797404,
+      "mean_cv_log_loss": 0.5152526780213595,
+      "selected": false
+    },
+    {
+      "candidate_index": 8,
+      "C": 1.0,
+      "fold_0_log_loss": 0.5576765588436404,
+      "fold_1_log_loss": 0.5017729952003624,
+      "fold_2_log_loss": 0.490577142534415,
+      "mean_cv_log_loss": 0.5166755655261394,
+      "selected": false
+    },
+    {
+      "candidate_index": 9,
+      "C": 3.0,
+      "fold_0_log_loss": 0.5590523592021194,
+      "fold_1_log_loss": 0.5016011504265662,
+      "fold_2_log_loss": 0.4908964323466585,
+      "mean_cv_log_loss": 0.5171833139917813,
+      "selected": false
+    },
+    {
+      "candidate_index": 10,
+      "C": 10.0,
+      "fold_0_log_loss": 0.5595522422676183,
+      "fold_1_log_loss": 0.5015455285072209,
+      "fold_2_log_loss": 0.4910208534240578,
+      "mean_cv_log_loss": 0.5173728747329657,
+      "selected": false
+    },
+    {
+      "candidate_index": 11,
+      "C": 30.0,
+      "fold_0_log_loss": 0.5596968401182189,
+      "fold_1_log_loss": 0.5015300738449548,
+      "fold_2_log_loss": 0.4910576231112134,
+      "mean_cv_log_loss": 0.5174281790247957,
+      "selected": false
+    }
+  ],
+  "validation": {
+    "roc_auc": 0.8403406204973515,
+    "balanced_accuracy": 0.7160649314301708,
+    "failure_recall": 0.8765743073047859,
+    "brier": 0.1630202284344941,
+    "log_loss": 0.492607804407598,
+    "confusion_matrix": [
+      [
+        348,
+        49
+      ],
+      [
+        108,
+        135
+      ]
+    ],
+    "confusion_matrix_labels": [
+      0,
+      1
+    ],
+    "undefined": {}
+  },
+  "accuracy": 0.7546875,
+  "coefficients": {
+    "reporting_tolerance": 1e-08,
+    "retained_encoded_features": 14,
+    "encoded_feature_count": 15,
+    "final_n_iter": 39
+  },
+  "replay": {
+    "rows": 640,
+    "exact_probability_replay": true,
+    "max_absolute_probability_error": 0.0
+  },
+  "fit_counts": {
+    "cv": 36,
+    "final_refit": 1
+  },
+  "elapsed_seconds": 0.5821532499976456,
+  "config": {
+    "status": "started",
+    "plan": {
+      "schema_version": 1,
+      "plan_id": "l1_unlifted_reference_v1",
+      "status": "User-requested local reference; settings fixed before fitting; not a completed paired interaction comparison",
+      "base_protocol": {
+        "path": "protocols/model_training_v1.json",
+        "sha256": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+        "course_revision": "c79050c471806051a676095b01103573e79154c8"
+      },
+      "data": {
+        "directory": "data/v1",
+        "dataset_sha256": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+        "fit_partition": "train",
+        "score_partition": "validation",
+        "features": [
+          "target",
+          "scale",
+          "mass_kg",
+          "sliding_friction",
+          "x_m",
+          "y_m",
+          "yaw_rad",
+          "opening_m",
+          "closing_force_n",
+          "close_trigger_m",
+          "descent_speed_m_s"
+        ],
+        "interactions": false,
+        "historical_test_scoring": false,
+        "sealed_final_access": false,
+        "pilot_append": false
+      },
+      "preprocessing": {
+        "implementation": "data_access.make_preprocessor(scale=True)",
+        "encoding": "DictVectorizer(sparse=False), including one-hot target",
+        "scaling": "StandardScaler on all encoded columns, including one-hot columns",
+        "fit": "Separately inside each TRAIN fold; final refit on all TRAIN only"
+      },
+      "model": {
+        "estimator": "sklearn.linear_model.LogisticRegression",
+        "fixed_parameters": {
+          "solver": "saga",
+          "l1_ratio": 1.0,
+          "fit_intercept": true,
+          "class_weight": null,
+          "max_iter": 50000,
+          "tol": 1e-08,
+          "random_state": 5644
+        },
+        "C_grid": [
+          0.0001,
+          0.0003,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          30.0
+        ],
+        "coefficient_reporting_tolerance": 1e-08,
+        "zero_coefficients": "Valid intercept-only L1 model; never substitute another estimator or discard the candidate"
+      },
+      "selection": {
+        "folds": "Three frozen grouped TRAIN folds from data/v1/cv_manifest.json",
+        "metric": "Unweighted arithmetic mean of three held-out-fold log losses",
+        "direction": "minimize",
+        "tie_break": "Lowest candidate_index among exactly equal mean losses",
+        "candidate_count": 12,
+        "fold_fits": 36,
+        "final_TRAIN_refits": 1,
+        "jobs": 1,
+        "decision_threshold": 0.5,
+        "warning_policy": "ConvergenceWarning, RuntimeWarning, nonfinite loss/probability or unexpected fit error aborts the run; preserve logs; never silently skip a candidate"
+      },
+      "limits": [
+        "No candidate is selected or retuned using validation or test results.",
+        "This is L1 Logistic, not squared-loss LASSO selection followed by L2 Logistic.",
+        "Matt's local interaction implementation/configuration was not supplied. Compare directly only after verifying the same inputs, data/folds, solver, convergence settings, preprocessing and selection rule.",
+        "This local reference does not establish that Matt's interaction results have been reviewed or that interactions improve performance.",
+        "Development validation is not a sealed final assessment or actual robotic grasp success rate.",
+        "Nonzero coefficients are predictive associations, not causal feature importance."
+      ]
+    },
+    "plan_sha256": "eacbdc78b294eaa557738f0c3e4efe4dea44c050698da262b379c75b0e177522",
+    "git": {
+      "revision": "54a64b3079fd5bca149687d9a28af9bee09925dc",
+      "branch": "experiment/l1-unlifted-reference-20261210",
+      "clean_before_output_creation": true
+    },
+    "source_hashes": {
+      "l1_baseline.py": "0e2526babad7829825b29b3d3fe515ae1f191a65ded6e3d8b3bc18195ded0199",
+      "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+      "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+      "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+      "protocols/model_training_v1.json": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+      "protocols/l1_unlifted_v1.json": "eacbdc78b294eaa557738f0c3e4efe4dea44c050698da262b379c75b0e177522"
+    },
+    "versions": {
+      "python": "3.12.12",
+      "numpy": "2.5.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0"
+    },
+    "platform": {
+      "system": "macOS-26.6-arm64-arm-64bit",
+      "machine": "arm64",
+      "thread_env": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      }
+    }
+  },
+  "limits": [
+    "No candidate is selected or retuned using validation or test results.",
+    "This is L1 Logistic, not squared-loss LASSO selection followed by L2 Logistic.",
+    "Matt's local interaction implementation/configuration was not supplied. Compare directly only after verifying the same inputs, data/folds, solver, convergence settings, preprocessing and selection rule.",
+    "This local reference does not establish that Matt's interaction results have been reviewed or that interactions improve performance.",
+    "Development validation is not a sealed final assessment or actual robotic grasp success rate.",
+    "Nonzero coefficients are predictive associations, not causal feature importance."
+  ]
+}

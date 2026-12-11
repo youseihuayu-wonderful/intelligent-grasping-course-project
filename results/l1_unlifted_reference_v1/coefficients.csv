@@ -1,0 +1,17 @@
+feature,coefficient,retained
+close_trigger_m,-0.5552795865068048,True
+closing_force_n,0.23146069006751635,True
+descent_speed_m_s,0.02300354759342623,True
+mass_kg,-1.0755364386036987,True
+opening_m,0.2549062937980647,True
+scale,0.1472663848150413,True
+sliding_friction,1.124568987048781,True
+target=bottle,0.0,False
+target=bowl,0.10360953370661947,True
+target=glass,0.09538979407417242,True
+target=pen,-0.20001429392462874,True
+target=spoon,-0.5087791626804428,True
+x_m,0.0557628331541571,True
+y_m,-0.011263670703254978,True
+yaw_rad,-0.18001577434732527,True
+__intercept__,-0.3937774730127934,not_a_feature

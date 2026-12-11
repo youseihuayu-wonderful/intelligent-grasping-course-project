@@ -1,0 +1,11 @@
+{
+  "coefficients.csv": "61c40c08cd524a1f7cd850857f57cc1b8b452cd9ca59a7e00a48a9e699defab3",
+  "cv_coefficients.csv": "763ff445164457a1d15ad23970dc4f3908ac49be0aa905ffe5e23d936fc48bd0",
+  "frozen_plan.json": "eacbdc78b294eaa557738f0c3e4efe4dea44c050698da262b379c75b0e177522",
+  "cv_results.csv": "fe219da631a802716a9278acba27c7c53e7bf492f2200462517e8fc540461f02",
+  "report.json": "1c31dac202038444c19e2126f9f9ea8aac57123fefb831076e79d730b5c13f0c",
+  "validation_predictions.csv": "f62d52c7773d603806689a2f7d0faa3c7ae9dfdc1d1fc8bd12b6a836827e61b9",
+  "fold_records.csv": "5fabbba58a0434e523c35cb804215e549c99d8c8f4c6bac81e8d4e928ed226fa",
+  "model.joblib": "1d283c8374248db7e06264fa054171b85ffe9760d2d137f514a2b46ec8864e4b",
+  "run_config.json": "7bb11db2eafa9b6f5fc07dca1a6148b176af11802866017c7f06663a35f61881"
+}

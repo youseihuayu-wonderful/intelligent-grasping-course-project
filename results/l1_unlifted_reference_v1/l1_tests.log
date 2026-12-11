@@ -1,0 +1,8 @@
+test_all_zero_l1_coefficients_are_a_valid_intercept_only_predictor (test_l1_baseline.L1BaselineBoundaryTests.test_all_zero_l1_coefficients_are_a_valid_intercept_only_predictor) ... ok
+test_exact_cv_ties_use_lowest_candidate_index_not_input_order (test_l1_baseline.L1BaselineBoundaryTests.test_exact_cv_ties_use_lowest_candidate_index_not_input_order) ... ok
+test_nonfinite_candidate_is_not_silently_ignored (test_l1_baseline.L1BaselineBoundaryTests.test_nonfinite_candidate_is_not_silently_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
