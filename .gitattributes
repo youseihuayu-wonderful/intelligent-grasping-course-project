@@ -6,3 +6,8 @@ data/v1/** -text
 
 # Preserve the derived split CSVs and their hash manifest on Windows too.
 results/data_access_v1/** -text
+# Preserve reviewed identities and locked development evidence byte-for-byte.
+protocols/final_evaluation/** -text
+results/final_evaluation_development_v1/** -text
+results/lr_rf_development_v1/** -text
+records/lr_rf_development_v1_commitment.json -text

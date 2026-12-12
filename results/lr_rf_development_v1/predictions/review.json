@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "artifact_path": "logistic_reference/model.joblib",
+      "artifact_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "logistic_reference",
+      "output_kind": "probability",
+      "source_files": {
+        "logistic_reference/source/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+      }
+    },
+    {
+      "artifact_path": "random_forest/model.joblib",
+      "artifact_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "random_forest",
+      "output_kind": "probability",
+      "source_files": {
+        "random_forest/source/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "random_forest/source/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "random_forest/source/evaluation_submission.py": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+        "random_forest/source/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+        "random_forest/source/lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+        "random_forest/source/train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+        "random_forest/source/train_random_forest.py": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+      }
+    }
+  ],
+  "purpose": "development",
+  "review_basis": "Exact known historical LR and original candidate-8 RF. Complete original RF inventory matches recorded revision 68dd5cb237ee6642b6031bbe04ee28f7d59a43f7; LR training source is resolved by reported code SHA at 22e31eed35a1640b03a0c0008633a81ef874165a. Prior known-artifact replay and this narrow source review are not arbitrary pickle approval or proof of historical training.",
+  "reviewed_by": "Assistant-led immutable source review at Shihua Yu's request; not a final-model freeze",
+  "schema_version": 1
+}

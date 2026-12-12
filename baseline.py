@@ -18,12 +18,11 @@ import scipy
 import sklearn
 from sklearn.feature_extraction import DictVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import (balanced_accuracy_score, brier_score_loss,
-                             confusion_matrix, log_loss, roc_auc_score)
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.model_selection import GridSearchCV
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
+from evaluation_statistics import binary_metrics
 
 FEATURES = ("target", "scale", "mass_kg", "sliding_friction", "x_m", "y_m",
             "yaw_rad", "opening_m", "closing_force_n", "close_trigger_m",
@@ -166,25 +165,8 @@ def validation_metrics(rows: list[dict], probabilities) -> dict:
     """Evaluate VALIDATION only. Failure recall is recall of label zero."""
     if not rows or any(row["split"] != "validation" for row in rows):
         raise ValueError("Only nonempty VALIDATION rows may be scored")
-    y = np.asarray([int(row["success"]) for row in rows])
-    if not np.isin(y, [0, 1]).all():
-        raise ValueError("Invalid binary labels")
-    p = np.asarray(probabilities, dtype=float)
-    if p.shape != y.shape or not np.isfinite(p).all() or ((p < 0) | (p > 1)).any():
-        raise ValueError("Invalid success probabilities")
-    predicted = (p >= 0.5).astype(int)
-    matrix = confusion_matrix(y, predicted, labels=[0, 1])
-    both = len(np.unique(y)) == 2
-    failures = int((y == 0).sum())
-    return {"roc_auc": float(roc_auc_score(y, p)) if both else None,
-            "balanced_accuracy": float(balanced_accuracy_score(y, predicted)) if both else None,
-            "failure_recall": float(matrix[0, 0] / failures) if failures else None,
-            "brier": float(brier_score_loss(y, p)),
-            "log_loss": float(log_loss(y, p, labels=[0, 1])),
-            "confusion_matrix": matrix.tolist(), "confusion_matrix_labels": [0, 1],
-            "undefined": {**({"roc_auc": "requires both classes",
-                              "balanced_accuracy": "requires both classes"} if not both else {}),
-                          **({"failure_recall": "requires failures"} if not failures else {})}}
+    return binary_metrics([int(row["success"]) for row in rows], probabilities)
+
 
 def run_baseline(package: dict, output: Path) -> None:
     """Select C by TRAIN CV, refit TRAIN, then report VALIDATION only."""
