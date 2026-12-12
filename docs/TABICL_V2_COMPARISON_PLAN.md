@@ -1,6 +1,6 @@
 # TabICLv2 comparison plan
 
-**Status: Steps 1–2 are implemented; the registered TRAIN smoke and experiments remain pending.** Use the [setup and runner instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). The fold-local pipeline, bounded runner, and focused software tests do not constitute an accepted classifier or grasping-performance result.
+**Status: Steps 1–3 are complete; CV, full-TRAIN refits, and validation comparison remain pending.** The [registered TRAIN-only smoke](../records/tabicl_v2_step3_v1.json) is accepted after a loader-order correction. Use the [setup and runner instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). This is compatibility/resource evidence, not an accepted classifier or grasping-performance result.
 
 Compare a pretrained tabular foundation model with the existing classifiers on the same **single-object grasp-and-hold success-probability prediction** task. This is not a new controller, a VLA, a simulation-data expansion, or evidence of better executed grasping.
 
@@ -65,7 +65,7 @@ The main comparison follows the existing CPU, one-job convention: `device="cpu"`
 
 First run a small, predetermined **TRAIN-only** compatibility/resource smoke after implementation is complete. It is not a performance result or model-selection set. Record peak memory and a scaled timing before launching a full search. If the route is infeasible on the declared CPU budget, preserve the failed/aborted run and review a GPU-specific protocol **before** continuing. Do not silently subsample context, change device, reduce candidates, enable disk spill or substitute another model. A GPU run belongs in a separately labelled resource setting; never compare its wall time with historical CPU timings as an algorithmic speedup.
 
-Step 1 covers isolated dependency installation and checkpoint acquisition/identity verification. Step 2 implements query batching, class/identity checks, and per-worker deadlines/RSS monitoring. The registered TRAIN-only feasibility smoke is still a separate execution gate. Sampling is not a hard OS memory limit; see the runner instructions for OS peak checks, cleanup, and offline boundaries.
+Step 1 covers isolated dependencies and checkpoint verification; Step 2 implements the pipeline and bounded runner. Step 3 passed the registered TRAIN-only smoke, and full runs repeat that gate before CV. This does not establish full-search feasibility. Sampling is not a hard OS memory limit; see the runner instructions for OS peak checks, cleanup, and offline boundaries.
 
 ## 4. Two routes, two distinct questions
 
@@ -146,7 +146,7 @@ The comparison table should expose model/route, external pretraining, actual can
 
 ## 8. Implementation work packages and acceptance gates
 
-The protocol and isolated environment are supplied by Step 1; Step 2 supplies `models/tabicl_v2/`, focused boundary tests, and runnable commands. Tiny synthetic checkpoint tests verify software behavior, not the registered TRAIN smoke or dataset performance. Actual CV records, validation predictions, accepted submissions, and the comparison below remain **pending experiment deliverables**. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
+Step 1 supplies the protocol/environment; Step 2 supplies `models/tabicl_v2/` and focused tests; Step 3 supplies accepted registered TRAIN-only smoke evidence, separately from the tiny synthetic software tests. Both smoke attempts are retained, with the first explicitly not accepted because of query ordering. Actual CV records, validation predictions, accepted submissions, and the comparison below remain **pending experiment deliverables**. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
 
 | Order | Deliverable | Acceptance |
 | --- | --- | --- |
@@ -186,4 +186,4 @@ A scientifically useful outcome may be **no improvement** or a probability-quali
 
 ## Source notes
 
-Upstream evidence was inspected on 2026-12-12: [paper abstract](https://arxiv.org/abs/2602.11139), [pinned README](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/README.md), [classifier API source](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/src/tabicl/_sklearn/classifier.py), [dependency manifest](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/pyproject.toml), [code license](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/LICENSE), and the linked official model card/LFS metadata. Paper benchmark claims remain attributed to their reported setting; no paper benchmark, robotic experiment or TabICL runtime result was reproduced for this plan.
+Upstream evidence was inspected on 2026-12-12: [paper abstract](https://arxiv.org/abs/2602.11139), [pinned README](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/README.md), [classifier API source](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/src/tabicl/_sklearn/classifier.py), [dependency manifest](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/pyproject.toml), [code license](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/LICENSE), and the linked official model card/LFS metadata. Paper benchmark claims remain attributed to their reported setting; no paper benchmark or robotic control experiment is reproduced here. The linked Step 3 record reports only the registered downstream compatibility/resource smoke.

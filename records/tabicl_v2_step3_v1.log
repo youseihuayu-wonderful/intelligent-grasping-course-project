@@ -1,0 +1,24 @@
+$ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --smoke --output results/tabicl_v2_smoke_v1
+starting smoke
+completed smoke in 17.422s
+completed smoke; outputs in /private/tmp/intelligent-grasping-tabicl-v2-plan/results/tabicl_v2_smoke_v1
+
+$ uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p test_tabicl_runner.py -v
+test_incomplete_duplicate_failed_and_nonfinite_folds_cannot_select_a_model (test_tabicl_runner.CandidateSelectionTests.test_incomplete_duplicate_failed_and_nonfinite_folds_cannot_select_a_model) ... ok
+test_parameter_names_are_sorted_and_rightmost_values_change_fastest (test_tabicl_runner.CandidateSelectionTests.test_parameter_names_are_sorted_and_rightmost_values_change_fastest) ... ok
+test_selection_uses_all_folds_and_exact_ties_use_candidate_index (test_tabicl_runner.CandidateSelectionTests.test_selection_uses_all_folds_and_exact_ties_use_candidate_index) ... ok
+test_fixture_keeps_complete_fit_groups_and_only_held_out_train_queries (test_tabicl_runner.FrozenSmokeTests.test_fixture_keeps_complete_fit_groups_and_only_held_out_train_queries) ... ok
+test_fixture_membership_does_not_consult_outcomes (test_tabicl_runner.FrozenSmokeTests.test_fixture_membership_does_not_consult_outcomes) ... ok
+test_invalid_cli_combinations_fail_before_fitting_or_output_creation (test_tabicl_runner.RunnerBoundaryTests.test_invalid_cli_combinations_fail_before_fitting_or_output_creation) ... ok
+test_new_outputs_are_exclusive_and_source_directories_are_rejected (test_tabicl_runner.RunnerBoundaryTests.test_new_outputs_are_exclusive_and_source_directories_are_rejected) ... ok
+test_worker_network_guard_blocks_dns_and_socket_connections (test_tabicl_runner.RunnerBoundaryTests.test_worker_network_guard_blocks_dns_and_socket_connections) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.069s
+
+OK
+
+$ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --smoke --output results/tabicl_v2_smoke_v1_loader_order
+starting smoke
+completed smoke in 17.213s
+completed smoke; outputs in /private/tmp/intelligent-grasping-tabicl-v2-plan/results/tabicl_v2_smoke_v1_loader_order

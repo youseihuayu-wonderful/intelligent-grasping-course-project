@@ -1,0 +1,9 @@
+{"stage": "fitting", "context_rows": 320, "query_rows": 5, "parameters": {"n_estimators": 8, "softmax_temperature": 0.9}}
+{"stage": "fit_completed", "fit_seconds": 0.16643020801711828, "checkpoint_load_seconds": 0.1326112499809824, "context_rows": 320, "encoded_feature_names": ["close_trigger_m", "closing_force_n", "descent_speed_m_s", "mass_kg", "opening_m", "scale", "sliding_friction", "target=bottle", "target=bowl", "target=glass", "target=pen", "target=spoon", "x_m", "y_m", "yaw_rad"], "classes": [0, 1]}
+{"stage": "prediction_completed", "seconds": 1.2771830830024555}
+{"stage": "warm_batch_seconds", "repeat": 1, "seconds": 1.1925294999964535}
+{"stage": "singleton_seconds", "repeat": 1, "seconds": 1.1845150829758495}
+{"stage": "warm_batch_seconds", "repeat": 2, "seconds": 1.1979053340037353}
+{"stage": "singleton_seconds", "repeat": 2, "seconds": 1.1803840409847908}
+{"stage": "warm_batch_seconds", "repeat": 3, "seconds": 1.198585708043538}
+{"stage": "singleton_seconds", "repeat": 3, "seconds": 1.1774426249903627}

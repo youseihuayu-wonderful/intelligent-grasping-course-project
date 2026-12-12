@@ -1,0 +1,110 @@
+{
+  "completed_jobs": [
+    "smoke"
+  ],
+  "elapsed_seconds": 17.468506874982268,
+  "mode": "smoke",
+  "result": {
+    "candidate_index": 1,
+    "elapsed_seconds": 16.63704412500374,
+    "fit": {
+      "checkpoint_load_seconds": 0.1476762910024263,
+      "classes": [
+        0,
+        1
+      ],
+      "context_rows": 320,
+      "encoded_feature_names": [
+        "close_trigger_m",
+        "closing_force_n",
+        "descent_speed_m_s",
+        "mass_kg",
+        "opening_m",
+        "scale",
+        "sliding_friction",
+        "target=bottle",
+        "target=bowl",
+        "target=glass",
+        "target=pen",
+        "target=spoon",
+        "x_m",
+        "y_m",
+        "yaw_rad"
+      ],
+      "fit_seconds": 0.18225470901234075
+    },
+    "kind": "smoke",
+    "parameters": {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    "peak_rss_bytes": 845905920,
+    "prediction_file": "predictions.csv",
+    "prediction_seconds": 1.2858650419511832,
+    "query_equivalence": {
+      "reordered_max_absolute_difference": 6.854534149169922e-07,
+      "singleton_max_absolute_difference": 9.238719940185547e-07,
+      "tolerance": {
+        "absolute": 1e-06,
+        "relative": 1e-05
+      }
+    },
+    "query_rows": 5,
+    "query_split": "train",
+    "resolved_parameters": {
+      "allow_auto_download": false,
+      "average_logits": true,
+      "batch_size": 8,
+      "checkpoint_version": "tabicl-classifier-v2-20260212.ckpt",
+      "class_shuffle_method": "shift",
+      "device": "cpu",
+      "disk_offload_dir": null,
+      "feat_shuffle_method": "latin",
+      "inference_config": null,
+      "kv_cache": false,
+      "model_path": "/private/tmp/intelligent-grasping-tabicl-v2-plan/environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+      "n_estimators": 8,
+      "n_jobs": 1,
+      "norm_methods": [
+        "none",
+        "power"
+      ],
+      "offload_mode": "cpu",
+      "outlier_threshold": 4.0,
+      "random_state": 5644,
+      "softmax_temperature": 0.9,
+      "support_many_classes": true,
+      "use_amp": false,
+      "use_fa3": false,
+      "verbose": false
+    },
+    "scope": "TRAIN-only compatibility/resource smoke; no score, selection or validation claim",
+    "status": "completed",
+    "timing_repeats": {
+      "singleton_seconds": {
+        "maximum": 1.1970358330290765,
+        "median": 1.1918744170106947,
+        "minimum": 1.190696083009243,
+        "seconds": [
+          1.190696083009243,
+          1.1970358330290765,
+          1.1918744170106947
+        ]
+      },
+      "warm_batch_seconds": {
+        "maximum": 1.2310217919875868,
+        "median": 1.200495959026739,
+        "minimum": 1.194022333016619,
+        "seconds": [
+          1.194022333016619,
+          1.200495959026739,
+          1.2310217919875868
+        ]
+      }
+    },
+    "torch_interop_threads": 1,
+    "torch_threads": 1
+  },
+  "scope": "TRAIN-only pipeline/resource verification; no validation scoring or model selection",
+  "status": "completed"
+}

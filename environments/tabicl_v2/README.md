@@ -1,6 +1,6 @@
 # TabICLv2 — setup and runner
 
-This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Step 2 adds the fold-local pipeline and protocol runner in `models/tabicl_v2/`. Implementation and software tests are not completed CV, validation, or feasibility experiments.
+This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–3 provide the fold-local runner, focused software checks, and an accepted registered TRAIN-only smoke. Full CV, full-TRAIN refits, and validation comparison remain pending.
 
 Run the commands below from the repository root. Keep the root `pyproject.toml`, root `uv.lock`, and frozen `data/v1` unchanged.
 
@@ -44,7 +44,7 @@ uv run --locked --project environments/tabicl_v2 python baseline.py --validate-o
 
 These commands do not fit a model or predict. The frozen-package validator structurally reads the already-public v1 package; it does not score historical-test rows or access the private final test.
 
-The [Step 1 verification record](../../records/tabicl_v2_setup_v1.json) captures actual environment/source/checkpoint identities, protocol/fold checks, and the limits of the performed checks. Import and constructor compatibility are **not** evidence that inference works correctly; the real-checkpoint predictive smoke belongs to Step 3 after the runner exists.
+The [Step 1 verification record](../../records/tabicl_v2_setup_v1.json) captures actual environment/source/checkpoint identities, protocol/fold checks, and the limits of the performed checks. Imports and constructors alone do not establish predictive correctness; the separate Step 3 evidence below covers the registered smoke fixture.
 
 ## 4. Validate and test the implementation
 
@@ -59,16 +59,29 @@ Recorded Step 2 checks: [verification evidence](../../records/tabicl_v2_step2_v1
 
 Only `python -m models.tabicl_v2.train` is the supported runner entry point. Commit implementation changes before a fitted course-data run; the runner requires clean, tracked source. Read-only validation and isolated software tests do not require a clean worktree.
 
-## 5. Run the registered TRAIN-only smoke (Step 3)
+## 5. Registered TRAIN-only smoke (Step 3 complete)
 
-After reviewing the Step 2 implementation:
+Reproduce from a clean checkout using a **new** output directory:
 
 ```sh
 uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
-  --smoke --output results/tabicl_v2_smoke_v1
+  --smoke --output results/tabicl_v2_smoke_reproduction
 ```
 
-This uses the fixed configuration and the protocol's **320 TRAIN context rows / 20 groups**, plus **5 held-out TRAIN queries**. It checks singleton/reordered/batched probabilities and threshold decisions, and records first/warm/singleton timings. It does not score those labels, tune, or evaluate validation. Inspect `status.json`, `smoke/result.json`, `smoke/execution.json`, and worker logs. A timeout, memory violation, warning/error, or query-equivalence failure aborts; preserve the failed directory and review a protocol revision rather than changing settings in place.
+This uses the fixed configuration and the protocol's **320 TRAIN context rows / 20 groups**, plus **5 held-out TRAIN queries**. It checks singleton/reordered/batched probabilities and exact threshold decisions without scoring labels, tuning, or evaluating validation.
+
+The [accepted run](../../results/tabicl_v2_smoke_v1_loader_order/status.json) used committed source `c3efaa79513a0fd305e56b47f06451a491fbd748`, Apple M5 Pro CPU, and one compute thread. The [Step 3 verification record](../../records/tabicl_v2_step3_v1.json) binds all raw artifacts and checks; [command output](../../records/tabicl_v2_step3_v1.log) includes the eight passing runner regression tests.
+
+| Resource | Observed | Registered limit |
+| --- | --- | --- |
+| Worker wall time | 17.213 s | 120 s |
+| Worker OS peak RSS | 804.844 MiB | 8,192 MiB |
+
+Context fitting took 0.166 s, including 0.133 s checkpoint loading. First five-row prediction took 1.277 s; three-repeat warm-batch median was 1.198 s and singleton median was 1.180 s. Full repeat arrays/ranges remain in the record. Maximum singleton/reordered probability differences were `9.239e-7` / `8.643e-7`, within the original tolerances; threshold decisions agreed exactly. No warnings were recorded.
+
+The [initial attempt](../../results/tabicl_v2_smoke_v1/status.json) completed its numerical/resource checks but is **not accepted**: its selected queries were emitted in alphabetical family order instead of loader order. The correction retains the same five trials and changes no protocol, context membership, checkpoint, or model settings. Both attempts are preserved; do not overwrite or treat the first attempt as the accepted gate.
+
+These measurements establish compatibility only for this small uncached fixture—not full-search feasibility, classifier quality, or robot-control latency. Full runs repeat the smoke gate. Inspect `status.json`, `smoke/result.json`, `smoke/execution.json`, and worker logs; preserve any failure and review a protocol revision before changing declared settings.
 
 ## 6. Run the full registered experiment (Steps 4–5)
 
@@ -94,7 +107,7 @@ Outputs include `cv_results.json`, per-fold held-out TRAIN predictions, and `mod
 - Twelve candidates: ensemble sizes `[8,16,32]` crossed with temperatures `[0.7,0.9,1.1,1.3]`. The fixed configuration is candidate index **1**. Reuse its records rather than adding three duplicate fold runs.
 - Consecutive query chunks of at most **128** rows; the separate model `batch_size=8` refers to ensemble members.
 - Same-environment probability replay/query-equivalence tolerances: absolute `1e-6`, relative `1e-5`; IDs and threshold decisions must agree exactly.
-- The registered TRAIN-only smoke uses **320 context rows / 20 complete groups** and **5 held-out query rows** from the first existing TRAIN-CV fold, selected without consulting labels. Setup and tiny synthetic tests do not execute it.
+- Smoke membership is selected from the first existing TRAIN-CV fold without consulting labels; selected context and queries retain loader order. Setup and tiny synthetic tests are distinct from the accepted course-data smoke.
 - CPU execution caps: **8 GiB** RSS, **120 seconds** for the smoke, and **600 seconds** for each candidate/fold or full-TRAIN-adaptation-plus-validation worker. Wall time includes startup and artifact/replay work; bounded cleanup may extend beyond the deadline. These are limits, not measured inference costs.
 
 Review the protocol before fitting. Exceeding a limit does not authorize silent context reduction, device switching, a smaller search, or new checkpoint selection. Preserve evidence and version any necessary change first.

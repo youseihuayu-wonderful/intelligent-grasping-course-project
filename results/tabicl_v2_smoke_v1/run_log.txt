@@ -1,0 +1,3 @@
+starting smoke
+completed smoke in 17.422s
+completed smoke; outputs in /private/tmp/intelligent-grasping-tabicl-v2-plan/results/tabicl_v2_smoke_v1
