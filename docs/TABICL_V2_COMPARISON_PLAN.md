@@ -1,6 +1,6 @@
 # TabICLv2 comparison plan
 
-**Status: Step 1 setup is implemented; classifier implementation and experiments are pending.** Use the [isolated setup instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). No fitted model, prediction, CV result, or accepted classifier is supplied by Step 1.
+**Status: Steps 1–2 are implemented; the registered TRAIN smoke and experiments remain pending.** Use the [setup and runner instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). The fold-local pipeline, bounded runner, and focused software tests do not constitute an accepted classifier or grasping-performance result.
 
 Compare a pretrained tabular foundation model with the existing classifiers on the same **single-object grasp-and-hold success-probability prediction** task. This is not a new controller, a VLA, a simulation-data expansion, or evidence of better executed grasping.
 
@@ -65,7 +65,7 @@ The main comparison follows the existing CPU, one-job convention: `device="cpu"`
 
 First run a small, predetermined **TRAIN-only** compatibility/resource smoke after implementation is complete. It is not a performance result or model-selection set. Record peak memory and a scaled timing before launching a full search. If the route is infeasible on the declared CPU budget, preserve the failed/aborted run and review a GPU-specific protocol **before** continuing. Do not silently subsample context, change device, reduce candidates, enable disk spill or substitute another model. A GPU run belongs in a separately labelled resource setting; never compare its wall time with historical CPU timings as an algorithmic speedup.
 
-Step 1 covers isolated dependency installation and checkpoint acquisition/identity verification. It does not run the predictive feasibility smoke. Concrete query batching, tolerances, TRAIN-only smoke selection and proposed resource caps are now recorded in the machine-readable protocol; enforcing them belongs to the future runner.
+Step 1 covers isolated dependency installation and checkpoint acquisition/identity verification. Step 2 implements query batching, class/identity checks, and per-worker deadlines/RSS monitoring. The registered TRAIN-only feasibility smoke is still a separate execution gate. Sampling is not a hard OS memory limit; see the runner instructions for OS peak checks, cleanup, and offline boundaries.
 
 ## 4. Two routes, two distinct questions
 
@@ -146,7 +146,7 @@ The comparison table should expose model/route, external pretraining, actual can
 
 ## 8. Implementation work packages and acceptance gates
 
-The protocol and isolated environment are supplied by Step 1. The runner, predictive tests, model artifacts and experiment results below remain **planned deliverables**, not implemented commands or completed runs. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
+The protocol and isolated environment are supplied by Step 1; Step 2 supplies `models/tabicl_v2/`, focused boundary tests, and runnable commands. Tiny synthetic checkpoint tests verify software behavior, not the registered TRAIN smoke or dataset performance. Actual CV records, validation predictions, accepted submissions, and the comparison below remain **pending experiment deliverables**. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
 
 | Order | Deliverable | Acceptance |
 | --- | --- | --- |
