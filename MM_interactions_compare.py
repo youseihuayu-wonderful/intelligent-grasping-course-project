@@ -92,14 +92,14 @@ perf_base = np.hstack((log_loss(y_validation,y_prob_base),
                        roc_auc_score(y_validation, y_prob_base[:,1]),
                        balanced_accuracy_score(y_validation,y_pred_base),
                        recall_score(y_validation, y_pred_base,pos_label=0),
-                       np.abs(np.linalg.norm(model_base[-1].coef_))
+                       np.abs(model_base[-1].coef_).sum()
                        ))
 perf_int = np.hstack((log_loss(y_validation,y_prob_int),
                       brier_score_loss(y_validation,y_prob_int),
                       roc_auc_score(y_validation, y_prob_int[:,1]),
                       balanced_accuracy_score(y_validation,y_pred_int),
                       recall_score(y_validation, y_pred_int,pos_label=0),
-                      np.abs(np.linalg.norm(model_int[-1].coef_))
+                      np.abs(model_int[-1].coef_).sum()
                       ))
 print(perf_base)
 print(perf_int)
@@ -124,9 +124,8 @@ table.auto_set_font_size(False)
 table.set_fontsize(8)
 table.scale(1.2,1.6)
 plt.tight_layout()
-plt.show()
 plt.savefig("./results/l1_logistic_feature_interactions/baseline_comparison_table_"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".png")
-
+plt.show()
 
 # Create Shared Evaluation CSVs
 
@@ -151,5 +150,43 @@ np.savetxt(
     delimiter=',',
     header = ','.join(["Validation Row","Predicted Probability of Success","Predicted Success","True Outcome"]),
     fmt="%.6f",
+    encoding="utf-8-sig"
+    )
+
+# Save Final Model Coefficients
+
+# Baseline
+
+# Generate Header Row
+model_coef_base_header = ["Intercept"]
+for i in range(1,len(model_base[-1].coef_[0])+1):
+    model_coef_base_header = model_coef_base_header + ["β"+str(i)]
+
+# Save as CSV
+filename = "./results/l1_logistic_feature_interactions/final_model_base_"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".csv"
+np.savetxt(
+    filename,
+    np.insert(model_base[-1].coef_, 0, model_base[-1].intercept_).reshape(1,-1),
+    delimiter=',',
+    header = ','.join(model_coef_base_header),
+    fmt="%f",
+    encoding="utf-8-sig"
+    )
+
+# Interactions
+
+# Generate Header Row
+model_coef_int_header = ["Intercept"]
+for i in range(1,len(model_int[-1].coef_[0])+1):
+    model_coef_int_header = model_coef_int_header + ["β"+str(i)]
+
+# Save as CSV
+filename = "./results/l1_logistic_feature_interactions/final_model_int_"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".csv"
+np.savetxt(
+    filename,
+    np.insert(model_int[-1].coef_, 0, model_int[-1].intercept_).reshape(1,-1),
+    delimiter=',',
+    header = ','.join(model_coef_int_header),
+    fmt="%f",
     encoding="utf-8-sig"
     )
