@@ -83,20 +83,42 @@ The [initial attempt](../../results/tabicl_v2_smoke_v1/status.json) completed it
 
 These measurements establish compatibility only for this small uncached fixture—not full-search feasibility, classifier quality, or robot-control latency. Full runs repeat the smoke gate. Inspect `status.json`, `smoke/result.json`, `smoke/execution.json`, and worker logs; preserve any failure and review a protocol revision before changing declared settings.
 
-## 6. Run the full registered experiment (Steps 4–5)
+## 6. Run TRAIN-only CV (Step 4)
 
-Do not start this as part of the software-test command:
+This is the registered experiment, not a software-test command:
+
+```sh
+uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
+  --cv-only --output results/tabicl_v2_cv_v1
+```
+
+The command repeats the registered smoke gate, then executes the 36 candidate/fold jobs sequentially. It selects by unweighted mean CV log loss, with exact ties to the smallest candidate index, and **stops before full-TRAIN refitting or validation scoring**. The fixed configuration reuses its three grid records.
+
+Outputs include `cv_results.json`, per-fold held-out TRAIN predictions, and `cv_evidence.json`, which binds the configuration and every smoke/fold artifact by hash. A successful `status.json` records zero full-TRAIN adaptations and zero validation inspections. Partial or failed runs are preserved but cannot supply a selected model.
+
+## 7. Refit and score from completed CV (Step 5)
+
+Run this only when starting Step 5:
+
+```sh
+uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
+  --refit-from results/tabicl_v2_cv_v1 --output results/tabicl_v2_refit_v1
+```
+
+The handoff verifies all bound artifacts, complete fold records, and recomputed selection. Source content, protocol, data, checkpoint bytes, environment, thread settings, and hardware must match. Documentation/result-only Git commits do not invalidate identical source content. Missing, modified, incompatible, already-refitted, or incomplete source runs are rejected before fitting.
+
+This mode **does not rerun CV or its smoke**. It creates fresh full-TRAIN refits for the fixed and selected roles; identical configurations share one artifact. The source CV directory remains unchanged, and reports retain its provenance. Hashes establish file integrity, not trust in an arbitrary producer.
+
+For an intentionally combined Steps 4–5 execution, the original command remains available:
 
 ```sh
 uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
   --output results/tabicl_v2_comparison_v1
 ```
 
-The full command first repeats the registered smoke as a gate, then executes the 36 candidate/fold jobs sequentially. It selects by unweighted mean CV log loss, with exact ties to the smallest candidate index. Fresh full-TRAIN refits produce the fixed and selected outputs; identical configurations share one artifact and both experiment roles.
+New output directories only; existing results, frozen inputs, and source directories are never overwritten. Each job has its own process, log, warning record, and execution evidence. The phase guard prevents refit workers in CV-only mode and prevents new search workers when consuming a completed CV run.
 
-New output directories only; existing results, frozen inputs, and source directories are never overwritten. Each job has its own process, log, warning record, and execution evidence. Partial runs are retained but cannot become completed comparisons.
-
-Outputs include `cv_results.json`, per-fold held-out TRAIN predictions, and `models/<model_id>/report.json`, `validation_predictions.csv`, and `model.zip`. Bundle weights are embedded, not downloaded during replay. Source/helper/lock/data/checkpoint identities and resolved estimator parameters are recorded. Package completed model outputs using the existing `evaluation_submission.py`; keep submission manifests outside run directories, as its validator requires. The runner neither changes the generic evaluator nor accesses the private final test.
+Refit outputs include `models/<model_id>/report.json`, `validation_predictions.csv`, and `model.zip`. Bundle weights are embedded, not downloaded during replay. Source/helper/lock/data/checkpoint identities and resolved estimator parameters are recorded. Package completed model outputs using the existing `evaluation_submission.py`; keep submission manifests outside run directories, as its validator requires. The runner neither changes the generic evaluator nor accesses the private final test.
 
 **Trusted artifacts only:** `load_bundle(path, expected_sha256=...)` executes pickle code. A matching hash establishes integrity, not trust. Do not use it to inspect untrusted submissions. The generic evaluator can hash artifacts without loading them.
 

@@ -12,7 +12,7 @@ import numpy as np
 
 from data_access import load_development_data
 from models.tabicl_v2.config import ROOT, candidates, load_plan, select_candidate, smoke_indices, subset
-from models.tabicl_v2.train import main, prepare_output
+from models.tabicl_v2.train import check_job_mode, main, prepare_output, run
 
 
 class CandidateSelectionTests(unittest.TestCase):
@@ -105,13 +105,28 @@ class RunnerBoundaryTests(unittest.TestCase):
     def test_invalid_cli_combinations_fail_before_fitting_or_output_creation(self):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "run"
-            cases = ([], ["--smoke"], ["--validate-only", "--smoke"],
+            cases = ([], ["--smoke"], ["--cv-only"], ["--refit-from", str(path)],
+                     ["--validate-only", "--smoke"], ["--smoke", "--cv-only"],
+                     ["--cv-only", "--refit-from", str(path)], ["--validate-only", "--cv-only"],
                      ["--validate-only", "--output", str(path)])
             for arguments in cases:
                 with self.subTest(arguments=arguments), contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as caught:
                     main(arguments)
                 self.assertEqual(caught.exception.code, 2)
             self.assertFalse(path.exists())
+
+    def test_phase_guards_block_validation_or_duplicate_search_jobs(self):
+        for mode, kind in (("cv_only", "refit"), ("smoke", "fold"), ("smoke", "refit"),
+                           ("refit", "fold"), ("refit", "smoke")):
+            with self.subTest(mode=mode, kind=kind), self.assertRaises(ValueError):
+                check_job_mode(mode, kind)
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary) / "run"
+            for options in ({"smoke": True, "cv_only": True},
+                            {"cv_only": True, "refit_from": Path(temporary)}):
+                with self.subTest(options=options), self.assertRaises(ValueError):
+                    run(output, **options)
+            self.assertFalse(output.exists())
 
     def test_worker_network_guard_blocks_dns_and_socket_connections(self):
         code = """
