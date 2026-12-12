@@ -1,6 +1,6 @@
 # TabICLv2 — setup and runner
 
-This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–4 are complete: the fold-local runner, registered TRAIN-only smoke, and all 36 CV jobs passed. Full-TRAIN refits and validation comparison remain pending; Step 5 reuses the completed CV evidence.
+This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–5 are complete: the registered smoke, all 36 CV jobs, both full-TRAIN refits, validation predictions, offline self-replay, and strict submission checks passed. The unified classifier comparison remains Step 6.
 
 Run the commands below from the repository root. Keep the root `pyproject.toml`, root `uv.lock`, and frozen `data/v1` unchanged.
 
@@ -109,11 +109,11 @@ CV wall time was **79.290 minutes**. The longest fold worker took **234.605 s** 
 
 The [Step 4 record](../../records/tabicl_v2_step4_v1.json) contains the read-only audit and its reproducible source: 30,720 prediction rows, complete per-candidate coverage, correct identities/order/thresholds, exact recomputed fold log losses, recomputed selection, 227 artifacts, and an accepted CV-to-refit handoff. All ten protected inputs remain unchanged. [Command output](../../records/tabicl_v2_step4_v1.log) and the [17 passing phase-control tests](../../records/tabicl_v2_step4_controls_v1.json) are retained.
 
-This is configuration-selection evidence, not a validation result or proof of improvement over other classifiers. No full-TRAIN adaptation or validation scoring occurred. Full-TRAIN refit/replay feasibility remains a separate Step 5 gate.
+This is configuration-selection evidence, not proof of improvement over other classifiers. Step 4 performed no full-TRAIN adaptation or validation scoring; the separate Step 5 results below cover those operations.
 
-## 7. Refit and score from completed CV (Step 5)
+## 7. Refit and score from completed CV (Step 5 complete)
 
-Run this only when starting Step 5:
+The registered command below has completed. Use a new output directory for reproduction; do not rerun CV:
 
 ```sh
 uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
@@ -123,6 +123,38 @@ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabi
 The handoff verifies all bound artifacts, complete fold records, and recomputed selection. Source content, protocol, data, checkpoint bytes, environment, thread settings, and hardware must match. Documentation/result-only Git commits do not invalidate identical source content. Missing, modified, incompatible, already-refitted, or incomplete source runs are rejected before fitting.
 
 This mode **does not rerun CV or its smoke**. It creates fresh full-TRAIN refits for the fixed and selected roles; identical configurations share one artifact. The source CV directory remains unchanged, and reports retain its provenance. Hashes establish file integrity, not trust in an arbitrary producer.
+
+### Accepted refits and validation predictions
+
+Both pipelines used all **2,560 TRAIN rows / 160 groups** and predicted all **640 validation rows / 40 disjoint groups**, from source `30b0b98533758cf8f06d8400fcf513cf7378679f`. No additional search or smoke was run; all 227 source-CV artifacts remain unchanged.
+
+| Role | Validation log loss | Brier score | ROC-AUC | Worker wall time (s) | Peak observed RSS (MiB) |
+| --- | --- | --- | --- | --- | --- |
+| Fixed diagnostic, 8 estimators | 0.399614353127 | 0.127951353517 | 0.894533072115 | 139.743 | 2,925.797 |
+| Primary tuned route, 32 estimators | 0.399969298611 | 0.127240254047 | 0.894844046397 | 557.977 | 5,403.453 |
+
+Both temperatures remain 0.9. Peak observed RSS is the larger of worker OS peak and sampled process-tree peak. Both executions, including serialization and replay, stayed below **600 s / 8 GiB** without warnings. First validation prediction took 69.325 s / 273.210 s; fitting alone is not the inference cost.
+
+The fixed diagnostic has slightly lower validation log loss. **The tuned route remains the prespecified primary route:** do not reselect using validation. A shared comparison, paired group uncertainty, and interpretation against other classifiers remain Step 6.
+
+Each bundle's producer offline self-replay reproduced all 640 probabilities exactly (maximum difference **0.0**). The separate read-only audit checked raw/encoded TRAIN-context fingerprints, all 1,280 prediction rows, exact recomputed common metrics, bundle component hashes, unchanged CV/protected inputs, and both strict submission manifests. See the [Step 5 record](../../records/tabicl_v2_step5_v1.json), [execution log](../../records/tabicl_v2_step5_v1.log), and [packaging log](../../records/tabicl_v2_step5_submission_v1.log). No private final test was accessed.
+
+### Download the fitted bundles
+
+The two approximately 111 MB bundles are **release assets, not Git blobs**. Keep the [classification license notice](TABICL_LICENSE.txt) with redistributed artifacts. The [prerelease](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/releases/tag/tabicl-v2-step5-v1) targets the exact training-source commit; reports and manifests were added afterward on this PR branch.
+
+In a fresh checkout of `plan/tabicl-v2-comparison`, download missing bundles to the paths bound by the submissions. These commands refuse to overwrite existing files:
+
+```sh
+for role in fixed tuned; do
+  gh release download tabicl-v2-step5-v1 \
+    --repo youseihuayu-wonderful/intelligent-grasping-course-project \
+    --pattern "tabicl_v2_${role}_v1_model.zip" \
+    --output "results/tabicl_v2_refit_v1/models/tabicl_v2_${role}/model.zip"
+done
+```
+
+The [fixed manifest](../../submissions/tabicl_v2_fixed_v1.json) and [tuned manifest](../../submissions/tabicl_v2_tuned_v1.json) bind the actual model, predictions, report, and training entry source. The Step 5 record includes download URLs, exact sizes and SHA-256 values; GitHub's uploaded-asset digests matched the audited local bundles. Hashes establish integrity, not permission to unpickle arbitrary files. All referenced files must be present before the shared evaluator can accept a submission.
 
 For an intentionally combined Steps 4–5 execution, the original command remains available:
 

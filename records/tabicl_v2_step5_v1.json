@@ -1,0 +1,439 @@
+{
+  "record_schema": 1,
+  "step": 5,
+  "status": "completed_and_audited",
+  "recorded_at_utc": "2026-12-12T23:08:23.436500+00:00",
+  "experiment_source_revision": "30b0b98533758cf8f06d8400fcf513cf7378679f",
+  "run_directory": "results/tabicl_v2_refit_v1",
+  "command": "uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --refit-from results/tabicl_v2_cv_v1 --output results/tabicl_v2_refit_v1",
+  "logs": {
+    "records/tabicl_v2_step5_v1.log": {
+      "sha256": "79facb0dd2184b10e2363073295d6f26969a8e2128a6142192a2473f5992f454"
+    },
+    "records/tabicl_v2_step5_submission_v1.log": {
+      "sha256": "fc31488d1e704b97bc96000125c93d34bb153ac1e40f1116d32a80be03aca568"
+    }
+  },
+  "audit": {
+    "status": "passed",
+    "source_revision": "30b0b98533758cf8f06d8400fcf513cf7378679f",
+    "models": [
+      {
+        "model_id": "tabicl_v2_fixed",
+        "candidate_index": 1,
+        "parameters": {
+          "n_estimators": 8,
+          "softmax_temperature": 0.9
+        },
+        "mean_cv_log_loss": 0.46873978004860833,
+        "validation": {
+          "roc_auc": 0.894533072114936,
+          "balanced_accuracy": 0.7958505664914846,
+          "failure_recall": 0.871536523929471,
+          "brier": 0.12795135351744363,
+          "log_loss": 0.39961435312683385,
+          "confusion_matrix": [
+            [
+              346,
+              51
+            ],
+            [
+              68,
+              175
+            ]
+          ],
+          "confusion_matrix_labels": [
+            0,
+            1
+          ],
+          "undefined": {}
+        },
+        "context_rows": 2560,
+        "context_groups": 160,
+        "validation_rows": 640,
+        "validation_groups": 40,
+        "bundle_sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+        "bundle_size_bytes": 111317862,
+        "identity": {
+          "classes": [
+            0,
+            1
+          ],
+          "context_features_sha256": "3646e661e5606db738f66db14c6d83a79ae8a71cb33d6aad67fc2956160b6ab1",
+          "context_labels_sha256": "9267d4ca90bf07ff70930d70ea5e66daa688ca84db6d4e8b56aec6637e6e55ef",
+          "context_rows": 2560,
+          "encoded_features": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "raw_context": {
+            "rows": 2560,
+            "features_sha256": "4dff8f9cad767ef18189dcb08276a89c016301e829446d22e83c46ef906cc39f",
+            "labels_sha256": "9267d4ca90bf07ff70930d70ea5e66daa688ca84db6d4e8b56aec6637e6e55ef"
+          }
+        },
+        "worker_wall_seconds": 139.74255900003482,
+        "worker_peak_rss_bytes": 3067920384,
+        "sampled_tree_peak_rss_bytes": 3044786176,
+        "prediction_seconds": 69.32523258402944,
+        "fit": {
+          "checkpoint_load_seconds": 0.12534733297070488,
+          "classes": [
+            0,
+            1
+          ],
+          "context_rows": 2560,
+          "encoded_feature_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "fit_seconds": 0.18245258304523304
+        },
+        "replay": {
+          "embedded_weights_required": true,
+          "hub_offline": true,
+          "maximum_absolute_difference": 0.0,
+          "os_network_sandbox": false,
+          "python_socket_connections_denied": true
+        },
+        "warning_count": 0,
+        "submission": "submissions/tabicl_v2_fixed_v1.json"
+      },
+      {
+        "model_id": "tabicl_v2_tuned",
+        "candidate_index": 9,
+        "parameters": {
+          "n_estimators": 32,
+          "softmax_temperature": 0.9
+        },
+        "mean_cv_log_loss": 0.4676663300253723,
+        "validation": {
+          "roc_auc": 0.894844046397363,
+          "balanced_accuracy": 0.8205419245161758,
+          "failure_recall": 0.871536523929471,
+          "brier": 0.12724025404662895,
+          "log_loss": 0.3999692986106922,
+          "confusion_matrix": [
+            [
+              346,
+              51
+            ],
+            [
+              56,
+              187
+            ]
+          ],
+          "confusion_matrix_labels": [
+            0,
+            1
+          ],
+          "undefined": {}
+        },
+        "context_rows": 2560,
+        "context_groups": 160,
+        "validation_rows": 640,
+        "validation_groups": 40,
+        "bundle_sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+        "bundle_size_bytes": 111318247,
+        "identity": {
+          "classes": [
+            0,
+            1
+          ],
+          "context_features_sha256": "3646e661e5606db738f66db14c6d83a79ae8a71cb33d6aad67fc2956160b6ab1",
+          "context_labels_sha256": "9267d4ca90bf07ff70930d70ea5e66daa688ca84db6d4e8b56aec6637e6e55ef",
+          "context_rows": 2560,
+          "encoded_features": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "raw_features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "raw_context": {
+            "rows": 2560,
+            "features_sha256": "4dff8f9cad767ef18189dcb08276a89c016301e829446d22e83c46ef906cc39f",
+            "labels_sha256": "9267d4ca90bf07ff70930d70ea5e66daa688ca84db6d4e8b56aec6637e6e55ef"
+          }
+        },
+        "worker_wall_seconds": 557.977100041986,
+        "worker_peak_rss_bytes": 5563727872,
+        "sampled_tree_peak_rss_bytes": 5665931264,
+        "prediction_seconds": 273.21000595903024,
+        "fit": {
+          "checkpoint_load_seconds": 0.10625254199840128,
+          "classes": [
+            0,
+            1
+          ],
+          "context_rows": 2560,
+          "encoded_feature_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "fit_seconds": 0.16612979205092415
+        },
+        "replay": {
+          "embedded_weights_required": true,
+          "hub_offline": true,
+          "maximum_absolute_difference": 0.0,
+          "os_network_sandbox": false,
+          "python_socket_connections_denied": true
+        },
+        "warning_count": 0,
+        "submission": "submissions/tabicl_v2_tuned_v1.json"
+      }
+    ],
+    "cv_source": {
+      "directory": "results/tabicl_v2_cv_v1",
+      "source_revision": "85525606ecfbc02a1509b7605d96e9445e95a8e9",
+      "cv_evidence_sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+      "cv_results_sha256": "7d3b6b6cbf7caf50316b6eceff73cd07f60d3c5fada03c96967a8bf4d0965ed1"
+    },
+    "new_fold_adaptations": 0,
+    "reused_fold_adaptations": 36,
+    "full_train_adaptations": 2,
+    "validation_inspections": [
+      {
+        "model_id": "tabicl_v2_fixed",
+        "purpose": "declared development scoring after TRAIN-only selection/refit",
+        "rows": 640
+      },
+      {
+        "model_id": "tabicl_v2_tuned",
+        "purpose": "declared development scoring after TRAIN-only selection/refit",
+        "rows": 640
+      }
+    ],
+    "validation_rows_checked": 1280,
+    "reported_metrics_recomputed_exactly": true,
+    "stored_context_matches_complete_TRAIN": true,
+    "train_validation_groups_disjoint": true,
+    "bundle_components_hash_verified": true,
+    "accepted_submissions": 2,
+    "protected_inputs_unchanged": 10,
+    "unchanged_cv_artifacts": 227,
+    "hardware": {
+      "system": "Darwin",
+      "release": "25.6.0",
+      "machine": "arm64",
+      "processor": "Apple M5 Pro",
+      "physical_cpus": 15,
+      "logical_cpus": 15,
+      "physical_memory_bytes": 51539607552
+    },
+    "resource_limits": {
+      "peak_process_rss_bytes": 8589934592,
+      "smoke_wall_time_seconds": 120,
+      "candidate_fold_wall_time_seconds": 600,
+      "full_train_adaptation_and_validation_wall_time_seconds": 600,
+      "exceeded_policy": "Abort and preserve evidence; review a new protocol before changing device, context size, candidate budget, precision, caching or offloading. These are proposed execution caps, not measured costs or an implemented enforcement claim."
+    },
+    "run_seconds": 697.7681355419918,
+    "artifacts": {
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/job.json": {
+        "sha256": "b14fc82d309f5f1fc7864063fb1adf1ddf436db36dda0e30818b6fe999bd6266",
+        "size_bytes": 9187
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/worker.log": {
+        "sha256": "c3069ceffe2eb149d8fee4236eafdb2a7448144bd92345824c6634f429f07acd",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/execution.json": {
+        "sha256": "d816abe2caf0c7015af0a59f91b034d2f390879342c32c928d446c10dfc7a7d2",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/result.json": {
+        "sha256": "225d24b055c698a2258a0aa781c56b9ddc6500b1b55509bb5f0ab767a5c2f46c",
+        "size_bytes": 23006
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/report.json": {
+        "sha256": "8970c01a96fd0d53fc586f092e123eedc724cab911a14b77ecef541f23808278",
+        "size_bytes": 33619
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/validation_predictions.csv": {
+        "sha256": "eb0400f749671e9c0c223a51c6f8aa9b4524da8b5481a417d1cd94d798907868",
+        "size_bytes": 103755
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/model.zip": {
+        "sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+        "size_bytes": 111317862
+      },
+      "submissions/tabicl_v2_fixed_v1.json": {
+        "sha256": "527551fc23d0b46b4a9922c72752c506f4f08ecfaf6698d2f809c73f6ba259b6",
+        "size_bytes": 855
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/job.json": {
+        "sha256": "f74804512231e9b9df5b5912cd6c2c7c9ae87f3de5d66fcbea1d9eec9c6e299e",
+        "size_bytes": 9188
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/worker.log": {
+        "sha256": "637b2e12c7e52db3aa26b092f3d5d70be3f842d0c08f9d16216b2f51cb93a55a",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/execution.json": {
+        "sha256": "32bebad150939ce2a2b4055541b14f99ceb693e44a46bb39c13af28e4b54e50f",
+        "size_bytes": 134
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/result.json": {
+        "sha256": "1ce0be74d57f259f4a3b51980283f1f5455c02d3567fee81ed7c85ba25daf9ac",
+        "size_bytes": 23010
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/report.json": {
+        "sha256": "058abb60c483bde216607bb9d9baa9d7e243e83d15723284d82bacc3eb46492c",
+        "size_bytes": 33622
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/validation_predictions.csv": {
+        "sha256": "834e28e2c5ac7f80ce3c1746f6b37ddb88f7c5527d9fc14fa96a48150e223e87",
+        "size_bytes": 103747
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/model.zip": {
+        "sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+        "size_bytes": 111318247
+      },
+      "submissions/tabicl_v2_tuned_v1.json": {
+        "sha256": "6884e105c90cb35b63a050c04797689d943e5d882f0488d46b52492041fb288d",
+        "size_bytes": 855
+      },
+      "results/tabicl_v2_refit_v1/run_config.json": {
+        "sha256": "f9168a1bc30ce190d77ad0ed988c219e77c36bbd990899b900d6e07e38fb0dda",
+        "size_bytes": 19244
+      },
+      "results/tabicl_v2_refit_v1/run_log.txt": {
+        "sha256": "ca4588e8d32b94027436d94967f873690623ac43de3298adc6bc19835b58f210",
+        "size_bytes": 376
+      },
+      "results/tabicl_v2_refit_v1/status.json": {
+        "sha256": "4fb7d09c99ebe76adc5a044db3df4699cda7e6dee4201f9acd3f8c2c6c4873a8",
+        "size_bytes": 4659
+      }
+    },
+    "artifact_count": 21,
+    "scope": "Development validation and producer self-replay only; no new model predictions during this audit, classifier comparison, uncertainty analysis, or final-test access."
+  },
+  "audit_reproduction": {
+    "command": "uv run --offline --locked --project environments/tabicl_v2 python - 30b0b98533758cf8f06d8400fcf513cf7378679f",
+    "stdin_python": "import csv, hashlib, json, math, sys, zipfile\nfrom pathlib import Path\nfrom models.tabicl_v2.config import ROOT, load_plan, preflight\nfrom models.tabicl_v2.cv import load_cv_run\nplan = load_plan()\ndata, evidence = preflight(plan)\nimport numpy as np\nfrom sklearn.feature_extraction import DictVectorizer\nfrom baseline import FEATURES, validation_metrics\nfrom evaluation_submission import FIELDS, load_submission\n\ndef load(path):\n    return json.loads(path.read_text())\ndef sha(path):\n    with path.open('rb') as stream:\n        return hashlib.file_digest(stream, 'sha256').hexdigest()\ndef array_sha(values):\n    array = np.asarray(values)\n    digest = hashlib.sha256(f'{array.dtype.str}:{array.shape}:'.encode('ascii'))\n    digest.update(memoryview(np.ascontiguousarray(array)).cast('B'))\n    return digest.hexdigest()\n\nrun = ROOT / 'results/tabicl_v2_refit_v1'\nconfiguration, status = load(run / 'run_config.json'), load(run / 'status.json')\ncv, cv_provenance = load_cv_run(ROOT / 'results/tabicl_v2_cv_v1', plan, evidence)\ncv_provenance.pop('smoke_result')\nassert configuration['git'] == {'revision': sys.argv[1], 'tracked_changes': False}\nassert configuration['protocol'] == plan and configuration['mode'] == status['mode'] == 'refit'\nassert status['status'] == 'completed' and status['full_train_adaptations'] == 2\nassert status['new_fold_adaptations'] == 0 and status['reused_fold_adaptations'] == 36\nassert status['smoke_reused'] is True and not (run / 'smoke').exists() and not (run / 'cv').exists()\nassert status['selected_candidate_index'] == cv['selected_candidate_index'] == 9\nassert status['fixed_candidate_index'] == cv['fixed_candidate_index'] == 1\nassert configuration['cv_source'] == status['cv_source'] == cv_provenance\nassert status['completed_jobs'] == ['models/tabicl_v2_fixed', 'models/tabicl_v2_tuned']\nassert len(status['validation_inspections']) == len(status['models']) == 2\ntrain, validation = data['train'], data['validation']\nassert len(train['X']) == 2560 and len(set(train['groups'])) == 160\nassert len(validation['X']) == 640 and len(set(validation['groups'])) == 40\nassert not set(train['groups']) & set(validation['groups'])\nvalidation_rows = [{**row, 'success': int(label)} for row, label in zip(validation['metadata'], validation['y'], strict=True)]\nencoder = DictVectorizer(sparse=False)\nencoded = encoder.fit_transform(train['X'])\nraw_digest = hashlib.sha256()\nfor row in train['X']:\n    raw_digest.update(json.dumps([row['target'], *(float(row[name]) for name in FEATURES[1:])], ensure_ascii=True, allow_nan=False, separators=(',', ':')).encode())\n    raw_digest.update(b'\\n')\nexpected_identity = {'classes': [0, 1], 'context_features_sha256': array_sha(encoded),\n    'context_labels_sha256': array_sha(train['y']), 'context_rows': 2560,\n    'encoded_features': encoder.get_feature_names_out().tolist(), 'raw_features': list(FEATURES),\n    'raw_context': {'rows': 2560, 'features_sha256': raw_digest.hexdigest(), 'labels_sha256': array_sha(train['y'])}}\nmodels = []\nartifacts = {}\nfor entry, candidate in zip(status['models'], (1, 9), strict=True):\n    model_id = entry['model_id']\n    directory = run / entry['directory']\n    result, report = load(directory / 'result.json'), load(directory / 'report.json')\n    execution, warnings = load(directory / 'execution.json'), load(directory / 'warnings.json')\n    assert entry['candidate_index'] == result['candidate_index'] == report['selection']['candidate_index'] == candidate\n    assert entry['experiment_roles'] == report['run']['experiment_roles'] == [model_id]\n    assert result['kind'] == 'refit' and result['status'] == 'completed'\n    assert result['parameters'] == cv['candidates'][candidate]['parameters']\n    assert result['fit']['context_rows'] == 2560 and result['fit']['classes'] == [0, 1]\n    assert result['fit']['encoded_feature_names'] == expected_identity['encoded_features']\n    assert result['query_rows'] == 640 and result['query_split'] == 'validation'\n    assert result['torch_threads'] == result['torch_interop_threads'] == 1\n    assert report['run']['git'] == configuration['git']\n    assert report['run']['platform'] == evidence['platform']\n    assert report['source_hashes'] == configuration['evidence']['source_hashes'] == evidence['source_hashes']\n    assert report['cv_results'] == cv['candidates']\n    assert report['selection']['cv_source'] == cv_provenance\n    assert report['selection']['mean_cv_log_loss'] == cv['candidates'][candidate]['mean_cv_log_loss']\n    for key, expected in {**plan['common_training']['fixed_parameters'], **result['parameters']}.items():\n        actual = result['resolved_parameters'][key]\n        assert (Path(actual).resolve() == (ROOT / expected).resolve()) if key == 'model_path' else actual == expected\n    assert report['resolved_parameters'] == result['resolved_parameters']\n    limits = plan['common_training']['resource_limits']\n    assert execution['returncode'] == 0 and 'reason' not in execution\n    assert execution['elapsed_seconds'] <= limits['full_train_adaptation_and_validation_wall_time_seconds']\n    assert max(execution['peak_rss_bytes'], result['peak_rss_bytes']) <= limits['peak_process_rss_bytes']\n    assert warnings == []\n    replay = result['replay']\n    assert replay == report['replay']\n    assert replay['maximum_absolute_difference'] == 0.0\n    assert all(replay[name] is True for name in ('embedded_weights_required', 'hub_offline', 'python_socket_connections_denied'))\n    assert replay['os_network_sandbox'] is False\n    probabilities = np.empty(640, dtype=np.float64)\n    with (directory / 'validation_predictions.csv').open(newline='') as stream:\n        reader = csv.DictReader(stream)\n        assert reader.fieldnames == FIELDS\n        for index, (row, metadata, label) in enumerate(zip(reader, validation['metadata'], validation['y'], strict=True)):\n            assert all(row[key] == str(value) for key, value in metadata.items())\n            assert row['success'] == str(label)\n            probability = float(row['p_success'])\n            assert math.isfinite(probability) and 0 <= probability <= 1 and row['p_success'] == repr(probability)\n            assert row['predicted_success'] == str(int(probability >= 0.5))\n            probabilities[index] = probability\n    metrics = validation_metrics(validation_rows, probabilities)\n    assert metrics == report['validation']\n    submission = ROOT / f'submissions/{model_id}_v1.json'\n    load_submission(submission, validation_rows, data['audit'])\n    bundle = directory / 'model.zip'\n    digest = sha(bundle)\n    assert digest == result['artifact']['sha256'] == report['artifact']['sha256'] == entry['artifact_sha256']\n    assert bundle.stat().st_size == result['artifact']['size_bytes']\n    with zipfile.ZipFile(bundle) as archive:\n        assert sorted(archive.namelist()) == ['classifier.pkl', 'manifest.json', 'preprocessing.pkl']\n        manifest = json.loads(archive.read('manifest.json'))\n        assert manifest == result['artifact']['manifest']\n        assert manifest['plan'] == plan and manifest['schema_version'] == 1\n        assert manifest['identity'] == expected_identity\n        assert manifest['persistence'] == {'save_kv_cache': False, 'save_model_weights': True, 'save_training_data': True}\n        for name, component in manifest['components'].items():\n            assert archive.getinfo(name).file_size == component['size_bytes']\n            with archive.open(name) as stream:\n                assert hashlib.file_digest(stream, 'sha256').hexdigest() == component['sha256']\n    for name in ('job.json', 'worker.log', 'execution.json', 'result.json', 'report.json', 'warnings.json', 'validation_predictions.csv', 'model.zip'):\n        path = directory / name\n        artifacts[str(path.relative_to(ROOT))] = {'sha256': digest if name == 'model.zip' else sha(path), 'size_bytes': path.stat().st_size}\n    artifacts[str(submission.relative_to(ROOT))] = {'sha256': sha(submission), 'size_bytes': submission.stat().st_size}\n    models.append({'model_id': model_id, 'candidate_index': candidate, 'parameters': result['parameters'],\n        'mean_cv_log_loss': report['selection']['mean_cv_log_loss'], 'validation': metrics,\n        'context_rows': 2560, 'context_groups': 160, 'validation_rows': 640, 'validation_groups': 40,\n        'bundle_sha256': digest, 'bundle_size_bytes': bundle.stat().st_size, 'identity': expected_identity,\n        'worker_wall_seconds': execution['elapsed_seconds'], 'worker_peak_rss_bytes': result['peak_rss_bytes'],\n        'sampled_tree_peak_rss_bytes': execution['peak_rss_bytes'], 'prediction_seconds': result['prediction_seconds'],\n        'fit': result['fit'], 'replay': replay, 'warning_count': len(warnings),\n        'submission': str(submission.relative_to(ROOT))})\nfor name in ('run_config.json', 'run_log.txt', 'status.json'):\n    path = run / name\n    artifacts[str(path.relative_to(ROOT))] = {'sha256': sha(path), 'size_bytes': path.stat().st_size}\nprotected = load(ROOT / 'records/tabicl_v2_step2_v1.json')['protected_inputs_sha256']\nfor relative, expected in protected.items():\n    assert sha(ROOT / relative) == expected, relative\ncv_artifacts = load(ROOT / 'records/tabicl_v2_step4_v1.json')['audit']['artifacts']\nfor relative, expected in cv_artifacts.items():\n    assert sha(ROOT / relative) == expected['sha256'], relative\nprint(json.dumps({'status': 'passed', 'source_revision': configuration['git']['revision'], 'models': models,\n    'cv_source': cv_provenance, 'new_fold_adaptations': 0, 'reused_fold_adaptations': 36,\n    'full_train_adaptations': 2, 'validation_inspections': status['validation_inspections'],\n    'validation_rows_checked': 1280, 'reported_metrics_recomputed_exactly': True,\n    'stored_context_matches_complete_TRAIN': True, 'train_validation_groups_disjoint': True,\n    'bundle_components_hash_verified': True, 'accepted_submissions': 2,\n    'protected_inputs_unchanged': len(protected), 'unchanged_cv_artifacts': len(cv_artifacts),\n    'hardware': evidence['platform'], 'resource_limits': limits, 'run_seconds': status['elapsed_seconds'],\n    'artifacts': artifacts, 'artifact_count': len(artifacts),\n    'scope': 'Development validation and producer self-replay only; no new model predictions during this audit, classifier comparison, uncertainty analysis, or final-test access.'}, indent=2, allow_nan=False))\n",
+    "stdin_sha256": "2cd75066b36012ee82d42fc7b7c861b8491fc5c6b1cbc2fbea65466bfed6b8ef",
+    "description": "Read-only verification of recorded predictions, context fingerprints, bundles, submissions, unchanged CV and protected inputs. It does not rerun model inference."
+  },
+  "artifact_delivery": {
+    "release_url": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/releases/tag/tabicl-v2-step5-v1",
+    "tag": "tabicl-v2-step5-v1",
+    "tag_targets_training_source": "30b0b98533758cf8f06d8400fcf513cf7378679f",
+    "prerelease": true,
+    "assets": {
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/model.zip": {
+        "asset_name": "tabicl_v2_fixed_v1_model.zip",
+        "url": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/releases/download/tabicl-v2-step5-v1/tabicl_v2_fixed_v1_model.zip",
+        "sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+        "size_bytes": 111317862,
+        "server_digest_verified": true
+      },
+      "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/model.zip": {
+        "asset_name": "tabicl_v2_tuned_v1_model.zip",
+        "url": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/releases/download/tabicl-v2-step5-v1/tabicl_v2_tuned_v1_model.zip",
+        "sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+        "size_bytes": 111318247,
+        "server_digest_verified": true
+      }
+    },
+    "license": {
+      "path": "environments/tabicl_v2/TABICL_LICENSE.txt",
+      "sha256": "b9941dfc93a21100e30e03eeba02a150a615050698dd65a371d1fa6373de1892",
+      "url": "https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/releases/download/tabicl-v2-step5-v1/TABICL_LICENSE.txt"
+    },
+    "verified": "GitHub reports all three assets uploaded, with sizes and server SHA-256 digests matching local audited files. No additional full-model download or inference was used for this delivery check."
+  },
+  "interpretation": {
+    "primary_route": "tabicl_v2_tuned",
+    "fixed_route": "prespecified diagnostic",
+    "fixed_has_lower_validation_log_loss": true,
+    "no_validation_guided_reselection": true,
+    "comparison_and_uncertainty": "Step 6; not performed here"
+  },
+  "scope": "Two TRAIN-only adaptations, two 640-row development-validation inspections, exact producer offline self-replay, and validated submissions. No additional CV, hyperparameter search, private final-test access, or robot-control claim."
+}

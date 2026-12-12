@@ -1,0 +1,158 @@
+{
+  "completed_jobs": [
+    "models/tabicl_v2_fixed",
+    "models/tabicl_v2_tuned"
+  ],
+  "cv_evidence_sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+  "cv_source": {
+    "cv_evidence_sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+    "cv_results_sha256": "7d3b6b6cbf7caf50316b6eceff73cd07f60d3c5fada03c96967a8bf4d0965ed1",
+    "directory": "results/tabicl_v2_cv_v1",
+    "source_revision": "85525606ecfbc02a1509b7605d96e9445e95a8e9"
+  },
+  "cv_wall_time_seconds": 4757.4129175829585,
+  "elapsed_seconds": 697.7681355419918,
+  "fixed_candidate_index": 1,
+  "full_train_adaptations": 2,
+  "mode": "refit",
+  "models": [
+    {
+      "artifact_sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+      "candidate_index": 1,
+      "directory": "models/tabicl_v2_fixed",
+      "experiment_roles": [
+        "tabicl_v2_fixed"
+      ],
+      "model_id": "tabicl_v2_fixed"
+    },
+    {
+      "artifact_sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+      "candidate_index": 9,
+      "directory": "models/tabicl_v2_tuned",
+      "experiment_roles": [
+        "tabicl_v2_tuned"
+      ],
+      "model_id": "tabicl_v2_tuned"
+    }
+  ],
+  "new_fold_adaptations": 0,
+  "reused_fold_adaptations": 36,
+  "scope": "development validation only; package actual model outputs with the existing submission tool",
+  "selected_candidate_index": 9,
+  "smoke_result": {
+    "candidate_index": 1,
+    "elapsed_seconds": 17.157460874994285,
+    "fit": {
+      "checkpoint_load_seconds": 0.2639033329905942,
+      "classes": [
+        0,
+        1
+      ],
+      "context_rows": 320,
+      "encoded_feature_names": [
+        "close_trigger_m",
+        "closing_force_n",
+        "descent_speed_m_s",
+        "mass_kg",
+        "opening_m",
+        "scale",
+        "sliding_friction",
+        "target=bottle",
+        "target=bowl",
+        "target=glass",
+        "target=pen",
+        "target=spoon",
+        "x_m",
+        "y_m",
+        "yaw_rad"
+      ],
+      "fit_seconds": 0.2983402500394732
+    },
+    "kind": "smoke",
+    "parameters": {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    "peak_rss_bytes": 845070336,
+    "prediction_file": "predictions.csv",
+    "prediction_seconds": 1.3307190419873223,
+    "query_equivalence": {
+      "reordered_max_absolute_difference": 8.642673492431641e-07,
+      "singleton_max_absolute_difference": 9.238719940185547e-07,
+      "tolerance": {
+        "absolute": 1e-06,
+        "relative": 1e-05
+      }
+    },
+    "query_rows": 5,
+    "query_split": "train",
+    "resolved_parameters": {
+      "allow_auto_download": false,
+      "average_logits": true,
+      "batch_size": 8,
+      "checkpoint_version": "tabicl-classifier-v2-20260212.ckpt",
+      "class_shuffle_method": "shift",
+      "device": "cpu",
+      "disk_offload_dir": null,
+      "feat_shuffle_method": "latin",
+      "inference_config": null,
+      "kv_cache": false,
+      "model_path": "/private/tmp/intelligent-grasping-tabicl-v2-plan/environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+      "n_estimators": 8,
+      "n_jobs": 1,
+      "norm_methods": [
+        "none",
+        "power"
+      ],
+      "offload_mode": "cpu",
+      "outlier_threshold": 4.0,
+      "random_state": 5644,
+      "softmax_temperature": 0.9,
+      "support_many_classes": true,
+      "use_amp": false,
+      "use_fa3": false,
+      "verbose": false
+    },
+    "scope": "TRAIN-only compatibility/resource smoke; no score, selection or validation claim",
+    "status": "completed",
+    "timing_repeats": {
+      "singleton_seconds": {
+        "maximum": 1.2168196249986067,
+        "median": 1.2163541250047274,
+        "minimum": 1.2148250000318512,
+        "seconds": [
+          1.2148250000318512,
+          1.2163541250047274,
+          1.2168196249986067
+        ]
+      },
+      "warm_batch_seconds": {
+        "maximum": 1.2379672499955632,
+        "median": 1.2318001660169102,
+        "minimum": 1.2300236250157468,
+        "seconds": [
+          1.2379672499955632,
+          1.2318001660169102,
+          1.2300236250157468
+        ]
+      }
+    },
+    "torch_interop_threads": 1,
+    "torch_threads": 1
+  },
+  "smoke_reused": true,
+  "status": "completed",
+  "unique_fold_adaptations": 36,
+  "validation_inspections": [
+    {
+      "model_id": "tabicl_v2_fixed",
+      "purpose": "declared development scoring after TRAIN-only selection/refit",
+      "rows": 640
+    },
+    {
+      "model_id": "tabicl_v2_tuned",
+      "purpose": "declared development scoring after TRAIN-only selection/refit",
+      "rows": 640
+    }
+  ]
+}

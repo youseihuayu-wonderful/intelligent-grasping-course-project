@@ -10,3 +10,6 @@ __pycache__/
 
 # Downloaded TabICL weights and Hub metadata are local setup artifacts.
 /environments/tabicl_v2/checkpoints/
+
+# Self-contained fitted TabICL bundles are delivered as release assets, not Git blobs.
+/results/tabicl_v2_*/models/*/model.zip
