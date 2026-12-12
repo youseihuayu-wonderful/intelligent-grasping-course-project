@@ -117,7 +117,6 @@ def rule_curve(output: Path) -> None:
     ratio = np.array([float(r["sliding_friction"]) * float(r["closing_force_n"])
                       / (float(r["mass_kg"]) * G_M_S2) for r in rows])
     success = np.array([int(r["success"]) for r in rows])
-    groups = np.array([r["group_id"] for r in rows])
     edges = np.geomspace(ratio.min(), ratio.max() * 1.0001, 10)
     index = np.clip(np.searchsorted(edges, ratio, side="right") - 1, 0, 8)
     keep = [k for k in range(9) if (index == k).any()]  # every nonempty bin is shown
@@ -125,11 +124,7 @@ def rule_curve(output: Path) -> None:
     ax.scatter([np.exp(np.log(ratio[index == k]).mean()) for k in keep],
                [success[index == k].mean() for k in keep],
                s=[12 + 0.5 * (index == k).sum() for k in keep], color="#4a6fa5", alpha=0.85, zorder=3,
-               label="Observed success rate (dot size = trials;\nlabel = condition groups)")
-    for k in keep:
-        ax.annotate(f"{len(set(groups[index == k]))}", (np.exp(np.log(ratio[index == k]).mean()),
-                    success[index == k].mean()), xytext=(7, 5), textcoords="offset points",
-                    fontsize=9, color="#4a6fa5")
+               label="Observed success rate (dot size = trials)")
     xs = np.geomspace(ratio.min() * 0.8, ratio.max() * 1.2, 400)
     ax.plot(xs, 1 / (1 + np.exp(-(w * np.log(xs) + b))), color="#1f2f46", lw=2.2, label="Fitted rule")
     ax.plot([xs[0], boundary], [0.5, 0.5], ls=":", lw=1.2, color="#c0504d")
