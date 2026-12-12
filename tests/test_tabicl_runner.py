@@ -62,6 +62,11 @@ class FrozenSmokeTests(unittest.TestCase):
         fit, held = self.data["cv"][0]
         self.assertTrue(set(context_indices) <= set(fit))
         self.assertTrue(set(query_indices) <= set(held))
+        self.assertEqual(context_indices, sorted(context_indices))
+        self.assertEqual(query_indices, sorted(query_indices))
+        for index in query_indices:
+            family = self.data["train"]["X"][index]["target"]
+            self.assertEqual(index, min(int(i) for i in held if self.data["train"]["X"][i]["target"] == family))
         self.assertFalse(set(context["groups"]) & set(query["groups"]))
         self.assertEqual(len(context["X"]), 320)
         self.assertEqual(len(set(context["groups"])), 20)

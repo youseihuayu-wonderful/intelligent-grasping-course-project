@@ -158,8 +158,9 @@ def smoke_indices(plan: dict, data: dict) -> tuple[list[int], list[int]]:
         groups = sorted({str(train["groups"][i]) for i in fit if train["X"][i]["target"] == family})
         context_groups.update(groups[:4])
     context = [int(i) for i in sorted(fit) if str(train["groups"][i]) in context_groups]
-    queries = [next(int(i) for i in sorted(held) if train["X"][i]["target"] == family)
-               for family in families]
+    held_in_loader_order = sorted(held)
+    queries = sorted(next(int(i) for i in held_in_loader_order if train["X"][i]["target"] == family)
+                     for family in families)
     fixture = plan["future_smoke"]
     if (len(context_groups) != fixture["expected_context_groups"]
             or len(context) != fixture["expected_context_rows"]
