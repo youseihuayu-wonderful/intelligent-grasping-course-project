@@ -1,6 +1,6 @@
 # TabICLv2 — setup and runner
 
-This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–5 are complete: the registered smoke, all 36 CV jobs, both full-TRAIN refits, validation predictions, offline self-replay, and strict submission checks passed. The unified classifier comparison remains Step 6.
+This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–5 are complete: the registered smoke, all 36 CV jobs, both full-TRAIN refits, validation predictions, offline self-replay, and strict submission checks passed. Step 6 now has an audited seven-route comparison; full-team acceptance remains blocked by the L1/XGBoost handoffs. See Section 8 below.
 
 Run the commands below from the repository root. Keep the root `pyproject.toml`, root `uv.lock`, and frozen `data/v1` unchanged.
 
@@ -156,11 +156,11 @@ done
 
 The [fixed manifest](../../submissions/tabicl_v2_fixed_v1.json) and [tuned manifest](../../submissions/tabicl_v2_tuned_v1.json) bind the actual model, predictions, report, and training entry source. The Step 5 record includes download URLs, exact sizes and SHA-256 values; GitHub's uploaded-asset digests matched the audited local bundles. Hashes establish integrity, not permission to unpickle arbitrary files. All referenced files must be present before the shared evaluator can accept a submission.
 
-For an intentionally combined Steps 4–5 execution, the original command remains available:
+For an intentionally combined Steps 4–5 execution, the original command remains available with a fresh training-output directory:
 
 ```sh
 uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
-  --output results/tabicl_v2_comparison_v1
+  --output results/tabicl_v2_combined_local
 ```
 
 New output directories only; existing results, frozen inputs, and source directories are never overwritten. Each job has its own process, log, warning record, and execution evidence. The phase guard prevents refit workers in CV-only mode and prevents new search workers when consuming a completed CV run.
@@ -170,6 +170,32 @@ Refit outputs include `models/<model_id>/report.json`, `validation_predictions.c
 **Trusted artifacts only:** `load_bundle(path, expected_sha256=...)` executes pickle code. A matching hash establishes integrity, not trust. Do not use it to inspect untrusted submissions. The generic evaluator can hash artifacts without loading them.
 
 **Resource and offline boundaries:** workers use explicit CPU/thread settings and disable Hub downloads. Python socket connection/DNS attempts are rejected; this is not an OS network sandbox. The supervisor samples summed process-tree RSS every 50 ms, and workers additionally reject excessive OS peak RSS where available. Sampling is not a hard OS memory limit; short peaks can be missed before worker completion. POSIX process groups support cleanup; non-POSIX detached descendants are not contained by a Windows Job Object. The model worker intentionally starts no child processes.
+
+## 8. Compare frozen submissions (Step 6 partial)
+
+The [available-route comparison](../../results/tabicl_v2_comparison_v1/analysis.md) uses six strict submissions plus the TRAIN-prior constant: the original Logistic reference, LASSO-selector + L2 Logistic, archived Random Forest, physical proxy, and fixed/tuned TabICL. It retains the original `logistic` reference, 2,000 paired family-stratified whole-group draws, all errors, family metrics, reliability bins, and declared costs. No model is retrained.
+
+The [pre-run roster](../../records/tabicl_v2_step6_roster_v1.json), [input audit](../../records/tabicl_v2_step6_inputs_v1.json), [command log](../../records/tabicl_v2_step6_run_v1.log), and [output audit](../../records/tabicl_v2_step6_v1.json) bind the evidence. The original RF package is copied under `results/tabicl_v2_comparator_inputs_v1/random_forest/` from archived revision `367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb`; it is not the later rerun. Its exact hashes, full-TRAIN fit count, frozen folds and separate trusted replay passed.
+
+After downloading the TabICL bundles in Section 7, reproduce the shared scoring with a **new output directory**:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+uv run --offline --locked --project environments/tabicl_v2 python evaluate_models.py \
+  --submission submissions/logistic_baseline_v1.json \
+  --submission submissions/lasso_logistic_v1.json \
+  --submission submissions/rule_proxy_v1.json \
+  --submission results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json \
+  --submission submissions/tabicl_v2_fixed_v1.json \
+  --submission submissions/tabicl_v2_tuned_v1.json \
+  --reference logistic \
+  --output results/tabicl_v2_comparison_local
+```
+
+The [resource context](../../results/tabicl_v2_comparison_v1/comparison_context.json) reuses actual historical measurements. The three-repeat warm/singleton timing fixture has only 320 TRAIN context rows and eight estimators; do not report it as latency of the full-TRAIN or tuned model. Missing timings/memory stay unrecorded, and differing hardware prevents a controlled speed comparison.
+
+**Still blocked:** PR #5 saves the raw model twice, omits fitted raw-input transformations and exports rounded, noncanonical predictions. PR #3 has no published fitted pipelines and lacks the required portable exports/provenance. Both need complete accepted handoffs and fresh-process replay. Do not substitute their producer summary numbers, weaken the validator, overwrite this comparison, or proceed to Step 7/final collection. Once accepted, run a new complete-roster comparison while preserving this partial analysis.
 
 ## Declared execution settings
 

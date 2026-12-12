@@ -1,0 +1,93 @@
+{"candidate_index": 0, "parameters": {"max_depth": 8, "max_features": "sqrt", "min_samples_leaf": 1}, "mean_cv_log_loss": 0.5047284990153688, "mean_cv_accuracy": 0.7626222921034241}
+{"candidate_index": 1, "parameters": {"max_depth": 8, "max_features": "sqrt", "min_samples_leaf": 5}, "mean_cv_log_loss": 0.510929872407566, "mean_cv_accuracy": 0.7548043326345213}
+{"candidate_index": 2, "parameters": {"max_depth": 8, "max_features": 1.0, "min_samples_leaf": 1}, "mean_cv_log_loss": 0.5743525391176528, "mean_cv_accuracy": 0.7480200326112275}
+{"candidate_index": 3, "parameters": {"max_depth": 8, "max_features": 1.0, "min_samples_leaf": 5}, "mean_cv_log_loss": 0.5347805074872366, "mean_cv_accuracy": 0.7619380386675983}
+{"candidate_index": 4, "parameters": {"max_depth": 16, "max_features": "sqrt", "min_samples_leaf": 1}, "mean_cv_log_loss": 0.4819417852066505, "mean_cv_accuracy": 0.7673392732354998}
+{"candidate_index": 5, "parameters": {"max_depth": 16, "max_features": "sqrt", "min_samples_leaf": 5}, "mean_cv_log_loss": 0.5006129099606692, "mean_cv_accuracy": 0.7579053109713487}
+{"candidate_index": 6, "parameters": {"max_depth": 16, "max_features": 1.0, "min_samples_leaf": 1}, "mean_cv_log_loss": 0.5836979443922422, "mean_cv_accuracy": 0.7449336128581411}
+{"candidate_index": 7, "parameters": {"max_depth": 16, "max_features": 1.0, "min_samples_leaf": 5}, "mean_cv_log_loss": 0.5490618138874365, "mean_cv_accuracy": 0.7572938504542278}
+{"candidate_index": 8, "parameters": {"max_depth": null, "max_features": "sqrt", "min_samples_leaf": 1}, "mean_cv_log_loss": 0.48016985113668015, "mean_cv_accuracy": 0.7696540880503145}
+{"candidate_index": 9, "parameters": {"max_depth": null, "max_features": "sqrt", "min_samples_leaf": 5}, "mean_cv_log_loss": 0.5006385436566374, "mean_cv_accuracy": 0.7594776380153739}
+{"candidate_index": 10, "parameters": {"max_depth": null, "max_features": 1.0, "min_samples_leaf": 1}, "mean_cv_log_loss": 0.5831756801705336, "mean_cv_accuracy": 0.7464768227346843}
+{"candidate_index": 11, "parameters": {"max_depth": null, "max_features": 1.0, "min_samples_leaf": 5}, "mean_cv_log_loss": 0.5487439559684726, "mean_cv_accuracy": 0.7572938504542278}
+{
+  "status": "completed",
+  "protocol_id": "sparse_rf_exploration_v2",
+  "candidate_count": 12,
+  "fold_pipeline_fits": 36,
+  "distinct_selected_pipeline_refits": 1,
+  "elapsed_s": 11.144420125056058,
+  "routes": {
+    "random_forest": {
+      "report": "models/random_forest/report.json",
+      "selection": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "candidate_index": 8,
+        "objective": "log_loss",
+        "mean_cv_log_loss": 0.48016985113668015,
+        "mean_cv_accuracy": 0.7696540880503145
+      },
+      "validation": {
+        "roc_auc": 0.8922940572814628,
+        "balanced_accuracy": 0.7917353401540359,
+        "failure_recall": 0.871536523929471,
+        "brier": 0.13579764975369552,
+        "log_loss": 0.42351435021973166,
+        "confusion_matrix": [
+          [
+            346,
+            51
+          ],
+          [
+            70,
+            173
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "undefined": {}
+      },
+      "validation_accuracy": 0.8109375
+    },
+    "random_forest_accuracy": {
+      "report": "models/random_forest_accuracy/report.json",
+      "selection": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "candidate_index": 8,
+        "objective": "accuracy",
+        "mean_cv_log_loss": 0.48016985113668015,
+        "mean_cv_accuracy": 0.7696540880503145
+      },
+      "validation": {
+        "roc_auc": 0.8922940572814628,
+        "balanced_accuracy": 0.7917353401540359,
+        "failure_recall": 0.871536523929471,
+        "brier": 0.13579764975369552,
+        "log_loss": 0.42351435021973166,
+        "confusion_matrix": [
+          [
+            346,
+            51
+          ],
+          [
+            70,
+            173
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "undefined": {}
+      },
+      "validation_accuracy": 0.8109375
+    }
+  },
+  "assistance": "Assistant-produced reference experiments at the user's request, not independently authored student submissions."
+}

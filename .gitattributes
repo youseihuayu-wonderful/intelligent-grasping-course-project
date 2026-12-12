@@ -6,3 +6,8 @@ data/v1/** -text
 
 # Preserve the derived split CSVs and their hash manifest on Windows too.
 results/data_access_v1/** -text
+
+# Preserve the imported classifier evidence and shared comparison hashes.
+results/tabicl_v2_comparator_inputs_v1/** -text
+results/tabicl_v2_comparison_v1/** -text
+records/tabicl_v2_step6* -text

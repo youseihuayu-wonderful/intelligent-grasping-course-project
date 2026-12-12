@@ -1,0 +1,52 @@
+{
+  "accepted_submissions": {
+    "lasso_logistic": {
+      "manifest": "submissions/lasso_logistic_v1.json",
+      "rows": 640
+    },
+    "logistic": {
+      "manifest": "submissions/logistic_baseline_v1.json",
+      "rows": 640
+    },
+    "random_forest": {
+      "manifest": "results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json",
+      "rows": 640
+    },
+    "rule_proxy": {
+      "manifest": "submissions/rule_proxy_v1.json",
+      "rows": 640
+    },
+    "tabicl_v2_fixed": {
+      "manifest": "submissions/tabicl_v2_fixed_v1.json",
+      "rows": 640
+    },
+    "tabicl_v2_tuned": {
+      "manifest": "submissions/tabicl_v2_tuned_v1.json",
+      "rows": 640
+    }
+  },
+  "historical_test_rows_scored": 0,
+  "models_fitted": 0,
+  "private_final_accessed": false,
+  "protected_inputs_checked": 10,
+  "random_forest": {
+    "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+    "artifact_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+    "cv_candidates_checked": 12,
+    "cv_folds_checked": 36,
+    "full_train_rows_verified_from_artifact": 2560,
+    "imported_files_checked": 18,
+    "original_hashed_outputs_checked": 11,
+    "replay_scope": "Separate hash-restricted artifact replay, not an independent rerun of the training history.",
+    "source_files_checked": 9,
+    "source_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+    "trusted_replay_max_probability_absolute_difference": 0.0,
+    "trusted_replay_rows": 640
+  },
+  "reproduction": {
+    "command": "uv run --offline --locked --project environments/tabicl_v2 python -",
+    "stdin_python": "import ast, hashlib, json, math\nfrom pathlib import Path\nimport joblib\nimport numpy as np\nfrom sklearn.model_selection import ParameterGrid\nfrom baseline import FEATURES, feature_dict, load_dataset\nfrom evaluation_submission import load_submission\n\nroot = Path.cwd()\nroster = json.loads((root/'records/tabicl_v2_step6_roster_v1.json').read_text())\npackage = load_dataset(root/'data/v1')\ntrain = [row for row in package['rows'] if row['split']=='train']\nvalidation = [row for row in package['rows'] if row['split']=='validation']\nassert len(train)==2560 and len(validation)==640\naccepted = {}\nfor relative in roster['submission_paths']:\n    item = load_submission(root/relative, validation, package['audit'])\n    accepted[item['model_id']] = {'manifest':relative, 'rows':len(item['probabilities'])}\nassert sorted([*accepted,'constant_train_prior'])==roster['eligible_model_ids']\nrf = root/roster['forest_import']['snapshot']\nfor relative, expected in roster['forest_import']['imported_files'].items():\n    path = rf/relative\n    with path.open('rb') as stream:\n        assert hashlib.file_digest(stream,'sha256').hexdigest()==expected['sha256'], relative\n    assert path.stat().st_size==expected['size_bytes']\n    if path.suffix=='.py':\n        ast.parse(path.read_text())\nconfig = json.loads((rf/'results/random_forest_v1/run_config.json').read_text())\nfor relative, expected in config['source_sha256'].items():\n    actual = root/roster['forest_import']['source_locations'][relative]\n    assert hashlib.sha256(actual.read_bytes()).hexdigest()==expected\nassert config['audit']['sha256']==package['audit']['sha256']\nfor relative, expected in [('protocols/model_training_v1.json',config['base_training_plan_sha256']),('protocols/sparse_rf_exploration_v2.json',config['training_plan_sha256'])]:\n    assert hashlib.sha256((root/relative).read_bytes()).hexdigest()==expected\ncv = json.loads((rf/'results/random_forest_v1/cv_results.json').read_text())\ngrid = list(ParameterGrid(config['route']['parameter_grid']))\nassert len(cv)==len(grid)==12\nfor i, candidate in enumerate(cv):\n    assert candidate['candidate_index']==i and candidate['parameters']==grid[i]\n    assert [fold['fold'] for fold in candidate['folds']]==[0,1,2]\n    assert all(fold['status']=='completed' and math.isfinite(fold['log_loss']) for fold in candidate['folds'])\n    assert candidate['mean_cv_log_loss']==float(np.mean([fold['log_loss'] for fold in candidate['folds']]))\nselected = min(cv,key=lambda value:(value['mean_cv_log_loss'],value['candidate_index']))\nreport = json.loads((rf/'results/random_forest_v1/models/random_forest/report.json').read_text())\nassert selected['candidate_index']==report['selection']['candidate_index']==8\nassert report['cv_results']==cv and report['training']['distinct_selected_pipeline_refits']==1\nfold_records = json.loads((rf/'results/random_forest_v1/cv_folds.json').read_text())\nassert len(fold_records)==3\nfor index, (fold, (fit_ids,score_ids)) in enumerate(zip(fold_records,package['cv'],strict=True)):\n    assert fold['fold']==index\n    for prefix, ids in [('fit',fit_ids),('score',score_ids)]:\n        assert fold[prefix+'_train_local_indices']==list(ids)\n        assert fold[prefix+'_global_row_indices']==[int(train[i]['row_index']) for i in ids]\n        assert fold[prefix+'_trial_ids']==[train[i]['trial_id'] for i in ids]\n        assert set(fold[prefix+'_group_ids'])=={train[i]['group_id'] for i in ids}\n    assert not set(fold['fit_group_ids']) & set(fold['score_group_ids'])\noriginal_hashes = json.loads((rf/'results/random_forest_v1/artifact_hashes.json').read_text())\noriginal_files_checked = 0\nfor relative, expected in original_hashes.items():\n    path = rf/'results/random_forest_v1'/relative\n    if '/random_forest_accuracy/' in '/'+relative:\n        continue\n    assert path.is_file(), relative\n    with path.open('rb') as stream:\n        assert hashlib.file_digest(stream,'sha256').hexdigest()==expected, relative\n    original_files_checked += 1\n# Separate reviewed, hash-restricted replay. The generic evaluator does not unpickle models.\nartifact = rf/'results/random_forest_v1/models/random_forest/model.joblib'\ntrusted_sha = '9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47'\nwith artifact.open('rb') as stream:\n    assert hashlib.file_digest(stream,'sha256').hexdigest()==trusted_sha\nmodel = joblib.load(artifact)\nassert model.classes_.tolist()==[0,1]\nassert model.named_steps['forest']._n_samples==2560\nassert model.named_steps['vectorizer'].get_feature_names_out().tolist()==report['features']['encoded_names']\nfor key,value in selected['parameters'].items():\n    assert model.named_steps['forest'].get_params()[key]==value\np = model.predict_proba([feature_dict(row) for row in validation])[:,list(model.classes_).index(1)]\noriginal = load_submission(rf/'submissions/random_forest.json',validation,package['audit'])\ndelta = float(np.max(np.abs(p-np.asarray(original['probabilities']))))\nassert delta <= 1e-12 and np.array_equal(p>=.5,np.asarray(original['probabilities'])>=.5)\nprotected = json.loads((root/'records/tabicl_v2_step2_v1.json').read_text())['protected_inputs_sha256']\nfor relative, expected in protected.items():\n    assert hashlib.sha256((root/relative).read_bytes()).hexdigest()==expected, relative\nprint(json.dumps({'status':'passed','accepted_submissions':accepted,'models_fitted':0,'protected_inputs_checked':len(protected),'random_forest':{'archive_revision':roster['forest_import']['archive_revision'],'source_revision':config['source_revision'],'source_files_checked':len(config['source_sha256']),'imported_files_checked':len(roster['forest_import']['imported_files']),'original_hashed_outputs_checked':original_files_checked,'cv_candidates_checked':12,'cv_folds_checked':36,'full_train_rows_verified_from_artifact':2560,'artifact_sha256':trusted_sha,'trusted_replay_rows':640,'trusted_replay_max_probability_absolute_difference':delta,'replay_scope':'Separate hash-restricted artifact replay, not an independent rerun of the training history.'},'historical_test_rows_scored':0,'private_final_accessed':False},indent=2,allow_nan=False))\n",
+    "stdin_sha256": "2f51b856bd5de6285edebadc54f66a33f68b45358fd1c428309b3c585bbb3027"
+  },
+  "status": "passed"
+}
