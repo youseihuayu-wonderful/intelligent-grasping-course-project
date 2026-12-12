@@ -1,10 +1,10 @@
 # TabICLv2 comparison plan
 
-**Status: proposed extension; no model installed, fitted, scored or accepted by this plan.**
+**Status: Step 1 setup is implemented; classifier implementation and experiments are pending.** Use the [isolated setup instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). No fitted model, prediction, CV result, or accepted classifier is supplied by Step 1.
 
 Compare a pretrained tabular foundation model with the existing classifiers on the same **single-object grasp-and-hold success-probability prediction** task. This is not a new controller, a VLA, a simulation-data expansion, or evidence of better executed grasping.
 
-The extension starts from course `main` at `c79050c471806051a676095b01103573e79154c8`. It adds an independent experiment; it does not replace teammates' work or amend the frozen v1 protocols. Execution requires a reviewed, versioned TabICL-specific protocol and environment before fitting. The current branch contains the plan only.
+The extension starts from course `main` at `c79050c471806051a676095b01103573e79154c8`. It adds an independent experiment; it does not replace teammates' work or amend the frozen v1 protocols. The versioned TabICL protocol and isolated environment must be reviewed before fitting. Setup artifacts are not evidence of completed model development.
 
 ## 1. Research question and evidence boundaries
 
@@ -52,10 +52,10 @@ Load through `data_access.load_development_data()`. Its `cv` indices are TRAIN-l
 
 - Upstream source: `soda-inria/tabicl` revision `5cbfd7911897f727e858bafab0ebc4eca513a97c`; its [version declaration](https://github.com/soda-inria/tabicl/blob/5cbfd7911897f727e858bafab0ebc4eca513a97c/src/tabicl/__about__.py) is `2.2.1`.
 - Classification checkpoint: `tabicl-classifier-v2-20260212.ckpt`, from [jingang/TabICL](https://huggingface.co/jingang/TabICL).
-- Expected checkpoint SHA-256 from the [Hub LFS metadata](https://huggingface.co/api/models/jingang/TabICL/tree/main?recursive=false&expand=false): `bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0`; published size: 110,368,038 bytes. This is remote metadata, **not a claim that checkpoint bytes have been downloaded or locally verified**.
+- Expected checkpoint SHA-256 from the [pinned Hub LFS metadata](https://huggingface.co/api/models/jingang/TabICL/tree/4dcd344ece2c00be9e831fdd35bed57b5ad83e19?recursive=false&expand=false): `bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0`; published size: 110,368,038 bytes. Setup verifies local bytes against this identity before use; a matching hash is not a model-performance result.
 - The classifier code license and model-card license are BSD-3-Clause. Preserve applicable notices; the repository's separately licensed forecasting code is outside this experiment.
 
-Before execution, create a **method-specific locked environment** using the pinned upstream source, Python 3.12 and the existing NumPy/SciPy/sklearn/joblib core versions. Pin PyTorch and every resolved extra dependency. Do not modify the course root `pyproject.toml` or `uv.lock` to accommodate TabICL. Upstream dependency ranges alone do not prove compatibility with the current core lock; resolution and runtime compatibility remain execution gates. A conflict requires an explicit protocol/environment revision, not a silent shared-core upgrade.
+Use the **method-specific locked environment** in `environments/tabicl_v2`, with the pinned upstream source, Python 3.12, PyTorch 2.9.1, and the existing NumPy/SciPy/sklearn/joblib core and shared transitive versions. Do not modify the course root `pyproject.toml` or `uv.lock` to accommodate TabICL. Locked dependencies and successful imports do not prove predictive correctness; the real-checkpoint smoke remains a later execution gate. A conflict requires an explicit protocol/environment revision, not a silent shared-core upgrade.
 
 Download only the selected official checkpoint, verify its bytes against the expected hash and record the resolved Hub revision. Then use an explicit local `model_path` and `allow_auto_download=False`. No cloud prediction API, automatic checkpoint upgrade or network dependency during replay.
 
@@ -65,7 +65,7 @@ The main comparison follows the existing CPU, one-job convention: `device="cpu"`
 
 First run a small, predetermined **TRAIN-only** compatibility/resource smoke after implementation is complete. It is not a performance result or model-selection set. Record peak memory and a scaled timing before launching a full search. If the route is infeasible on the declared CPU budget, preserve the failed/aborted run and review a GPU-specific protocol **before** continuing. Do not silently subsample context, change device, reduce candidates, enable disk spill or substitute another model. A GPU run belongs in a separately labelled resource setting; never compare its wall time with historical CPU timings as an algorithmic speedup.
 
-No installation, feasibility smoke or checkpoint download is performed by this planning document.
+Step 1 covers isolated dependency installation and checkpoint acquisition/identity verification. It does not run the predictive feasibility smoke. Concrete query batching, tolerances, TRAIN-only smoke selection and proposed resource caps are now recorded in the machine-readable protocol; enforcing them belongs to the future runner.
 
 ## 4. Two routes, two distinct questions
 
@@ -146,7 +146,7 @@ The comparison table should expose model/route, external pretraining, actual can
 
 ## 8. Implementation work packages and acceptance gates
 
-These paths are **planned deliverables**, not files or runnable commands supplied by this plan. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
+The protocol and isolated environment are supplied by Step 1. The runner, predictive tests, model artifacts and experiment results below remain **planned deliverables**, not implemented commands or completed runs. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
 
 | Order | Deliverable | Acceptance |
 | --- | --- | --- |
