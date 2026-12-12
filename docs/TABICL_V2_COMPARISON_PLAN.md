@@ -1,6 +1,6 @@
 # TabICLv2 comparison plan
 
-**Status: Steps 1–3 are complete; CV, full-TRAIN refits, and validation comparison remain pending.** The [registered TRAIN-only smoke](../records/tabicl_v2_step3_v1.json) is accepted after a loader-order correction. Use the [setup and runner instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). This is compatibility/resource evidence, not an accepted classifier or grasping-performance result.
+**Status: Steps 1–4 are complete; full-TRAIN refits and validation comparison remain pending.** The [registered TRAIN-only smoke](../records/tabicl_v2_step3_v1.json) and [complete 12-candidate × 3-fold CV](../records/tabicl_v2_step4_v1.json) passed their audits. CV selected candidate 9 (`n_estimators=32`, `softmax_temperature=0.9`), with mean log loss **0.467666330025**. Use the [setup and runner instructions](../environments/tabicl_v2/README.md) and [machine-readable protocol](../protocols/tabicl_v2_comparison_v1.json). Step 5 reuses the verified search. This is TRAIN-CV selection evidence, not an accepted validation comparison or grasping-performance result.
 
 Compare a pretrained tabular foundation model with the existing classifiers on the same **single-object grasp-and-hold success-probability prediction** task. This is not a new controller, a VLA, a simulation-data expansion, or evidence of better executed grasping.
 
@@ -55,7 +55,7 @@ Load through `data_access.load_development_data()`. Its `cv` indices are TRAIN-l
 - Expected checkpoint SHA-256 from the [pinned Hub LFS metadata](https://huggingface.co/api/models/jingang/TabICL/tree/4dcd344ece2c00be9e831fdd35bed57b5ad83e19?recursive=false&expand=false): `bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0`; published size: 110,368,038 bytes. Setup verifies local bytes against this identity before use; a matching hash is not a model-performance result.
 - The classifier code license and model-card license are BSD-3-Clause. Preserve applicable notices; the repository's separately licensed forecasting code is outside this experiment.
 
-Use the **method-specific locked environment** in `environments/tabicl_v2`, with the pinned upstream source, Python 3.12, PyTorch 2.9.1, and the existing NumPy/SciPy/sklearn/joblib core and shared transitive versions. Do not modify the course root `pyproject.toml` or `uv.lock` to accommodate TabICL. Locked dependencies and successful imports do not prove predictive correctness; the real-checkpoint smoke remains a later execution gate. A conflict requires an explicit protocol/environment revision, not a silent shared-core upgrade.
+Use the **method-specific locked environment** in `environments/tabicl_v2`, with the pinned upstream source, Python 3.12, PyTorch 2.9.1, and the existing NumPy/SciPy/sklearn/joblib core and shared transitive versions. Do not modify the course root `pyproject.toml` or `uv.lock` to accommodate TabICL. Locked dependencies and successful imports do not prove predictive correctness; completed real-checkpoint smoke and CV evidence are recorded separately. A conflict requires an explicit protocol/environment revision, not a silent shared-core upgrade.
 
 Download only the selected official checkpoint, verify its bytes against the expected hash and record the resolved Hub revision. Then use an explicit local `model_path` and `allow_auto_download=False`. No cloud prediction API, automatic checkpoint upgrade or network dependency during replay.
 
@@ -65,7 +65,7 @@ The main comparison follows the existing CPU, one-job convention: `device="cpu"`
 
 First run a small, predetermined **TRAIN-only** compatibility/resource smoke after implementation is complete. It is not a performance result or model-selection set. Record peak memory and a scaled timing before launching a full search. If the route is infeasible on the declared CPU budget, preserve the failed/aborted run and review a GPU-specific protocol **before** continuing. Do not silently subsample context, change device, reduce candidates, enable disk spill or substitute another model. A GPU run belongs in a separately labelled resource setting; never compare its wall time with historical CPU timings as an algorithmic speedup.
 
-Step 1 covers isolated dependencies and checkpoint verification; Step 2 implements the pipeline and bounded runner. Step 3 passed the registered TRAIN-only smoke, and full runs repeat that gate before CV. This does not establish full-search feasibility. Sampling is not a hard OS memory limit; see the runner instructions for OS peak checks, cleanup, and offline boundaries.
+Step 1 covers isolated dependencies and checkpoint verification; Step 2 implements the pipeline and bounded runner. Step 3 passed the registered TRAIN-only smoke; Step 4 repeated that gate and completed all 36 CV jobs within the unchanged limits. This establishes feasibility for this CPU search, not full-TRAIN refit/replay feasibility or robot-control latency. Sampling is not a hard OS memory limit; see the runner instructions for OS peak checks, cleanup, and offline boundaries.
 
 ## 4. Two routes, two distinct questions
 
@@ -78,7 +78,7 @@ The **tuned route is the primary TabICL route for the 12-candidate development c
 
 Common model settings additionally fix `norm_methods=["none","power"]`, `feat_shuffle_method="latin"`, `class_shuffle_method="shift"`, `outlier_threshold=4.0`, `average_logits=True`, `support_many_classes=True` and `inference_config=None`. Record the complete resolved estimator parameters in the run report.
 
-The 12-setting grid is **our untested proposal**, not an upstream recommendation or an empirically optimal grid. Temperature is an internal prediction hyperparameter selected using TRAIN-CV only; it is not a separately fitted validation calibrator. No fitted calibrator, threshold search, class reweighting, extra seed search, early stopping or adaptive replacement of candidates is permitted.
+The 12-setting grid is **our preregistered comparison budget**, not an upstream recommendation or a claim of optimality beyond these settings. Step 4 evaluated the complete grid without modifying it. Temperature is an internal prediction hyperparameter selected using TRAIN-CV only; it is not a separately fitted validation calibrator. No fitted calibrator, threshold search, class reweighting, extra seed search, early stopping or adaptive replacement of candidates is permitted.
 
 Sort parameter names lexicographically, retain the listed value order, and let the rightmost parameter vary fastest. Select the smallest unweighted mean of the three held-out-fold log losses; exact ties go to the smallest zero-based candidate index. Preserve every candidate/fold score and status. Numerical failures, nonfinite probabilities or unexpected errors fail the run; do not rank candidates from partial folds or hide failures.
 
@@ -146,15 +146,15 @@ The comparison table should expose model/route, external pretraining, actual can
 
 ## 8. Implementation work packages and acceptance gates
 
-Step 1 supplies the protocol/environment; Step 2 supplies `models/tabicl_v2/` and focused tests; Step 3 supplies accepted registered TRAIN-only smoke evidence, separately from the tiny synthetic software tests. Both smoke attempts are retained, with the first explicitly not accepted because of query ordering. Actual CV records, validation predictions, accepted submissions, and the comparison below remain **pending experiment deliverables**. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
+Steps 1–3 supply the protocol/environment, `models/tabicl_v2/`, focused tests, and accepted registered TRAIN-only smoke evidence. Both original smoke attempts are retained, with the first explicitly not accepted because of query ordering. Step 4 adds all 36 CV records, independently checked TRAIN-held-out predictions, and a hash-bound handoff for Step 5. Full-TRAIN refits, validation predictions, accepted submissions, and unified comparison remain **pending experiment deliverables**. Follow existing module/report conventions rather than building a general-purpose foundation-model framework.
 
 | Order | Deliverable | Acceptance |
 | --- | --- | --- |
 | 1 | `protocols/tabicl_v2_comparison_v1.json`; method-specific locked environment | Reviewed pins, feature/fold contracts, all 12 settings and ordering, fixed-route role, device/resource policy, reference and failure rules; root locks and frozen protocols unchanged |
 | 2 | `models/tabicl_v2/` adapter and training entry | Existing data helper and scorer reused; clean fold state; class-1 probabilities; all candidate/fold records; explicit local checkpoint |
-| 3 | Focused adapter/runner boundary tests | Leakage/state boundaries, class mapping, finite probabilities and threshold ties, query identity/batching, deterministic selection/ties and failed-run handling |
-| 4 | TRAIN-only compatibility/resource smoke, then declared CV and full-TRAIN adaptation | Compatible locked environment and real verified checkpoint; complete records; no unexpected downloads or hidden context reduction |
-| 5 | New per-run result directories and submission manifests | Real artifacts, source/helper/environment/plan/checkpoint/data hashes, complete 640-row CSVs, trusted offline replay and strict packaging |
+| 3 | Focused adapter/runner boundary tests and registered TRAIN-only smoke | Leakage/state boundaries, class mapping, finite probabilities and threshold ties, query identity/batching, deterministic selection/ties, failed-run handling and the fixed real-checkpoint resource gate |
+| 4 | Declared TRAIN-only CV | All 12 candidates × 3 folds, complete predictions/records, verified selection and handoff; no validation scoring, unexpected downloads or hidden context reduction |
+| 5 | Full-TRAIN adaptations, new result directories and submission manifests | Real artifacts, source/helper/environment/plan/checkpoint/data hashes, complete 640-row CSVs, trusted offline replay and strict packaging |
 | 6 | Unified development comparison | All intended accepted routes supplied together, one metric implementation, paired uncertainty, error/calibration diagnostics and transparent resource/budget columns |
 | 7 | Joint model-freeze amendment | TabICL's inclusion and the actual fitted artifact(s) fixed before any independent final collection; no private inputs accessed during development |
 

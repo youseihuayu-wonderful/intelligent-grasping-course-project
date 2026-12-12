@@ -1,6 +1,6 @@
 # TabICLv2 — setup and runner
 
-This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–3 provide the fold-local runner, focused software checks, and an accepted registered TRAIN-only smoke. Full CV, full-TRAIN refits, and validation comparison remain pending.
+This directory provides the isolated environment for [the experiment protocol](../../protocols/tabicl_v2_comparison_v1.json). Steps 1–4 are complete: the fold-local runner, registered TRAIN-only smoke, and all 36 CV jobs passed. Full-TRAIN refits and validation comparison remain pending; Step 5 reuses the completed CV evidence.
 
 Run the commands below from the repository root. Keep the root `pyproject.toml`, root `uv.lock`, and frozen `data/v1` unchanged.
 
@@ -83,9 +83,9 @@ The [initial attempt](../../results/tabicl_v2_smoke_v1/status.json) completed it
 
 These measurements establish compatibility only for this small uncached fixture—not full-search feasibility, classifier quality, or robot-control latency. Full runs repeat the smoke gate. Inspect `status.json`, `smoke/result.json`, `smoke/execution.json`, and worker logs; preserve any failure and review a protocol revision before changing declared settings.
 
-## 6. Run TRAIN-only CV (Step 4)
+## 6. TRAIN-only CV (Step 4 complete)
 
-This is the registered experiment, not a software-test command:
+The registered experiment below has completed. For reproduction, choose a new output directory; do not overwrite it or repeat the search for Step 5:
 
 ```sh
 uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
@@ -95,6 +95,21 @@ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabi
 The command repeats the registered smoke gate, then executes the 36 candidate/fold jobs sequentially. It selects by unweighted mean CV log loss, with exact ties to the smallest candidate index, and **stops before full-TRAIN refitting or validation scoring**. The fixed configuration reuses its three grid records.
 
 Outputs include `cv_results.json`, per-fold held-out TRAIN predictions, and `cv_evidence.json`, which binds the configuration and every smoke/fold artifact by hash. A successful `status.json` records zero full-TRAIN adaptations and zero validation inspections. Partial or failed runs are preserved but cannot supply a selected model.
+
+### Accepted CV result
+
+The [completed run](../../results/tabicl_v2_cv_v1/status.json) used source `85525606ecfbc02a1509b7605d96e9445e95a8e9` on Apple M5 Pro CPU with one compute thread. All 12 configurations completed all three frozen TRAIN folds; [complete fold scores](../../results/tabicl_v2_cv_v1/cv_results.json) retain full precision.
+
+| Role | Candidate index | n_estimators | Temperature | Mean TRAIN-CV log loss |
+| --- | --- | --- | --- | --- |
+| Fixed diagnostic | 1 | 8 | 0.9 | 0.468739780049 |
+| Selected tuned route | 9 | 32 | 0.9 | 0.467666330025 |
+
+CV wall time was **79.290 minutes**. The longest fold worker took **234.605 s** against its 600 s cap. Maximum worker OS peak RSS was **3,966.188 MiB** against 8,192 MiB. The 36 folds recorded no warnings.
+
+The [Step 4 record](../../records/tabicl_v2_step4_v1.json) contains the read-only audit and its reproducible source: 30,720 prediction rows, complete per-candidate coverage, correct identities/order/thresholds, exact recomputed fold log losses, recomputed selection, 227 artifacts, and an accepted CV-to-refit handoff. All ten protected inputs remain unchanged. [Command output](../../records/tabicl_v2_step4_v1.log) and the [17 passing phase-control tests](../../records/tabicl_v2_step4_controls_v1.json) are retained.
+
+This is configuration-selection evidence, not a validation result or proof of improvement over other classifiers. No full-TRAIN adaptation or validation scoring occurred. Full-TRAIN refit/replay feasibility remains a separate Step 5 gate.
 
 ## 7. Refit and score from completed CV (Step 5)
 

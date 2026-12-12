@@ -1,0 +1,76 @@
+starting smoke
+completed smoke in 17.892s
+starting cv/candidate_00/fold_0
+completed cv/candidate_00/fold_0 in 57.587s
+starting cv/candidate_00/fold_1
+completed cv/candidate_00/fold_1 in 57.701s
+starting cv/candidate_00/fold_2
+completed cv/candidate_00/fold_2 in 57.633s
+starting cv/candidate_01/fold_0
+completed cv/candidate_01/fold_0 in 57.764s
+starting cv/candidate_01/fold_1
+completed cv/candidate_01/fold_1 in 57.629s
+starting cv/candidate_01/fold_2
+completed cv/candidate_01/fold_2 in 57.772s
+starting cv/candidate_02/fold_0
+completed cv/candidate_02/fold_0 in 57.849s
+starting cv/candidate_02/fold_1
+completed cv/candidate_02/fold_1 in 57.872s
+starting cv/candidate_02/fold_2
+completed cv/candidate_02/fold_2 in 57.107s
+starting cv/candidate_03/fold_0
+completed cv/candidate_03/fold_0 in 57.681s
+starting cv/candidate_03/fold_1
+completed cv/candidate_03/fold_1 in 57.835s
+starting cv/candidate_03/fold_2
+completed cv/candidate_03/fold_2 in 57.111s
+starting cv/candidate_04/fold_0
+completed cv/candidate_04/fold_0 in 115.145s
+starting cv/candidate_04/fold_1
+completed cv/candidate_04/fold_1 in 113.739s
+starting cv/candidate_04/fold_2
+completed cv/candidate_04/fold_2 in 112.047s
+starting cv/candidate_05/fold_0
+completed cv/candidate_05/fold_0 in 113.431s
+starting cv/candidate_05/fold_1
+completed cv/candidate_05/fold_1 in 113.390s
+starting cv/candidate_05/fold_2
+completed cv/candidate_05/fold_2 in 111.783s
+starting cv/candidate_06/fold_0
+completed cv/candidate_06/fold_0 in 113.551s
+starting cv/candidate_06/fold_1
+completed cv/candidate_06/fold_1 in 113.914s
+starting cv/candidate_06/fold_2
+completed cv/candidate_06/fold_2 in 113.039s
+starting cv/candidate_07/fold_0
+completed cv/candidate_07/fold_0 in 115.480s
+starting cv/candidate_07/fold_1
+completed cv/candidate_07/fold_1 in 113.861s
+starting cv/candidate_07/fold_2
+completed cv/candidate_07/fold_2 in 115.254s
+starting cv/candidate_08/fold_0
+completed cv/candidate_08/fold_0 in 224.460s
+starting cv/candidate_08/fold_1
+completed cv/candidate_08/fold_1 in 223.147s
+starting cv/candidate_08/fold_2
+completed cv/candidate_08/fold_2 in 221.764s
+starting cv/candidate_09/fold_0
+completed cv/candidate_09/fold_0 in 223.745s
+starting cv/candidate_09/fold_1
+completed cv/candidate_09/fold_1 in 224.060s
+starting cv/candidate_09/fold_2
+completed cv/candidate_09/fold_2 in 223.580s
+starting cv/candidate_10/fold_0
+completed cv/candidate_10/fold_0 in 225.148s
+starting cv/candidate_10/fold_1
+completed cv/candidate_10/fold_1 in 234.605s
+starting cv/candidate_10/fold_2
+completed cv/candidate_10/fold_2 in 222.881s
+starting cv/candidate_11/fold_0
+completed cv/candidate_11/fold_0 in 225.568s
+starting cv/candidate_11/fold_1
+completed cv/candidate_11/fold_1 in 224.980s
+starting cv/candidate_11/fold_2
+completed cv/candidate_11/fold_2 in 227.202s
+selected candidate 9; mean CV log loss 0.467666330025
+completed cv_only; outputs in /private/tmp/intelligent-grasping-tabicl-v2-plan/results/tabicl_v2_cv_v1

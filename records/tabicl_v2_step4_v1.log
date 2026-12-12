@@ -1,0 +1,266 @@
+$ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --validate-only
+{
+  "status": "validated_not_fitted",
+  "protocol_id": "tabicl_v2_comparison_v1",
+  "candidates": [
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 1.3
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 1.3
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 1.3
+    }
+  ],
+  "evidence": {
+    "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+    "environment_lock_sha256": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+    "versions": {
+      "numpy": "2.5.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "cloudpickle": "3.1.3",
+      "narwhals": "2.29.0",
+      "threadpoolctl": "3.8.0",
+      "tabicl": "2.2.1",
+      "torch": "2.9.1",
+      "psutil": "7.2.2",
+      "huggingface-hub": "2.7.0",
+      "einops": "0.8.2",
+      "python": "3.12.12"
+    },
+    "tabicl_source": {
+      "url": "https://github.com/soda-inria/tabicl.git",
+      "vcs_info": {
+        "vcs": "git",
+        "commit_id": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+        "requested_revision": "5cbfd7911897f727e858bafab0ebc4eca513a97c"
+      }
+    },
+    "checkpoint": {
+      "path": "environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "fingerprint": {
+        "size": 110368038,
+        "mtime_ns": 1797103312640773989,
+        "device": 16777229,
+        "inode": 17001106
+      }
+    },
+    "source_hashes": {
+      "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+      "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+      "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+      "protocols/tabicl_v2_comparison_v1.json": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+      "environments/tabicl_v2/pyproject.toml": "89f6287e704878851d234374a4212a0f63eecbd6cfd21477ee13d6a309cff7db",
+      "environments/tabicl_v2/uv.lock": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+      "models/tabicl_v2/__init__.py": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6",
+      "models/tabicl_v2/config.py": "3b601d3040ca6b25ddd4f4f26dba954e16af5a63c70a122c18c6ed02f6b773d5",
+      "models/tabicl_v2/cv.py": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2",
+      "models/tabicl_v2/execution.py": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70",
+      "models/tabicl_v2/pipeline.py": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c",
+      "models/tabicl_v2/train.py": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a",
+      "models/tabicl_v2/worker.py": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f"
+    },
+    "data_audit": {
+      "counts": {
+        "train": {
+          "rows": 2560,
+          "groups": 160,
+          "successes": 1109,
+          "failures": 1451
+        },
+        "validation": {
+          "rows": 640,
+          "groups": 40,
+          "successes": 243,
+          "failures": 397
+        },
+        "test": {
+          "rows": 640,
+          "groups": 40,
+          "successes": 217,
+          "failures": 423
+        }
+      },
+      "sha256": {
+        "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+        "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+        "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+        "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+      },
+      "cv_folds": 3,
+      "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+      "historical_test_already_inspected": true
+    },
+    "platform": {
+      "system": "Darwin",
+      "release": "25.6.0",
+      "machine": "arm64",
+      "processor": "Apple M5 Pro",
+      "physical_cpus": 15,
+      "logical_cpus": 15,
+      "physical_memory_bytes": 51539607552
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  }
+}
+$ uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p test_tabicl_cv.py -v
+test_aggregate_scores_must_match_individual_worker_results (test_tabicl_cv.CVHandoffTests.test_aggregate_scores_must_match_individual_worker_results) ... ok
+test_changed_or_missing_prediction_artifacts_fail_before_refitting (test_tabicl_cv.CVHandoffTests.test_changed_or_missing_prediction_artifacts_fail_before_refitting) ... ok
+test_changed_source_environment_data_hardware_or_checkpoint_cannot_reuse_cv (test_tabicl_cv.CVHandoffTests.test_changed_source_environment_data_hardware_or_checkpoint_cannot_reuse_cv) ... ok
+test_complete_selection_can_be_reused_after_checkpoint_file_relocation (test_tabicl_cv.CVHandoffTests.test_complete_selection_can_be_reused_after_checkpoint_file_relocation) ... ok
+test_failed_or_validation_inspected_runs_are_rejected (test_tabicl_cv.CVHandoffTests.test_failed_or_validation_inspected_runs_are_rejected) ... ok
+test_partial_fold_records_are_not_promoted_even_with_fresh_hashes (test_tabicl_cv.CVHandoffTests.test_partial_fold_records_are_not_promoted_even_with_fresh_hashes) ... ok
+test_selected_index_is_recomputed_instead_of_trusted_from_metadata (test_tabicl_cv.CVHandoffTests.test_selected_index_is_recomputed_instead_of_trusted_from_metadata) ... ok
+test_unregistered_manifest_paths_are_rejected_before_opening_them (test_tabicl_cv.CVHandoffTests.test_unregistered_manifest_paths_are_rejected_before_opening_them) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.878s
+
+OK
+$ uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p test_tabicl_runner.py -v
+test_incomplete_duplicate_failed_and_nonfinite_folds_cannot_select_a_model (test_tabicl_runner.CandidateSelectionTests.test_incomplete_duplicate_failed_and_nonfinite_folds_cannot_select_a_model) ... ok
+test_parameter_names_are_sorted_and_rightmost_values_change_fastest (test_tabicl_runner.CandidateSelectionTests.test_parameter_names_are_sorted_and_rightmost_values_change_fastest) ... ok
+test_selection_uses_all_folds_and_exact_ties_use_candidate_index (test_tabicl_runner.CandidateSelectionTests.test_selection_uses_all_folds_and_exact_ties_use_candidate_index) ... ok
+test_fixture_keeps_complete_fit_groups_and_only_held_out_train_queries (test_tabicl_runner.FrozenSmokeTests.test_fixture_keeps_complete_fit_groups_and_only_held_out_train_queries) ... ok
+test_fixture_membership_does_not_consult_outcomes (test_tabicl_runner.FrozenSmokeTests.test_fixture_membership_does_not_consult_outcomes) ... ok
+test_invalid_cli_combinations_fail_before_fitting_or_output_creation (test_tabicl_runner.RunnerBoundaryTests.test_invalid_cli_combinations_fail_before_fitting_or_output_creation) ... ok
+test_new_outputs_are_exclusive_and_source_directories_are_rejected (test_tabicl_runner.RunnerBoundaryTests.test_new_outputs_are_exclusive_and_source_directories_are_rejected) ... ok
+test_phase_guards_block_validation_or_duplicate_search_jobs (test_tabicl_runner.RunnerBoundaryTests.test_phase_guards_block_validation_or_duplicate_search_jobs) ... ok
+test_worker_network_guard_blocks_dns_and_socket_connections (test_tabicl_runner.RunnerBoundaryTests.test_worker_network_guard_blocks_dns_and_socket_connections) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.070s
+
+OK
+
+$ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --cv-only --output results/tabicl_v2_cv_v1
+starting smoke
+completed smoke in 17.892s
+starting cv/candidate_00/fold_0
+completed cv/candidate_00/fold_0 in 57.587s
+starting cv/candidate_00/fold_1
+completed cv/candidate_00/fold_1 in 57.701s
+starting cv/candidate_00/fold_2
+completed cv/candidate_00/fold_2 in 57.633s
+starting cv/candidate_01/fold_0
+completed cv/candidate_01/fold_0 in 57.764s
+starting cv/candidate_01/fold_1
+completed cv/candidate_01/fold_1 in 57.629s
+starting cv/candidate_01/fold_2
+completed cv/candidate_01/fold_2 in 57.772s
+starting cv/candidate_02/fold_0
+completed cv/candidate_02/fold_0 in 57.849s
+starting cv/candidate_02/fold_1
+completed cv/candidate_02/fold_1 in 57.872s
+starting cv/candidate_02/fold_2
+completed cv/candidate_02/fold_2 in 57.107s
+starting cv/candidate_03/fold_0
+completed cv/candidate_03/fold_0 in 57.681s
+starting cv/candidate_03/fold_1
+completed cv/candidate_03/fold_1 in 57.835s
+starting cv/candidate_03/fold_2
+completed cv/candidate_03/fold_2 in 57.111s
+starting cv/candidate_04/fold_0
+completed cv/candidate_04/fold_0 in 115.145s
+starting cv/candidate_04/fold_1
+completed cv/candidate_04/fold_1 in 113.739s
+starting cv/candidate_04/fold_2
+completed cv/candidate_04/fold_2 in 112.047s
+starting cv/candidate_05/fold_0
+completed cv/candidate_05/fold_0 in 113.431s
+starting cv/candidate_05/fold_1
+completed cv/candidate_05/fold_1 in 113.390s
+starting cv/candidate_05/fold_2
+completed cv/candidate_05/fold_2 in 111.783s
+starting cv/candidate_06/fold_0
+completed cv/candidate_06/fold_0 in 113.551s
+starting cv/candidate_06/fold_1
+completed cv/candidate_06/fold_1 in 113.914s
+starting cv/candidate_06/fold_2
+completed cv/candidate_06/fold_2 in 113.039s
+starting cv/candidate_07/fold_0
+completed cv/candidate_07/fold_0 in 115.480s
+starting cv/candidate_07/fold_1
+completed cv/candidate_07/fold_1 in 113.861s
+starting cv/candidate_07/fold_2
+completed cv/candidate_07/fold_2 in 115.254s
+starting cv/candidate_08/fold_0
+completed cv/candidate_08/fold_0 in 224.460s
+starting cv/candidate_08/fold_1
+completed cv/candidate_08/fold_1 in 223.147s
+starting cv/candidate_08/fold_2
+completed cv/candidate_08/fold_2 in 221.764s
+starting cv/candidate_09/fold_0
+completed cv/candidate_09/fold_0 in 223.745s
+starting cv/candidate_09/fold_1
+completed cv/candidate_09/fold_1 in 224.060s
+starting cv/candidate_09/fold_2
+completed cv/candidate_09/fold_2 in 223.580s
+starting cv/candidate_10/fold_0
+completed cv/candidate_10/fold_0 in 225.148s
+starting cv/candidate_10/fold_1
+completed cv/candidate_10/fold_1 in 234.605s
+starting cv/candidate_10/fold_2
+completed cv/candidate_10/fold_2 in 222.881s
+starting cv/candidate_11/fold_0
+completed cv/candidate_11/fold_0 in 225.568s
+starting cv/candidate_11/fold_1
+completed cv/candidate_11/fold_1 in 224.980s
+starting cv/candidate_11/fold_2
+completed cv/candidate_11/fold_2 in 227.202s
+selected candidate 9; mean CV log loss 0.467666330025
+completed cv_only; outputs in /private/tmp/intelligent-grasping-tabicl-v2-plan/results/tabicl_v2_cv_v1
