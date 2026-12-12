@@ -48,27 +48,27 @@ handles, labels = ax.get_legend_handles_labels()
 i_keep = [0]
 fig.legend([handles[i] for i in i_keep], [labels[i] for i in i_keep], loc="upper left")
 ax.grid(True)
-plt.savefig("./results/l1_logistic_feature_interactions/single_fold_params_plot"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".png")
+plt.savefig("./results/l1_logistic_feature_interactions/single_fold_params_plot_"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".png")
 plt.show()
 
 # Plot Brier Score
-brier_score_col = Eval_out[:,analysis_data.dtype.names.index("Brier_Score")]
-fig, ax = plt.subplots()
-ax.semilogx(Eval_out[:,0],brier_score_col)
-ax.set_xlabel("C, Inverse of β L1 Norm Penalty")
-ax.set_ylabel("Brier Score")
-ax.set_title("Interactions, Fold 0, Brier Score vs. L1 Norm Penalty")
-ax.grid(True)
+# brier_score_col = Eval_out[:,analysis_data.dtype.names.index("Brier_Score")]
+# fig, ax = plt.subplots()
+# ax.semilogx(Eval_out[:,0],brier_score_col)
+# ax.set_xlabel("C, Inverse of β L1 Norm Penalty")
+# ax.set_ylabel("Brier Score")
+# ax.set_title("Interactions, Fold 0, Brier Score vs. L1 Norm Penalty")
+# ax.grid(True)
 # plt.savefig("./results/l1_logistic_feature_interactions/single_fold_brier_plot"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".png")
-plt.show()
+# plt.show()
 
 # Plot Log Loss
-log_loss_col = Eval_out[:,analysis_data.dtype.names.index("Log_Loss")]
-fig, ax = plt.subplots()
-ax.semilogx(Eval_out[:,0],log_loss_col)
-ax.set_xlabel("C, Inverse of β L1 Norm Penalty")
-ax.set_ylabel("Log Loss")
-ax.set_title("Interactions, Fold 0, Log Loss vs. L1 Norm Penalty")
-ax.grid(True)
+# log_loss_col = Eval_out[:,analysis_data.dtype.names.index("Log_Loss")]
+# fig, ax = plt.subplots()
+# ax.semilogx(Eval_out[:,0],log_loss_col)
+# ax.set_xlabel("C, Inverse of β L1 Norm Penalty")
+# ax.set_ylabel("Log Loss")
+# ax.set_title("Interactions, Fold 0, Log Loss vs. L1 Norm Penalty")
+# ax.grid(True)
 # plt.savefig("./results/l1_logistic_feature_interactions/single_fold_log-loss_plot"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".png")
-plt.show()
+# plt.show()

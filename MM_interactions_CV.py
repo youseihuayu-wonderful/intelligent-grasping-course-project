@@ -115,7 +115,7 @@ print(C_loss_avg)
 print("Optimal C for Feature Interaction Dataset: %f" % C_vec[C_min_index])
 
 # Define location and name of output csv file containing norm penalty, model parameters, & performance metrics
-filename = "./results/l1_logistic_feature_interactions/"+"CV_eval_"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".csv"
+filename = "./results/l1_logistic_feature_interactions/"+"CV_eval_interactions_"+datetime.now().strftime("%Y-%m-%d_%H-%M-%S")+".csv"
 print("Evaluation Matrix CSV File Name: "+filename)
 
 # Generate Header Row
