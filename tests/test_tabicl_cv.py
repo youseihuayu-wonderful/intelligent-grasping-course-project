@@ -8,6 +8,7 @@ import unittest
 
 from models.tabicl_v2.config import ROOT, candidates, digest, load_plan
 from models.tabicl_v2.cv import evidence_paths, load_cv_run, seal_cv, summarize_cv
+from models.tabicl_v2.train import run
 
 
 class CVHandoffTests(unittest.TestCase):
@@ -76,6 +77,22 @@ class CVHandoffTests(unittest.TestCase):
         self.assertAlmostEqual(results["candidates"][0]["mean_cv_log_loss"], 0.06)
         self.assertEqual(provenance["cv_results_sha256"], digest(self.directory / "cv_results.json"))
         self.assertEqual(provenance["source_revision"], "unit-test-source")
+
+    def test_refit_output_cannot_change_its_external_cv_source(self):
+        original = {path.relative_to(self.directory): digest(path)
+                    for path in self.directory.rglob("*") if path.is_file()}
+        destinations = (self.directory, self.directory / "models",
+                        self.directory / "nested" / "refit",
+                        self.directory / ".." / self.directory.name / "models")
+        for output in destinations:
+            with self.subTest(output=output), self.assertRaisesRegex(ValueError, "source CV directory"):
+                run(output, refit_from=self.directory)
+        self.assertFalse((self.directory / "models").exists())
+        self.assertEqual({path.relative_to(self.directory): digest(path)
+                          for path in self.directory.rglob("*") if path.is_file()}, original)
+        results, provenance = load_cv_run(self.directory, self.plan, self.evidence)
+        self.assertEqual(results, self.results)
+        self.assertEqual(provenance["cv_evidence_sha256"], self.status["cv_evidence_sha256"])
 
     def test_changed_source_environment_data_hardware_or_checkpoint_cannot_reuse_cv(self):
         for key in ("source_hashes", "versions", "data_audit", "platform", "thread_environment", "checkpoint"):

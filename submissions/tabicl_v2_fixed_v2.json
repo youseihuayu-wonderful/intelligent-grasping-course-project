@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "tabicl_v2_fixed",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/validation_predictions.csv",
+      "sha256": "eb0400f749671e9c0c223a51c6f8aa9b4524da8b5481a417d1cd94d798907868"
+    },
+    "run_report": {
+      "path": "../results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/report.json",
+      "sha256": "8970c01a96fd0d53fc586f092e123eedc724cab911a14b77ecef541f23808278"
+    },
+    "training_code": {
+      "path": "../results/tabicl_v2_training_source_v1/models/tabicl_v2/train.py",
+      "sha256": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a"
+    },
+    "model_artifact": {
+      "path": "../results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/model.zip",
+      "sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722"
+    }
+  }
+}

@@ -1,13 +1,11 @@
-# Preserve the raw handoff evidence, including producer line endings.
-results/rf_reproduction_audit_handoff_v1/** -text
-
-# Preserve frozen dataset files byte-for-byte for SHA-256 validation.
+# Preserve frozen data and hash-bound experiment evidence, including producer line endings.
 data/v1/** -text
+results/** -text
+records/** -text
+protocols/** -text
+submissions/** -text
 
-# Preserve the derived split CSVs and their hash manifest on Windows too.
-results/data_access_v1/** -text
-
-# Preserve the imported classifier evidence and shared comparison hashes.
-results/tabicl_v2_comparator_inputs_v1/** -text
-results/tabicl_v2_comparison_v1/** -text
-records/tabicl_v2_step6* -text
+# Source and dependency bytes are part of the recorded experiment identity too.
+*.py -text
+pyproject.toml -text
+uv.lock -text

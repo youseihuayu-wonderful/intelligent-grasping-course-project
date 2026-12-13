@@ -298,14 +298,15 @@ def _exercise_real_checkpoint_bundle(directory):
         predict_success(restored, [{**queries[0], "success": 1}], batch_size=128)
 
 
-@unittest.skipUnless(os.environ.get("TABICL_REAL_CHECKPOINT_TESTS") == "1"
-                     and importlib.util.find_spec("tabicl") is not None,
+@unittest.skipUnless(os.environ.get("TABICL_REAL_CHECKPOINT_TESTS") == "1",
                      "Set TABICL_REAL_CHECKPOINT_TESTS=1 in the pinned offline environment")
 class RealCheckpointTests(unittest.TestCase):
     def test_real_offline_bundle_replay_and_query_independence(self):
+        self.assertIsNotNone(importlib.util.find_spec("tabicl"),
+                             "The requested real-checkpoint test requires the pinned TabICL package")
         plan = json.loads((ROOT / "protocols/tabicl_v2_comparison_v1.json").read_text())
-        if not (ROOT / plan["foundation_model"]["local_checkpoint"]).is_file():
-            self.skipTest("The pre-provisioned local checkpoint is unavailable")
+        self.assertTrue((ROOT / plan["foundation_model"]["local_checkpoint"]).is_file(),
+                        "The requested real-checkpoint test requires the pinned checkpoint")
         with tempfile.TemporaryDirectory() as directory:
             environment = dict(os.environ, **plan["common_training"]["thread_environment"],
                                HF_HUB_OFFLINE="1", HF_HOME=str(Path(directory) / "empty-hub-cache"),
@@ -315,6 +316,51 @@ class RealCheckpointTests(unittest.TestCase):
             result = subprocess.run([sys.executable, "-c", code], cwd=ROOT, env=environment,
                                     capture_output=True, text=True, timeout=120)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+
+class CheckpointGateTests(unittest.TestCase):
+    def test_requested_replay_fails_instead_of_skipping_missing_prerequisites(self):
+        code = """
+import importlib.util, json, os, runpy, sys, unittest
+from unittest import mock
+requested, dependency = json.loads(sys.argv[2])
+if requested:
+    os.environ["TABICL_REAL_CHECKPOINT_TESTS"] = "1"
+else:
+    os.environ.pop("TABICL_REAL_CHECKPOINT_TESTS", None)
+original_find_spec = importlib.util.find_spec
+def find_spec(name, *args, **kwargs):
+    if name == "tabicl":
+        return object() if dependency else None
+    return original_find_spec(name, *args, **kwargs)
+with mock.patch("importlib.util.find_spec", side_effect=find_spec):
+    namespace = runpy.run_path(sys.argv[1])
+    case = namespace["RealCheckpointTests"]("test_real_offline_bundle_replay_and_query_independence")
+    result = unittest.TestResult()
+    with mock.patch("pathlib.Path.is_file", return_value=False):
+        case.run(result)
+print(json.dumps({"ran": result.testsRun, "skipped": len(result.skipped),
+                  "failures": [message for _, message in result.failures],
+                  "errors": [message for _, message in result.errors]}))
+"""
+        for requested, dependency, message in (
+                (False, False, None),
+                (True, False, "requires the pinned TabICL package"),
+                (True, True, "requires the pinned checkpoint")):
+            with self.subTest(requested=requested, dependency=dependency):
+                process = subprocess.run(
+                    [sys.executable, "-c", code, str(Path(__file__).resolve()),
+                     json.dumps([requested, dependency])],
+                    cwd=ROOT, capture_output=True, text=True, check=True, timeout=30)
+                result = json.loads(process.stdout)
+                self.assertEqual(result["ran"], 1)
+                self.assertEqual(result["errors"], [])
+                self.assertEqual(result["skipped"], 0 if requested else 1)
+                if requested:
+                    self.assertEqual(len(result["failures"]), 1)
+                    self.assertIn(message, result["failures"][0])
+                else:
+                    self.assertEqual(result["failures"], [])
 
 
 if __name__ == "__main__":

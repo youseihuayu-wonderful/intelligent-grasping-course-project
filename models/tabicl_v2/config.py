@@ -82,8 +82,11 @@ def preflight(plan: dict) -> tuple[dict, dict]:
             raise ValueError(f"Shared package version differs: {name}")
     if versions["tabicl"] != plan["foundation_model"]["package_version"]:
         raise ValueError("TabICL version differs from the protocol")
-    if versions["torch"].split("+", 1)[0] != plan["environment"]["torch_requirement"].removeprefix("=="):
-        raise ValueError("PyTorch version differs from the protocol")
+    expected_torch = plan["environment"]["torch_requirement"].removeprefix("==")
+    if platform.system() in ("Linux", "Windows"):
+        expected_torch += "+cpu"
+    if versions["torch"] != expected_torch:
+        raise ValueError(f"PyTorch build differs from the locked platform requirement: {expected_torch}")
     origin = json.loads(metadata.distribution("tabicl").read_text("direct_url.json") or "{}")
     if origin.get("vcs_info", {}).get("commit_id") != plan["foundation_model"]["source_revision"]:
         raise ValueError("TabICL must come from the pinned upstream source revision")

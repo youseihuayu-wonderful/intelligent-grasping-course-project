@@ -53,7 +53,7 @@ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabi
 TABICL_REAL_CHECKPOINT_TESTS=1 uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p 'test_tabicl_*.py' -v
 ```
 
-The first command verifies the protocol, dependency/source pins, checkpoint, frozen inputs, and source identities without fitting. The tests cover feature/label isolation, class mapping, batching/order, CSV identities/ties, incomplete/failed CV selection, artifact integrity, and real subprocess failure/timeout/memory cleanup. The opt-in checkpoint test uses **32-row and 8-row synthetic contexts**, an empty offline Hub cache, and an unavailable serialized checkpoint path. It tests software correctness and self-contained replay—not the registered TRAIN smoke, grasping quality, or resource feasibility.
+The first command verifies the protocol, dependency/source pins, checkpoint, frozen inputs, and source identities without fitting. It requires the exact platform-specific Torch build: the pinned public version on macOS and its `+cpu` build on Linux/Windows, not a CUDA build with the same public version. The tests cover feature/label isolation, class mapping, batching/order, CSV identities/ties, incomplete/failed CV selection, artifact integrity, and real subprocess failure/timeout/memory cleanup. The opt-in checkpoint test uses **32-row and 8-row synthetic contexts**, an empty offline Hub cache, and an unavailable serialized checkpoint path. Setting `TABICL_REAL_CHECKPOINT_TESTS=1` makes missing package/checkpoint prerequisites a failure, never a successful skip. It tests software correctness and self-contained replay—not the registered TRAIN smoke, grasping quality, or resource feasibility.
 
 Recorded Step 2 checks: [verification evidence](../../records/tabicl_v2_step2_v1.json) and [command output](../../records/tabicl_v2_step2_v1.log).
 
@@ -113,7 +113,9 @@ This is configuration-selection evidence, not proof of improvement over other cl
 
 ## 7. Refit and score from completed CV (Step 5 complete)
 
-The registered command below has completed. Use a new output directory for reproduction; do not rerun CV:
+The historical command below completed with the original training source. **The corrected runner cannot consume that old CV run**, because its source hashes changed; the strict compatibility guard is intentionally retained. To reproduce the original v1 experiment, use a separate checkout of `8b4b106fb71de713f025fbca71bf299fca78db58` with line-ending conversion disabled, the pinned environment/checkpoint and the recorded hardware. On the corrected branch, a new fitted experiment needs a fresh CV run and subsequent refit from the same committed source. Do not rerun the historical search merely to verify the existing predictions.
+
+The originally recorded command was:
 
 ```sh
 uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train \
@@ -135,9 +137,15 @@ Both pipelines used all **2,560 TRAIN rows / 160 groups** and predicted all **64
 
 Both temperatures remain 0.9. Peak observed RSS is the larger of worker OS peak and sampled process-tree peak. Both executions, including serialization and replay, stayed below **600 s / 8 GiB** without warnings. First validation prediction took 69.325 s / 273.210 s; fitting alone is not the inference cost.
 
-The fixed diagnostic has slightly lower validation log loss. **The tuned route remains the prespecified primary route:** do not reselect using validation. A shared comparison, paired group uncertainty, and interpretation against other classifiers remain Step 6.
+The fixed diagnostic has slightly lower validation log loss. **The tuned route remains the prespecified primary route:** do not reselect using validation. The available-route comparison and paired group uncertainty are recorded in Step 6; full-team acceptance remains incomplete.
 
 Each bundle's producer offline self-replay reproduced all 640 probabilities exactly (maximum difference **0.0**). The separate read-only audit checked raw/encoded TRAIN-context fingerprints, all 1,280 prediction rows, exact recomputed common metrics, bundle component hashes, unchanged CV/protected inputs, and both strict submission manifests. See the [Step 5 record](../../records/tabicl_v2_step5_v1.json), [execution log](../../records/tabicl_v2_step5_v1.log), and [packaging log](../../records/tabicl_v2_step5_submission_v1.log). No private final test was accessed.
+
+### Historical source and current delivery manifests
+
+The premerge fixes change environment verification and output-path protection, not the fitted models or their predictions. The [training-source archive](../../results/tabicl_v2_training_source_v1/source_manifest.json) preserves all 18 original source/dependency files, byte-for-byte against the recorded training hashes.
+
+Use the **v2 delivery manifests** below on the corrected branch. They retain the same model IDs, model/report/prediction files and hashes; only the training-code location changes to the archived original source. They do not describe new training or new experimental results. The original v1 manifests, CV records, model reports and Step 6 comparison remain untouched as historical evidence at their recorded revisions. In particular, do not update their expected training-source hashes to pretend that corrected code generated those older results.
 
 ### Download the fitted bundles
 
@@ -154,7 +162,7 @@ for role in fixed tuned; do
 done
 ```
 
-The [fixed manifest](../../submissions/tabicl_v2_fixed_v1.json) and [tuned manifest](../../submissions/tabicl_v2_tuned_v1.json) bind the actual model, predictions, report, and training entry source. The Step 5 record includes download URLs, exact sizes and SHA-256 values; GitHub's uploaded-asset digests matched the audited local bundles. Hashes establish integrity, not permission to unpickle arbitrary files. All referenced files must be present before the shared evaluator can accept a submission.
+The [fixed delivery manifest](../../submissions/tabicl_v2_fixed_v2.json) and [tuned delivery manifest](../../submissions/tabicl_v2_tuned_v2.json) bind the actual model, predictions, report, and archived original training entry source. The Step 5 record includes download URLs, exact sizes and SHA-256 values; GitHub's uploaded-asset digests matched the audited local bundles. Hashes establish integrity, not permission to unpickle arbitrary files. All referenced files must be present before the shared evaluator can accept a submission.
 
 For an intentionally combined Steps 4–5 execution, the original command remains available with a fresh training-output directory:
 
@@ -163,7 +171,7 @@ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabi
   --output results/tabicl_v2_combined_local
 ```
 
-New output directories only; existing results, frozen inputs, and source directories are never overwritten. Each job has its own process, log, warning record, and execution evidence. The phase guard prevents refit workers in CV-only mode and prevents new search workers when consuming a completed CV run.
+New output directories only; existing results, frozen inputs, and source directories are never overwritten. A refit output must also be outside its resolved source CV directory, including for external runs outside this repository. Each job has its own process, log, warning record, and execution evidence. The phase guard prevents refit workers in CV-only mode and prevents new search workers when consuming a completed CV run.
 
 Refit outputs include `models/<model_id>/report.json`, `validation_predictions.csv`, and `model.zip`. Bundle weights are embedded, not downloaded during replay. Source/helper/lock/data/checkpoint identities and resolved estimator parameters are recorded. Package completed model outputs using the existing `evaluation_submission.py`; keep submission manifests outside run directories, as its validator requires. The runner neither changes the generic evaluator nor accesses the private final test.
 
@@ -187,8 +195,8 @@ uv run --offline --locked --project environments/tabicl_v2 python evaluate_model
   --submission submissions/lasso_logistic_v1.json \
   --submission submissions/rule_proxy_v1.json \
   --submission results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json \
-  --submission submissions/tabicl_v2_fixed_v1.json \
-  --submission submissions/tabicl_v2_tuned_v1.json \
+  --submission submissions/tabicl_v2_fixed_v2.json \
+  --submission submissions/tabicl_v2_tuned_v2.json \
   --reference logistic \
   --output results/tabicl_v2_comparison_local
 ```

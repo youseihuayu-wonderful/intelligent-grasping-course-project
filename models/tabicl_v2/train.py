@@ -40,6 +40,8 @@ def run(output: Path, *, smoke: bool = False, cv_only: bool = False,
         refit_from: Path | None = None) -> dict:
     if sum((smoke, cv_only, refit_from is not None)) > 1:
         raise ValueError("Choose only one of smoke, CV-only, or refit-from")
+    if refit_from is not None and output.resolve().is_relative_to(refit_from.resolve()):
+        raise ValueError("Refit output must be outside the source CV directory")
     mode = "smoke" if smoke else "cv_only" if cv_only else "refit" if refit_from is not None else "comparison"
     plan = load_plan()
     configure_environment(plan)
