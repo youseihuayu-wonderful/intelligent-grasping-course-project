@@ -23,8 +23,10 @@ train_df = df[df["split"] == "train"]
 val_df = df[df["split"] == "validation"]
 assert len(train_df) == 2560 and len(val_df) == 640
 
-X_train, y_train = train_df[FEATURES], train_df["success"]
-X_val, y_val = val_df[FEATURES], val_df["success"]
+X_train = train_df[FEATURES].to_dict("records")
+y_train = train_df["success"]
+X_val = val_df[FEATURES].to_dict("records")
+y_val = val_df["success"]
 
 with open("data/v1/cv_manifest.json") as f:
     manifest = json.load(f)
@@ -40,12 +42,8 @@ for k, fold in enumerate(manifest):
 assert len(folds) == 3
 print([(len(t), len(v)) for t, v in folds])
 
-def to_records(X):
-    return X.to_dict("records") 
-
 def make_pipeline(**xgb_params):
     return Pipeline([
-        ("records", FunctionTransformer(to_records)),
         ("vec", DictVectorizer(sparse=False)),
         ("clf", XGBClassifier(
             objective="binary:logistic", eval_metric="logloss",
