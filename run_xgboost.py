@@ -100,7 +100,7 @@ else:
     baseline_model.fit(X_train, y_train)
 
 def evaluate(model, name):
-    p = model.predict_proba(X_val)[:, 1]
+    p = model.predict_proba(X_val)[:, 1].astype(np.float64)
     assert np.isfinite(p).all(), f"{name}: non-finite probabilities"
     pred = (p >= 0.5).astype(int) 
     y = y_val.values
@@ -109,9 +109,10 @@ def evaluate(model, name):
         "row_index": val_df["row_index"].values,
         "trial_id": val_df["trial_id"].values,
         "group_id": val_df["group_id"].values,
-        "y_true": y,
+        "split": "validation",
+        "success": y,
         "p_success": p,
-        "y_pred": pred,
+        "predicted_success": pred,
     }).to_csv(f"val_predictions_{name}.csv", index=False)
 
     tn, fp, fn, tp = confusion_matrix(y, pred, labels=[0, 1]).ravel()
