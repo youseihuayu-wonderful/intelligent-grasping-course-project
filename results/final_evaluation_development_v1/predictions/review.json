@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "artifact_path": "results/logistic_baseline_v1/model.joblib",
+      "artifact_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "logistic_reference",
+      "output_kind": "probability",
+      "source_files": {
+        "baseline.py": "66d29a4887391af977eb30263761747dea5311782c22465eec3487369e6f92f8",
+        "evaluation_statistics.py": "99fc4c3a5eee7329bfe842cb50029ee259c75ec4d7f73e0abfa0c1378b60c620"
+      }
+    }
+  ],
+  "purpose": "development",
+  "review_basis": "Known assistant-created immutable reference and records/reference_prediction_replay.json. Source inventory pins the current reviewed adapter; it does not certify new training or arbitrary pickle safety.",
+  "reviewed_by": "Assistant-reviewed known development reference; not a final-model freeze",
+  "schema_version": 1
+}

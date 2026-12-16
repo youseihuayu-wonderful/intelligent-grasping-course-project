@@ -1,0 +1,9 @@
+{
+  "batch": "results/final_evaluation_development_v1/export/batch",
+  "final_plan_opened": false,
+  "labels": "results/final_evaluation_development_v1/export/labels/labels.csv",
+  "labels_sha256": "0a8a79fd9f0304454d1d66f0028b649cce6017f99eb75ecc92ae93ed8f0d2fc0",
+  "new_simulation_trials": 0,
+  "purpose": "development",
+  "rows": 320
+}

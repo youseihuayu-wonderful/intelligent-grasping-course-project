@@ -1,0 +1,6 @@
+Command: python -m unittest tests.test_final_model_review tests.test_evaluation_statistics tests.test_final_evaluation tests.test_baseline tests.test_evaluate_models tests.test_evaluation_uncertainty tests.test_evaluation_submission tests.test_data_access tests.test_prepare_lr_rf_models tests.test_lr_rf_development
+..............................................................................................................
+----------------------------------------------------------------------
+Ran 110 tests in 6.433s
+
+OK

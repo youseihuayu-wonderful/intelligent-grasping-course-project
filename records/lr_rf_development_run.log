@@ -1,0 +1,17 @@
+Command: python run_lr_rf_development.py --model-cache <external-model-cache> --output results/lr_rf_development_v1 --commitment records/lr_rf_development_v1_commitment.json
+{
+  "status": "completed_public_lr_rf_rehearsal",
+  "rows_per_model": 320,
+  "groups": 20,
+  "models": [
+    "logistic_reference",
+    "random_forest"
+  ],
+  "class_support": {
+    "1": 140,
+    "0": 180
+  },
+  "models_trained": 0,
+  "new_simulation_trials": 0,
+  "sealed_final_inputs_accessed": false
+}
