@@ -1,93 +1,217 @@
-# Intelligent Grasping — Course Project
+# Intelligent Grasping
 
-A lightweight, reproducible machine-learning foundation for predicting whether a simulated Panda grasp will succeed. This repository supplies a frozen CSV, shared evaluation rules and executed Logistic and LASSO-selector-plus-Logistic reference routes, including a nested sparse-feature exploration. Training remains CSV-only; the recorded demonstration below links to the separate live simulation runtime. Assistant-produced reference work is disclosed, not presented as independently authored student submissions.
+**Predicting Success and Selecting Approach Speeds of Robotic Arms**  
+EECE 5644 · Machine Learning · Fall 2026  
+Shihua Yu · Francesco Di Mise · Matthew Mikalsen · Benjamin Heep
 
-## Simulation demo
-
-![Experiment 2: five-object drawer storage](media/experiment-02-five-object-storage.webp)
-
-[Full English video (MP4)](media/experiment-02-five-object-storage-en.mp4) · [Recording source and hashes](media/manifest.json) · [Run the live simulator](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/blob/simulation-delivery-v1/docs/SIMULATIONS.md)
-
-The animation loops through the complete recorded Experiment 2 mission. It uses a fixed controller, not the classifier baseline. Playback is 2×, not physical acceleration. GitHub displays a recording, not live MuJoCo.
+Predict the probability that a robotic **grasp-and-hold** will succeed from an object's properties, initial pose and proposed control settings. The labels come from executed MuJoCo / Franka Panda trials; the classifiers train from a frozen CSV, without running a simulator.
 
 ## Start here
 
-- **[Data quick start — X, y, groups and fixed CV](docs/DATA_ACCESS.md)** — shared loader, fold-local sklearn preprocessing example, and [separate raw train/validation/historical-test CSVs](results/data_access_v1/). Original data, labels and split assignments are unchanged.
-- **[Revised proposal and supplementary study plan — share with the team](docs/proposal/README.md)** — English I–VI proposal and explicit experiment additions; readable Markdown, reviewed PDF, editable Word and LaTeX. Planned work is distinguished from completed evidence.
-- **[Executed LASSO selection + Logistic Regression](results/lasso_logistic_v1/summary.md)** — real 12-candidate grouped CV, fitted model, all coefficients and validation predictions; [reproduce and interpret](docs/MODEL_TRAINING_AND_DELIVERY.md#9-executed-lasso-route), [shared comparison](results/lasso_validation_comparison_v1/summary.md). All 11 raw predictors remain represented; this is not a claim of useful raw-feature reduction.
-- **[Nested fewer-feature Logistic/LASSO comparison](docs/SPARSE_FEATURE_EXPERIMENT.md#executed-results)** — 11-to-5 raw-input refit and conditional OOF uncertainty; feature-quality preservation is not yet established and the final test remains sealed. [LR-only shared validation results](results/sparse_linear_validation_v2/summary.md).
-- **[Download all v1 data as one ZIP](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/refs/heads/main/grasp_dataset_v1.zip)** — complete CSV, fixed splits/CV, source metadata and feature/label documentation; no videos or model artifacts.
-- **[Download the raw v1 CSV](https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/main/data/v1/dataset.csv)** · [Browse the data](data/v1/dataset.csv) · [Frozen manifest](data/v1/manifest.json)
-- [Dataset, feature units, physical labels, and provenance](docs/DATASET.md)
-- **[Data-quality audit: actual findings, raw-evidence traceability and limitations](docs/DATA_QUALITY.md)** — exhaustive recorded-evidence checks with reproducible code; frozen labels and splits unchanged.
-- **[Independent test preregistration and collection handoff](docs/INDEPENDENT_TEST_PROTOCOL.md)** — frozen design; the final test remains sealed and unexecuted.
-- **[Executed development pilot: results, CSV and complete raw evidence](docs/DEVELOPMENT_PILOT.md)** — all 320 attempts audited at every 2 ms physics tick; development-only data, not final-test or classifier performance.
+[Quick start](#install-validate-and-run) · [Data and splits](#frozen-data-and-its-limits) · [Published results](#development-results) · [Proposal and study plan](docs/proposal/README.md) · [Simulation demo](#simulation-demo)
+
 - **[Reviewed models → locked predictions → label scoring](docs/FINAL_EVALUATION.md)** — [LR + original RF rehearsal](docs/LR_RF_DEVELOPMENT.md) on the public 320-trial pilot; trusted model identities, externally retained prediction lock and common scoring. No training, new physics or sealed-final access.
-- **[Unified model evaluation: submission format, verified comparison and uncertainty](docs/UNIFIED_EVALUATION.md)** — one validation-only scorer, strict row/provenance checks, paired group intervals and complete error cases; current real reference is Logistic Regression plus the training-prior baseline.
-- **[Start model work: training, tuning and delivery specification](docs/MODEL_TRAINING_AND_DELIVERY.md)** — B/C/D assignments, predeclared 12-candidate searches per route, fold-local leakage controls and A's acceptance checklist; a plan, not new model results.
-- [Team roles, leakage prevention, metrics, and attribution rules](docs/TEAM_PROTOCOL.md)
-- **[Both original simulations: Experiment 1 and Experiment 2](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/blob/main/docs/SIMULATIONS.md)** — runnable code, assets and authoritative execution evidence remain upstream; this repository mirrors the recorded Experiment 2 demo above.
-
-### Classifier branches
-
-`main` and [`logistic-lasso`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/logistic-lasso) provide LR+LASSO work. [`random-forest`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/random-forest) archives the complete RF snapshot at [`367c033`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb), including original classification/physical-execution evidence and training dependencies. The separate [development rehearsal](docs/LR_RF_DEVELOPMENT.md) uses the reviewed original RF for inference only; it does not restore RF training tools, replace Franco's experiment or rewrite history.
 
 ## Install, validate, and run
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run:
+Prerequisites: **Python 3.12** and [uv](https://docs.astral.sh/uv/getting-started/installation/). The examples use a POSIX shell; Windows users should set the same environment variables in their shell.
 
 ```sh
 git clone https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project.git
 cd intelligent-grasping-course-project
 uv sync --locked
+
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+
 uv run --locked python baseline.py --validate-only
-uv run --locked python baseline.py --output results/logistic_baseline_v1_local
+uv run --locked python data_quickstart.py
+uv run --locked python baseline.py --output results/logistic_baseline_local_001
 ```
-
-The lockfile specifies Python 3.12 and the baseline's NumPy/scikit-learn/SciPy/joblib dependencies. No MuJoCo, simulator assets, pandas, XGBoost, API key, or cloud service is needed. Validation checks the frozen package without fitting, scoring, or creating an output directory. `--data-dir data/v1` can be supplied explicitly; the default resolves to this repository's `data/v1`.
-
-**Every baseline output directory must be new.** Existing directories are refused, not overwritten. Choose another run name when repeating the command; keep the committed reference run separate from local experiments.
 
 ### What the reference baseline does
 
-`baseline.py` uses only the 11 approved pre-grasp predictors. A pipeline learns categorical encoding and numeric scaling inside each training fold, then fits Logistic Regression. It searches `C = [0.1, 1.0, 10.0]` by negative log loss on the frozen three grouped training folds, refits the chosen pipeline on training rows only, and evaluates validation rows. A constant predictor using training success prevalence provides a second reference. The command neither scores nor exports predictions for test rows.
+These commands check the frozen package, demonstrate fold-local preprocessing, then train the historical Logistic reference and score the development validation set. They do not score either test dataset. The baseline searches three C values, not the newer twelve-C comparison plan.
 
-Reference artifacts are linked directly rather than transcribed into a second metric table:
+No MuJoCo, camera, robot, pandas, XGBoost, API key or cloud service is required for this quick start. **Use a new output directory for every run**; existing outputs are refused rather than overwritten. Installation is locked by [pyproject.toml](pyproject.toml) and [uv.lock](uv.lock).
 
-| Artifact | Purpose |
-| --- | --- |
-| [results/logistic_baseline_v1/report.json](results/logistic_baseline_v1/report.json) | Actual CV selection, validation and constant-prior metrics, data hashes, software versions, protocol, and limitations |
-| [results/logistic_baseline_v1/validation_predictions.csv](results/logistic_baseline_v1/validation_predictions.csv) | Row-level validation labels and probabilities |
-| [results/logistic_baseline_v1/cv_results.csv](results/logistic_baseline_v1/cv_results.csv) | Candidate search results |
-| [results/logistic_baseline_v1/model.joblib](results/logistic_baseline_v1/model.joblib) | Fitted preprocessing and classifier; load only trusted model files |
+## What's in this repo
 
-The shared prediction interface is `row_index,trial_id,group_id,split,success,p_success,predicted_success`. `p_success` means probability of class **1**; predict success when `p_success >= 0.5`, including ties. Required metrics include log loss, Brier score, ROC-AUC for success, balanced accuracy, failure-class-0 recall, and a labelled confusion matrix. See the [full metric contract](docs/TEAM_PROTOCOL.md#shared-evaluation-contract).
+| Path | Contents |
+|---|---|
+| [data/v1/](data/v1/) | Authoritative frozen CSV, split assignments, grouped CV folds and provenance |
+| [grasp_dataset_v1.zip](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/refs/heads/main/grasp_dataset_v1.zip) | Downloadable data package; no videos or fitted models |
+| [data_access.py](data_access.py), [data_quickstart.py](data_quickstart.py) | Shared X / y / groups loader and sklearn preprocessing example |
+| [baseline.py](baseline.py), [train_lasso.py](train_lasso.py) | Executed Logistic and LASSO-selector-plus-Logistic reference routes |
+| [models/rule_proxy/](models/rule_proxy/) | Physics-inspired probability baseline and disagreement analysis |
+| [evaluation_submission.py](evaluation_submission.py), [evaluate_models.py](evaluate_models.py) | Hash-bound submissions, common validation scoring and group uncertainty |
+| [protocols/](protocols/) | Search settings, feature contract and independent-test design |
+| [results/](results/), [records/](records/) | Published predictions, metrics, CV records, audits and run evidence |
+| [docs/](docs/) | Data definitions, methods, team rules and experiment interpretation |
+| [media/](media/) | Recorded five-object storage demonstration and recording provenance |
+
+The [companion simulation repository](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms) holds the simulator, assets and original execution evidence. This course repository separates data-driven model work from that runtime.
 
 ## Frozen data and its limits
 
-Version **v1** is an unchanged copy of upstream `results/grasp_classifier_five_objects_20261121/dataset.csv` at commit [`7a2c5642113d0d3b9c5b5d5205feda843b2c043a`](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/tree/7a2c5642113d0d3b9c5b5d5205feda843b2c043a). Its SHA-256 is `d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a`.
+Version **v1** contains **3,840 executed trials / 240 condition groups**, equally divided among bowl, bottle, spoon, glass tumbler and pen. Each group contains eight command configurations and two paired execution-error draws; rows are not independent object conditions.
 
-There are **3,840 rows, 240 condition groups, and five target families**: bowl, bottle, spoon, glass, and pen, with 768 rows each. Preserve the upstream row order, group identities, train/validation/test assignments, and CV folds. Labels describe individual **grasp-and-hold**, not completed drawer storage.
+| Partition | Rows | Groups | Use |
+|---|---:|---:|---|
+| [TRAIN](results/data_access_v1/train.csv) | 2,560 | 160 | Fit models and select settings using the three fixed internal CV folds |
+| [Validation](results/data_access_v1/validation.csv) | 640 | 40 | Common development comparison after TRAIN-only selection and refitting |
+| [Historical test](results/data_access_v1/historical_test.csv) | 640 | 40 | Already public and inspected; not for current tuning/scoring or a fresh final claim |
 
-The root-level `grasp_dataset_v1.zip` is a convenient single-file export; `data/v1/` remains the authoritative frozen package. To regenerate and verify a separate copy, run `uv run --locked python package_data.py --output grasp_dataset_v1_local.zip` with a new output filename.
+The separate CSVs are convenient views, not new splits. [Download the raw master CSV](https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/main/data/v1/dataset.csv) or the [complete ZIP](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/raw/refs/heads/main/grasp_dataset_v1.zip). Preserve the original row order, IDs, labels and [CV manifest](data/v1/cv_manifest.json).
 
-**The existing test partition has already been published and inspected. It is a historical reference, not an untouched final test.** Do not use it for tuning. This foundation reports training CV and validation only. A genuinely fresh final performance claim would require newly held-out conditions later; collecting them is not part of the current steps 1–3.
+### Inputs and labels
 
-## How the simulations relate
+| Group | Approved inputs |
+|---|---|
+| Object | `target` (family), `scale`, `mass_kg`, `sliding_friction` |
+| Settled initial state | `x_m`, `y_m`, `yaw_rad` |
+| Proposed commands | `descent_speed_m_s`, `opening_m`, `closing_force_n`, `close_trigger_m` |
 
-The [upstream simulation guide](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/blob/main/docs/SIMULATIONS.md) separates:
+There are **11 raw inputs: ten numeric fields and one categorical family**. Encoding the five families gives fifteen main-effect columns. `target` is the object family; **`success` is the binary label**, not an input. Tracking columns, seeds, execution time and post-grasp diagnostics must not enter a classifier.
 
-1. **Experiment 1:** the first independent five-object grasp-and-hold baseline, with its own source and execution evidence.
-2. **Experiment 2:** the recorded continuous five-object drawer-storage archive, [`experiment-02-five-object-storage`](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/tree/experiment-02-five-object-storage), at commit `7a2c5642113d0d3b9c5b5d5205feda843b2c043a`.
+A positive label requires controller success, bilateral contact, no table support, at least 0.10 m lift and relative-position drift within 0.01 m, continuously for two simulated seconds. It describes grasp-and-hold, not completed drawer storage. Speed and force fields are commands, not measured constant TCP speed or contact force.
 
-Experiment 2 is fixed-controller engineering evidence, not a new classifier-training batch, not execution driven by this baseline, and not evidence of 100% overall classifier success. Older two-object CSVs and their results are separate historical datasets, not Experiment 1 labels or additional v1 rows. Sharing MuJoCo, Panda, and object assets does not establish predictive generalization across different clutter, poses, or controllers. Recordings illustrate execution; labels come from physical evidence, never animation.
+Use [the shared loader](docs/DATA_ACCESS.md), rather than passing every CSV column to sklearn. [DATASET.md](docs/DATASET.md) documents units, physical ranges and label details; [the data-quality audit](docs/DATA_QUALITY.md) records evidence checks and their limitations.
+
+### Provenance and new evaluation data
+
+The frozen CSV is copied unchanged from upstream `results/grasp_classifier_five_objects_20261121/dataset.csv` at [commit 7a2c564](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/tree/7a2c5642113d0d3b9c5b5d5205feda843b2c043a). Its SHA-256 is `d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a`; [manifest.json](data/v1/manifest.json) binds the package.
+
+- **Development pilot:** [320 executed attempts and audited traces](docs/DEVELOPMENT_PILOT.md), kept separate from v1. These are collection-pipeline evidence, not final-test results.
+- **Independent final test:** [3,840 planned new trials / 240 groups](docs/INDEPENDENT_TEST_PROTOCOL.md), still unexecuted. Freeze accepted models before collection, lock predictions before joining labels, and never tune on final outcomes.
+
+To regenerate a separate data ZIP without replacing the committed package:
+
+```sh
+uv run --locked python package_data.py --output grasp_dataset_v1_local_001.zip
+```
+
+## Models and cross-validation
+
+| Route | Method | Published implementation / status |
+|---|---|---|
+| Full-feature Logistic | Encoded, standardized inputs → L2 Logistic | [Historical three-C reference](results/logistic_baseline_v1/report.json) |
+| LASSO + Logistic | Fold-local squared-loss LASSO screening → L2 Logistic | [Executed twelve-combination search](results/lasso_logistic_v1/summary.md) |
+| Compact-feature exploration | Nested full / sparse / speed-only / object-only comparisons | [Separate exploratory protocol and results](docs/SPARSE_FEATURE_EXPERIMENT.md#executed-results) |
+| Random Forest | Original candidate-8 forest as the designated reference | [Accepted proxy/RF comparison](docs/RULE_VS_RF_RESULTS.md); training archive linked below |
+| Physical proxy | Log friction–force–mass ratio → scaled L2 Logistic | [Accepted implementation and results](models/rule_proxy/) |
+| L1 Logistic interactions | Main effects versus main effects + 45 numeric pairwise products | [Matt's PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5); integration pending |
+| XGBoost | Boosted-tree baseline and parameter search | [Ben's PR #3](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3); integration pending |
+| TabICLv2 | Pretrained tabular transformer; TRAIN-only in-context learning with fixed neural weights | [Shihua's PR #8](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/8); draft, integration pending |
+
+**Common procedure:** use the same TRAIN rows and three grouped folds; fit encoding, scaling and feature selection only within the fitting fold; minimize mean held-out-fold log loss; then refit on all TRAIN rows and evaluate the same 640 validation rows. Do not regenerate random row-wise splits or refit on TRAIN + validation.
+
+The [machine-readable plan](protocols/model_training_v1.json) and [training/delivery specification](docs/MODEL_TRAINING_AND_DELIVERY.md) define candidate ordering, seeds, thread settings and required evidence. Historical and later searches have different budgets; twelve candidates do not imply equal compute.
+
+**LASSO screening is not L1 Logistic Regression.** The original LASSO route retains fourteen encoded columns while all eleven raw inputs remain represented. A later five-input refit is exploratory and has not established preserved predictive quality; see the [LR-only sparse comparison](results/sparse_linear_validation_v2/summary.md).
+
+### Classifier branches
+
+[`logistic-lasso`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/logistic-lasso) preserves linear-model work. [`random-forest`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/random-forest) archives the complete RF snapshot at [367c033](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb), including its original comparison, baseline and physical-execution dependencies. The accepted proxy/RF comparison is also available on `main`; this does not mean the archived forest was newly retrained here. The separate [development rehearsal](docs/LR_RF_DEVELOPMENT.md) uses the reviewed original RF for inference only; it does not restore RF training tools, replace Franco's experiment or rewrite history.
+
+## Run additional experiments
+
+After the quick-start setup, use fresh output names:
+
+```sh
+# Original LASSO-selector-plus-Logistic route
+uv run --locked python train_lasso.py --output results/lasso_logistic_local_001
+
+# Physics-inspired probability baseline; requires clean, committed tracked sources
+uv run --locked python -m models.rule_proxy.train --output results/rule_proxy_local_001
+```
+
+XGBoost and TabICLv2 are **not** in the root lockfile; their method-specific environments and artifacts must be reviewed before integration. The root quick start trains neither extension. Local repair runs or PR experiments must not be described as already merged results.
+
+To recompute the published Logistic/LASSO comparison from committed predictions, without loading model binaries:
+
+```sh
+uv run --locked python evaluate_models.py \
+  --submission submissions/logistic_baseline_v1.json \
+  --submission submissions/lasso_logistic_v1.json \
+  --reference logistic \
+  --output results/validation_comparison_local_001
+```
+
+For a newly trained model, first create a hash-bound submission with [evaluation_submission.py](evaluation_submission.py); [UNIFIED_EVALUATION.md](docs/UNIFIED_EVALUATION.md) gives the commands and schema checks.
+
+## Outputs
+
+| Artifact | What to inspect |
+|---|---|
+| `report.json` | Selected settings, validation metrics, source/data hashes and software versions |
+| `model.joblib` | Fitted preprocessing, any selection and classifier; load only trusted serialized files |
+| `validation_predictions.csv` | Authoritative trial identities, labels, unrounded probabilities and decisions |
+| `cv_results.csv` / `cv_results.json` | Candidate settings and per-fold selection evidence |
+| `feature_selection.csv` | LASSO coefficient names and retained-column records, where applicable |
+| Evaluator output | Common comparison, calibration bins, family metrics, paired group uncertainty and error cases |
+
+For example, the [Logistic reference directory](results/logistic_baseline_v1/) and [LASSO directory](results/lasso_logistic_v1/) contain their actual files. Keep source, environment and console logs with every new run; output formats and minimum handoff requirements are in the [delivery specification](docs/MODEL_TRAINING_AND_DELIVERY.md#5-required-delivery-and-run-record).
+
+The prediction CSV columns are exactly:
+
+```text
+row_index,trial_id,group_id,split,success,p_success,predicted_success
+```
+
+Use global row IDs, class-1 probability and `p_success >= 0.5`, including ties. Primary metric: **log loss**. Secondary metrics: Brier score, ROC-AUC, balanced accuracy, failure-class-0 recall and labelled confusion matrices. Uncertainty resamples whole condition groups, not independent rows.
+
+## Development results
+
+Rounded overview of **the same 640 development-validation trials / 40 groups**:
+
+| Model / reference | Log loss ↓ | ROC-AUC ↑ | Authoritative evidence |
+|---|---:|---:|---|
+| TRAIN-only constant prior | 0.6698 | 0.5000 | [Common comparison](results/rule_vs_rf_v1/comparison.csv) |
+| Full L2 Logistic, historical | 0.4940 | 0.8382 | [Run report](results/logistic_baseline_v1/report.json) |
+| LASSO selector + L2 Logistic | 0.4942 | 0.8380 | [Run report](results/lasso_logistic_v1/report.json) |
+| Original Random Forest | 0.4235 | 0.8923 | [Accepted comparison](results/rule_vs_rf_v1/comparison.csv) |
+| Physical proxy + L2 Logistic | 0.5571 | 0.7863 | [Run report](results/rule_proxy_v1/report.json) |
+
+The forest has lower point-estimate loss than this simple proxy. The original LASSO route does not remove a raw predictor or demonstrate an improvement over full Logistic. Different search budgets and repeated validation inspection prevent treating this table as an equal-budget final ranking.
+
+These are **classifier scores, not newly executed robot success rates or speedups**. Final independent-test and configuration-policy execution results are not yet available. The L1, XGBoost and TabICLv2 branch results remain separate until their handoffs are integrated.
+
+For deeper analysis: [proxy/RF findings and disagreements](docs/RULE_VS_RF_RESULTS.md), [RF reproduction audit](docs/RF_REPRODUCTION_AUDIT.md), [audit conclusion](results/rf_reproduction_audit_6c7d376/audit_conclusion.json), and [feature-subset exploration](docs/SPARSE_FEATURE_EXPERIMENT.md).
+
+## Simulation demo
+
+![Experiment 2: five-object drawer storage](media/experiment-02-five-object-storage.webp)
+
+[Full English MP4](media/experiment-02-five-object-storage-en.mp4) · [Recording source and hashes](media/manifest.json) · [Live simulator instructions](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/blob/simulation-delivery-v1/docs/SIMULATIONS.md)
+
+This is a recording of fixed-controller five-object drawer storage. Playback is **2×**, not measured physical acceleration; GitHub is not running live MuJoCo. It illustrates the environment, not classifier-selected execution.
+
+### How the simulations relate
+
+The [upstream guide](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/blob/main/docs/SIMULATIONS.md) separates Experiment 1's independent five-object grasp-and-hold baseline from Experiment 2's continuous storage archive. Experiment 2 is preserved at [experiment-02-five-object-storage](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms/tree/experiment-02-five-object-storage).
+
+The storage demo is not an additional classifier-training batch. Older two-object datasets are separate historical experiments, not extra v1 rows. Shared assets do not establish generalization to clutter, new controllers or different tasks.
 
 ## Team workflow
 
-1. Everyone validates the same frozen v1 package and reproduces the reference baseline before changing a method.
-2. Agree on one feature list, fold manifest, prediction schema, metrics, and tuning budget. Fit all preprocessing and any feature selection on the current training fold only.
-3. Proposed ownership: **A** data/shared evaluation; **B** Logistic Regression and fold-local LASSO selection; **C** Random Forest; **D** XGBoost. Executed Logistic and LASSO routes on this branch are disclosed references; RF evidence is archived separately as described above, and XGBoost has not been trained in this checkout. Members must follow the course's actual source-reuse and AI-assistance rules.
-4. Work in branches and review changes with run commands, dependency versions, data hashes, and actual validation artifacts. Never silently change shared data, splits, labels, or metrics.
-5. Cite reused upstream code/results and disclose AI assistance and collaboration as required by the course. Existing implementations and outputs are references, not final student submissions.
+| Member | Responsibility | Current handoff |
+|---|---|---|
+| Shihua Yu | Simulation/data foundation, quality checks, shared evaluation, TabICLv2 comparison, integration and final-test coordination | Shared infrastructure and development evidence published; independent final evaluation pending. [TabICLv2 / PR #8](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/8) (draft; integration pending) |
+| Francesco Di Mise | Physical proxy, RF comparison, reproduction records and disagreement analysis | [PR #4](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/4) merged |
+| Matthew Mikalsen | L1 Logistic main-effect / interaction comparison and coefficient analysis | [PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5), integration pending |
+| Benjamin Heep | XGBoost baseline, tuning and validation | [PR #3](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3), integration pending |
 
-Read [TEAM_PROTOCOL.md](docs/TEAM_PROTOCOL.md) before comparing models. In particular, the upstream squared-loss **LASSO selector followed by Logistic Regression** is not L1-penalized Logistic Regression, and LASSO regression outputs are not class probabilities.
+1. Validate the shared package and use the same inputs, group assignments, CV folds and metric definitions.
+2. Develop methods in separate branches. Preserve actual source, attempts, dependency versions, predictions and logs; review against the [handoff checklist](docs/MODEL_TRAINING_AND_DELIVERY.md#7-as-acceptance-gate-and-final-test-boundary).
+3. Agree on the final model roster and freeze complete artifacts, preprocessing, selected settings and thresholds before final collection. Do not substitute L1 Logistic for the distinct LASSO-selector-plus-L2 route.
+4. Lock final predictions before joining labels. Changes made after seeing final outcomes are exploratory follow-up, not another untouched final evaluation.
+5. Each member contributes and reviews their method/results interpretation for the report and presentation. The [proposal and supplementary plan](docs/proposal/README.md) distinguish commitments from executed evidence.
+
+## Known limitations and sources
+
+- The study uses simulator-known properties, five rigid geometry families and one controller. It does not test visual recognition, unseen geometry families, glass fracture, deformable objects or real-robot transfer.
+- Related commands and paired disturbances share condition groups. Recorded-evidence consistency is not a guarantee of simulator physics accuracy or deployment success.
+- Probability quality, classification accuracy and executed task performance are different questions. A compact feature refit is not automatically a stable subset or a measured inference-cost saving.
+- The old public test and repeatedly inspected validation data cannot replace the registered fresh final evaluation. [Independent-test protocol](docs/INDEPENDENT_TEST_PROTOCOL.md).
+- Source and data provenance remain in [DATASET.md](docs/DATASET.md), [TEAM_PROTOCOL.md](docs/TEAM_PROTOCOL.md) and the [companion simulator](https://github.com/youseihuayu-wonderful/Intelligent-Grasping-Predicting-Success-and-Selecting-Approach-Speeds-of-Robotic-Arms). Reference implementations and some maintenance are assistant-produced, not independently authored student submissions; follow the course's actual reuse, collaboration and AI-disclosure rules.
