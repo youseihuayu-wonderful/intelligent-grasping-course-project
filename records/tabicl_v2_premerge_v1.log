@@ -1,0 +1,368 @@
+# Fresh premerge verification; no course-data model fitting or full neural validation replay.
+
+## Current method preflight
+$ uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --validate-only
+{
+  "status": "validated_not_fitted",
+  "protocol_id": "tabicl_v2_comparison_v1",
+  "candidates": [
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 1.3
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 1.3
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 1.3
+    }
+  ],
+  "evidence": {
+    "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+    "environment_lock_sha256": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+    "versions": {
+      "numpy": "2.5.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "cloudpickle": "3.1.3",
+      "narwhals": "2.29.0",
+      "threadpoolctl": "3.8.0",
+      "tabicl": "2.2.1",
+      "torch": "2.9.1",
+      "psutil": "7.2.2",
+      "huggingface-hub": "2.7.0",
+      "einops": "0.8.2",
+      "python": "3.12.12"
+    },
+    "tabicl_source": {
+      "url": "https://github.com/soda-inria/tabicl.git",
+      "vcs_info": {
+        "vcs": "git",
+        "commit_id": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+        "requested_revision": "5cbfd7911897f727e858bafab0ebc4eca513a97c"
+      }
+    },
+    "checkpoint": {
+      "path": "environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "fingerprint": {
+        "size": 110368038,
+        "mtime_ns": 1797103312640773989,
+        "device": 16777229,
+        "inode": 17001106
+      }
+    },
+    "source_hashes": {
+      "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+      "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+      "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+      "protocols/tabicl_v2_comparison_v1.json": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+      "environments/tabicl_v2/pyproject.toml": "89f6287e704878851d234374a4212a0f63eecbd6cfd21477ee13d6a309cff7db",
+      "environments/tabicl_v2/uv.lock": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+      "models/tabicl_v2/__init__.py": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6",
+      "models/tabicl_v2/config.py": "2c350f4239f05247aad2b7963767c4632df38287526e45025cf14bee7c2fc2cd",
+      "models/tabicl_v2/cv.py": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2",
+      "models/tabicl_v2/execution.py": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70",
+      "models/tabicl_v2/pipeline.py": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c",
+      "models/tabicl_v2/train.py": "70f6fad752846bccb508a908d260c3ce5e4788f456c0bf21908944617c8e80fc",
+      "models/tabicl_v2/worker.py": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f"
+    },
+    "data_audit": {
+      "counts": {
+        "train": {
+          "rows": 2560,
+          "groups": 160,
+          "successes": 1109,
+          "failures": 1451
+        },
+        "validation": {
+          "rows": 640,
+          "groups": 40,
+          "successes": 243,
+          "failures": 397
+        },
+        "test": {
+          "rows": 640,
+          "groups": 40,
+          "successes": 217,
+          "failures": 423
+        }
+      },
+      "sha256": {
+        "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+        "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+        "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+        "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+      },
+      "cv_folds": 3,
+      "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+      "historical_test_already_inspected": true
+    },
+    "platform": {
+      "system": "Darwin",
+      "release": "25.6.0",
+      "machine": "arm64",
+      "processor": "Apple M5 Pro",
+      "physical_cpus": 15,
+      "logical_cpus": 15,
+      "physical_memory_bytes": 51539607552
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  }
+}
+
+## TabICL focused tests
+$ TABICL_REAL_CHECKPOINT_TESTS=1 uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p test_tabicl_*.py -v
+test_cuda_or_unlocked_local_builds_are_rejected_before_use (test_tabicl_config.PlatformBuildTests.test_cuda_or_unlocked_local_builds_are_rejected_before_use) ... ok
+test_locked_platform_builds_preserve_complete_version_evidence (test_tabicl_config.PlatformBuildTests.test_locked_platform_builds_preserve_complete_version_evidence) ... ok
+test_aggregate_scores_must_match_individual_worker_results (test_tabicl_cv.CVHandoffTests.test_aggregate_scores_must_match_individual_worker_results) ... ok
+test_changed_or_missing_prediction_artifacts_fail_before_refitting (test_tabicl_cv.CVHandoffTests.test_changed_or_missing_prediction_artifacts_fail_before_refitting) ... ok
+test_changed_source_environment_data_hardware_or_checkpoint_cannot_reuse_cv (test_tabicl_cv.CVHandoffTests.test_changed_source_environment_data_hardware_or_checkpoint_cannot_reuse_cv) ... ok
+test_complete_selection_can_be_reused_after_checkpoint_file_relocation (test_tabicl_cv.CVHandoffTests.test_complete_selection_can_be_reused_after_checkpoint_file_relocation) ... ok
+test_failed_or_validation_inspected_runs_are_rejected (test_tabicl_cv.CVHandoffTests.test_failed_or_validation_inspected_runs_are_rejected) ... ok
+test_partial_fold_records_are_not_promoted_even_with_fresh_hashes (test_tabicl_cv.CVHandoffTests.test_partial_fold_records_are_not_promoted_even_with_fresh_hashes) ... ok
+test_refit_output_cannot_change_its_external_cv_source (test_tabicl_cv.CVHandoffTests.test_refit_output_cannot_change_its_external_cv_source) ... ok
+test_selected_index_is_recomputed_instead_of_trusted_from_metadata (test_tabicl_cv.CVHandoffTests.test_selected_index_is_recomputed_instead_of_trusted_from_metadata) ... ok
+test_unregistered_manifest_paths_are_rejected_before_opening_them (test_tabicl_cv.CVHandoffTests.test_unregistered_manifest_paths_are_rejected_before_opening_them) ... ok
+test_descendant_memory_counts_towards_cap_and_is_cleaned_up (test_tabicl_execution.TabiclExecutionTests.test_descendant_memory_counts_towards_cap_and_is_cleaned_up) ... ok
+test_existing_log_is_not_overwritten_and_worker_is_not_started (test_tabicl_execution.TabiclExecutionTests.test_existing_log_is_not_overwritten_and_worker_is_not_started) ... ok
+test_failure_cleans_descendant_even_when_leader_exits_between_samples (test_tabicl_execution.TabiclExecutionTests.test_failure_cleans_descendant_even_when_leader_exits_between_samples) ... ok
+test_interruption_cleans_tree_and_restores_signal_handler (test_tabicl_execution.TabiclExecutionTests.test_interruption_cleans_tree_and_restores_signal_handler) ... ok
+test_launch_failure_preserves_evidence_and_exclusive_log (test_tabicl_execution.TabiclExecutionTests.test_launch_failure_preserves_evidence_and_exclusive_log) ... ok
+test_nonzero_exit_retains_stderr_and_return_code (test_tabicl_execution.TabiclExecutionTests.test_nonzero_exit_retains_stderr_and_return_code) ... ok
+test_success_combines_logs_and_preserves_environment_cwd_and_literal_args (test_tabicl_execution.TabiclExecutionTests.test_success_combines_logs_and_preserves_environment_cwd_and_literal_args) ... ok
+test_successful_leader_cannot_leave_a_silent_background_worker (test_tabicl_execution.TabiclExecutionTests.test_successful_leader_cannot_leave_a_silent_background_worker) ... ok
+test_timeout_kills_stubborn_descendants_and_reaps_worker (test_tabicl_execution.TabiclExecutionTests.test_timeout_kills_stubborn_descendants_and_reaps_worker) ... ok
+test_all_component_hashes_are_checked_before_either_pickle (test_tabicl_pipeline.BundleIntegrityTests.test_all_component_hashes_are_checked_before_either_pickle) ... ok
+test_missing_or_extra_archive_members_and_bad_sizes_are_rejected (test_tabicl_pipeline.BundleIntegrityTests.test_missing_or_extra_archive_members_and_bad_sizes_are_rejected) ... ok
+test_outer_hash_mismatch_rejected_without_deserializing (test_tabicl_pipeline.BundleIntegrityTests.test_outer_hash_mismatch_rejected_without_deserializing) ... ok
+test_requested_replay_fails_instead_of_skipping_missing_prerequisites (test_tabicl_pipeline.CheckpointGateTests.test_requested_replay_fails_instead_of_skipping_missing_prerequisites) ... ok
+test_empty_query_never_needs_a_fitted_estimator (test_tabicl_pipeline.GuardAndBatchTests.test_empty_query_never_needs_a_fitted_estimator) ... ok
+test_encoder_learns_only_context_categories_without_scaling_or_row_copies (test_tabicl_pipeline.GuardAndBatchTests.test_encoder_learns_only_context_categories_without_scaling_or_row_copies) ... ok
+test_guard_rejects_extra_missing_and_non_numeric_predictors (test_tabicl_pipeline.GuardAndBatchTests.test_guard_rejects_extra_missing_and_non_numeric_predictors) ... ok
+test_invalid_context_labels_fail_before_optional_model_loading (test_tabicl_pipeline.GuardAndBatchTests.test_invalid_context_labels_fail_before_optional_model_loading) ... ok
+test_missing_checkpoint_and_download_override_are_rejected (test_tabicl_pipeline.GuardAndBatchTests.test_missing_checkpoint_and_download_override_are_rejected) ... ok
+test_real_estimator_chunking_preserves_order_and_final_partial_chunk (test_tabicl_pipeline.GuardAndBatchTests.test_real_estimator_chunking_preserves_order_and_final_partial_chunk) ... ok
+test_export_retains_nonmonotonic_original_identities_train_split_and_ties (test_tabicl_pipeline.PredictionExportTests.test_export_retains_nonmonotonic_original_identities_train_split_and_ties) ... ok
+test_invalid_partition_or_probability_never_creates_partial_csv (test_tabicl_pipeline.PredictionExportTests.test_invalid_partition_or_probability_never_creates_partial_csv) ... ok
+test_float32_roundoff_is_not_renormalized (test_tabicl_pipeline.ProbabilityTests.test_float32_roundoff_is_not_renormalized) ... ok
+test_rejects_ambiguous_or_nonbinary_class_sets (test_tabicl_pipeline.ProbabilityTests.test_rejects_ambiguous_or_nonbinary_class_sets) ... ok
+test_rejects_invalid_shape_domain_and_row_mass (test_tabicl_pipeline.ProbabilityTests.test_rejects_invalid_shape_domain_and_row_mass) ... ok
+test_selects_positive_class_by_identity_not_position (test_tabicl_pipeline.ProbabilityTests.test_selects_positive_class_by_identity_not_position) ... ok
+test_real_offline_bundle_replay_and_query_independence (test_tabicl_pipeline.RealCheckpointTests.test_real_offline_bundle_replay_and_query_independence) ... ok
+test_incomplete_duplicate_failed_and_nonfinite_folds_cannot_select_a_model (test_tabicl_runner.CandidateSelectionTests.test_incomplete_duplicate_failed_and_nonfinite_folds_cannot_select_a_model) ... ok
+test_parameter_names_are_sorted_and_rightmost_values_change_fastest (test_tabicl_runner.CandidateSelectionTests.test_parameter_names_are_sorted_and_rightmost_values_change_fastest) ... ok
+test_selection_uses_all_folds_and_exact_ties_use_candidate_index (test_tabicl_runner.CandidateSelectionTests.test_selection_uses_all_folds_and_exact_ties_use_candidate_index) ... ok
+test_fixture_keeps_complete_fit_groups_and_only_held_out_train_queries (test_tabicl_runner.FrozenSmokeTests.test_fixture_keeps_complete_fit_groups_and_only_held_out_train_queries) ... ok
+test_fixture_membership_does_not_consult_outcomes (test_tabicl_runner.FrozenSmokeTests.test_fixture_membership_does_not_consult_outcomes) ... ok
+test_invalid_cli_combinations_fail_before_fitting_or_output_creation (test_tabicl_runner.RunnerBoundaryTests.test_invalid_cli_combinations_fail_before_fitting_or_output_creation) ... ok
+test_new_outputs_are_exclusive_and_source_directories_are_rejected (test_tabicl_runner.RunnerBoundaryTests.test_new_outputs_are_exclusive_and_source_directories_are_rejected) ... ok
+test_phase_guards_block_validation_or_duplicate_search_jobs (test_tabicl_runner.RunnerBoundaryTests.test_phase_guards_block_validation_or_duplicate_search_jobs) ... ok
+test_worker_network_guard_blocks_dns_and_socket_connections (test_tabicl_runner.RunnerBoundaryTests.test_worker_network_guard_blocks_dns_and_socket_connections) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 8.011s
+
+OK
+
+## Shared baseline preflight
+$ uv run --offline --locked python baseline.py --validate-only
+{
+  "counts": {
+    "train": {
+      "rows": 2560,
+      "groups": 160,
+      "successes": 1109,
+      "failures": 1451
+    },
+    "validation": {
+      "rows": 640,
+      "groups": 40,
+      "successes": 243,
+      "failures": 397
+    },
+    "test": {
+      "rows": 640,
+      "groups": 40,
+      "successes": 217,
+      "failures": 423
+    }
+  },
+  "sha256": {
+    "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+  },
+  "cv_folds": 3,
+  "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+  "historical_test_already_inspected": true
+}
+
+## Shared boundary tests
+$ uv run --offline --locked python - (five explicitly selected unittest modules; exact source in the JSON record)
+test_corrupt_frozen_csv_is_rejected (test_baseline.BaselineBoundaryTests.test_corrupt_frozen_csv_is_rejected) ... ok
+test_cv_rejects_group_overlap_and_repeated_validation (test_baseline.BaselineBoundaryTests.test_cv_rejects_group_overlap_and_repeated_validation) ... ok
+test_failure_recall_and_undefined_metrics (test_baseline.BaselineBoundaryTests.test_failure_recall_and_undefined_metrics) ... ok
+test_global_cv_ids_are_remapped_not_used_as_offsets (test_baseline.BaselineBoundaryTests.test_global_cv_ids_are_remapped_not_used_as_offsets) ... ok
+test_partition_group_leakage_is_rejected (test_baseline.BaselineBoundaryTests.test_partition_group_leakage_is_rejected) ... ok
+test_protected_columns_never_become_features (test_baseline.BaselineBoundaryTests.test_protected_columns_never_become_features) ... ok
+test_export_does_not_overwrite_or_write_inside_frozen_inputs (test_data_access.DataAccessTests.test_export_does_not_overwrite_or_write_inside_frozen_inputs) ... ok
+test_labels_metadata_and_features_keep_original_filtered_row_order (test_data_access.DataAccessTests.test_labels_metadata_and_features_keep_original_filtered_row_order) ... ok
+test_loader_separates_outcomes_and_metadata_from_model_inputs (test_data_access.DataAccessTests.test_loader_separates_outcomes_and_metadata_from_model_inputs) ... ok
+test_preprocessing_does_not_learn_held_out_category_or_statistics (test_data_access.DataAccessTests.test_preprocessing_does_not_learn_held_out_category_or_statistics) ... ok
+test_returned_cv_indexes_match_global_manifest_rows_after_filtering (test_data_access.DataAccessTests.test_returned_cv_indexes_match_global_manifest_rows_after_filtering) ... ok
+test_split_exports_preserve_every_source_row_and_are_reproducible (test_data_access.DataAccessTests.test_split_exports_preserve_every_source_row_and_are_reproducible) ... ok
+test_authoritative_identity_and_label_cannot_be_changed (test_evaluation_submission.SubmissionTests.test_authoritative_identity_and_label_cannot_be_changed) ... ok
+test_authoritative_rows_must_be_nonempty_unique_and_validation_only (test_evaluation_submission.SubmissionTests.test_authoritative_rows_must_be_nonempty_unique_and_validation_only) ... ok
+test_bad_csv_header_cells_encoding_and_quotes_are_rejected (test_evaluation_submission.SubmissionTests.test_bad_csv_header_cells_encoding_and_quotes_are_rejected) ... ok
+test_cli_existing_output_is_rejected_before_package_access (test_evaluation_submission.SubmissionTests.test_cli_existing_output_is_rejected_before_package_access) ... ok
+test_corrupt_or_ambiguous_json_is_rejected_even_when_hash_bound (test_evaluation_submission.SubmissionTests.test_corrupt_or_ambiguous_json_is_rejected_even_when_hash_bound) ... ok
+test_create_is_portable_and_checks_before_writing (test_evaluation_submission.SubmissionTests.test_create_is_portable_and_checks_before_writing) ... ok
+test_create_refuses_overwrite_symlink_frozen_data_and_reference_runs (test_evaluation_submission.SubmissionTests.test_create_refuses_overwrite_symlink_frozen_data_and_reference_runs) ... ok
+test_every_bound_file_hash_is_checked (test_evaluation_submission.SubmissionTests.test_every_bound_file_hash_is_checked) ... ok
+test_frozen_data_split_fold_and_optional_manifest_hash_drift (test_evaluation_submission.SubmissionTests.test_frozen_data_split_fold_and_optional_manifest_hash_drift) ... ok
+test_invalid_probabilities_binary_predictions_and_ties (test_evaluation_submission.SubmissionTests.test_invalid_probabilities_binary_predictions_and_ties) ... ok
+test_manifest_paths_and_digest_declarations_are_strict (test_evaluation_submission.SubmissionTests.test_manifest_paths_and_digest_declarations_are_strict) ... ok
+test_missing_duplicate_and_nonvalidation_trials_are_rejected (test_evaluation_submission.SubmissionTests.test_missing_duplicate_and_nonvalidation_trials_are_rejected) ... ok
+test_missing_or_invalid_required_metadata_is_rejected (test_evaluation_submission.SubmissionTests.test_missing_or_invalid_required_metadata_is_rejected) ... ok
+test_model_ids_and_manifest_schema_are_strict (test_evaluation_submission.SubmissionTests.test_model_ids_and_manifest_schema_are_strict) ... ok
+test_optional_reported_metrics_are_recomputed_with_strict_tolerance (test_evaluation_submission.SubmissionTests.test_optional_reported_metrics_are_recomputed_with_strict_tolerance) ... ok
+test_protocol_and_feature_order_drift_is_rejected (test_evaluation_submission.SubmissionTests.test_protocol_and_feature_order_drift_is_rejected) ... ok
+test_shuffled_rows_are_aligned_by_trial_not_file_position (test_evaluation_submission.SubmissionTests.test_shuffled_rows_are_aligned_by_trial_not_file_position) ... ok
+test_single_class_undefined_metrics_must_match (test_evaluation_submission.SubmissionTests.test_single_class_undefined_metrics_must_match) ... ok
+test_all_error_cases_use_authoritative_labels_and_success_ties (test_evaluate_models.UnifiedEvaluationDiagnosticsTests.test_all_error_cases_use_authoritative_labels_and_success_ties) ... ok
+test_calibration_edges_and_empty_bins_are_unambiguous (test_evaluate_models.UnifiedEvaluationDiagnosticsTests.test_calibration_edges_and_empty_bins_are_unambiguous) ... ok
+test_diagnostics_cannot_silently_score_test_rows (test_evaluate_models.UnifiedEvaluationDiagnosticsTests.test_diagnostics_cannot_silently_score_test_rows) ... ok
+test_invalid_probabilities_and_alignment_are_rejected (test_evaluate_models.UnifiedEvaluationDiagnosticsTests.test_invalid_probabilities_and_alignment_are_rejected) ... ok
+test_results_cannot_overwrite_or_enter_frozen_locations (test_evaluate_models.UnifiedEvaluationDiagnosticsTests.test_results_cannot_overwrite_or_enter_frozen_locations) ... ok
+test_wrong_probability_endpoints_have_finite_defined_log_loss (test_evaluate_models.UnifiedEvaluationDiagnosticsTests.test_wrong_probability_endpoints_have_finite_defined_log_loss) ... ok
+test_all_undefined_metrics_stay_null_and_failure_only_support_is_defined (test_evaluation_uncertainty.GroupedBootstrapTests.test_all_undefined_metrics_stay_null_and_failure_only_support_is_defined) ... ok
+test_conditional_intervals_count_single_class_replicates (test_evaluation_uncertainty.GroupedBootstrapTests.test_conditional_intervals_count_single_class_replicates) ... ok
+test_exact_probability_endpoints_are_valid_without_clipping_inputs (test_evaluation_uncertainty.GroupedBootstrapTests.test_exact_probability_endpoints_are_valid_without_clipping_inputs) ... ok
+test_hand_computable_metrics_and_candidate_minus_reference (test_evaluation_uncertainty.GroupedBootstrapTests.test_hand_computable_metrics_and_candidate_minus_reference) ... ok
+test_invalid_groups_families_partitions_and_labels_are_rejected (test_evaluation_uncertainty.GroupedBootstrapTests.test_invalid_groups_families_partitions_and_labels_are_rejected) ... ok
+test_invalid_probabilities_and_model_identifiers_are_rejected (test_evaluation_uncertainty.GroupedBootstrapTests.test_invalid_probabilities_and_model_identifiers_are_rejected) ... ok
+test_seed_and_resample_count_require_positive_nonboolean_integers (test_evaluation_uncertainty.GroupedBootstrapTests.test_seed_and_resample_count_require_positive_nonboolean_integers) ... ok
+test_unequal_size_groups_and_family_counts_preserved_for_all_models (test_evaluation_uncertainty.GroupedBootstrapTests.test_unequal_size_groups_and_family_counts_preserved_for_all_models) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.692s
+
+OK
+
+## Shared saved-prediction comparison
+$ uv run --offline --locked python evaluate_models.py (six submissions including the v2 TabICL delivery manifests; exact argv in the JSON record)
+{
+  "status": "passed_validation_prediction_and_metric_checks",
+  "support": {
+    "rows": 640,
+    "groups": 40,
+    "failures_0": 397,
+    "successes_1": 243
+  },
+  "models": {
+    "constant_train_prior": {
+      "log_loss": 0.6698121072842929,
+      "brier": 0.23838882446289061,
+      "roc_auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "failure_recall": 1.0
+    },
+    "lasso_logistic": {
+      "log_loss": 0.4941780309964766,
+      "brier": 0.1635783377612221,
+      "roc_auc": 0.8379772159509077,
+      "balanced_accuracy": 0.7135460397425133,
+      "failure_recall": 0.871536523929471
+    },
+    "logistic": {
+      "log_loss": 0.49400918341243527,
+      "brier": 0.16358147344570706,
+      "roc_auc": 0.838225995376849,
+      "balanced_accuracy": 0.7094308134050646,
+      "failure_recall": 0.871536523929471
+    },
+    "random_forest": {
+      "log_loss": 0.42351435021973166,
+      "brier": 0.13579764975369552,
+      "roc_auc": 0.8922940572814628,
+      "balanced_accuracy": 0.7917353401540359,
+      "failure_recall": 0.871536523929471
+    },
+    "rule_proxy": {
+      "log_loss": 0.5571072002827719,
+      "brier": 0.18897643638579442,
+      "roc_auc": 0.7863451192586373,
+      "balanced_accuracy": 0.6533414186646764,
+      "failure_recall": 0.7758186397984886
+    },
+    "tabicl_v2_fixed": {
+      "log_loss": 0.39961435312683385,
+      "brier": 0.12795135351744363,
+      "roc_auc": 0.894533072114936,
+      "balanced_accuracy": 0.7958505664914846,
+      "failure_recall": 0.871536523929471
+    },
+    "tabicl_v2_tuned": {
+      "log_loss": 0.3999692986106922,
+      "brier": 0.12724025404662895,
+      "roc_auc": 0.894844046397363,
+      "balanced_accuracy": 0.8205419245161758,
+      "failure_recall": 0.871536523929471
+    }
+  },
+  "bootstrap_resamples": 2000,
+  "output": "/var/folders/7b/d1s4j6zs5hv2lpmq_6j6tg8r0000gn/T/tabicl-v2-premerge-z3w6rr5_/comparison"
+}
+

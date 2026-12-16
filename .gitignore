@@ -7,3 +7,9 @@ __pycache__/
 
 # Archived RF weights may remain locally; publish them only on the RF branch.
 /results/random_forest_v1/
+
+# Downloaded TabICL weights and Hub metadata are local setup artifacts.
+/environments/tabicl_v2/checkpoints/
+
+# Self-contained fitted TabICL bundles are delivered as release assets, not Git blobs.
+/results/tabicl_v2_*/models/*/model.zip

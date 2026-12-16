@@ -1,0 +1,97 @@
+{
+  "candidate": "tabicl_v2_tuned",
+  "comparisons": {
+    "constant_train_prior": {
+      "brier": {
+        "estimate": -0.11114857041626167,
+        "lower": -0.13470435778088838,
+        "undefined_resamples": 0,
+        "upper": -0.0875996705364342,
+        "valid_resamples": 2000
+      },
+      "log_loss": {
+        "estimate": -0.26984280867360066,
+        "lower": -0.33356732703414754,
+        "undefined_resamples": 0,
+        "upper": -0.20457760712689566,
+        "valid_resamples": 2000
+      }
+    },
+    "lasso_logistic": {
+      "brier": {
+        "estimate": -0.036338083714593156,
+        "lower": -0.05319188887087594,
+        "undefined_resamples": 0,
+        "upper": -0.02046596846293082,
+        "valid_resamples": 2000
+      },
+      "log_loss": {
+        "estimate": -0.09420873238578442,
+        "lower": -0.1370563406082798,
+        "undefined_resamples": 0,
+        "upper": -0.05424663295048561,
+        "valid_resamples": 2000
+      }
+    },
+    "random_forest": {
+      "brier": {
+        "estimate": -0.008557395707066567,
+        "lower": -0.021443029693400173,
+        "undefined_resamples": 0,
+        "upper": 0.004984195841676893,
+        "valid_resamples": 2000
+      },
+      "log_loss": {
+        "estimate": -0.02354505160903947,
+        "lower": -0.05818731139359254,
+        "undefined_resamples": 0,
+        "upper": 0.014569474816600328,
+        "valid_resamples": 2000
+      }
+    },
+    "rule_proxy": {
+      "brier": {
+        "estimate": -0.061736182339165474,
+        "lower": -0.08248356088641327,
+        "undefined_resamples": 0,
+        "upper": -0.04126449616112138,
+        "valid_resamples": 2000
+      },
+      "log_loss": {
+        "estimate": -0.15713790167207975,
+        "lower": -0.20666897486839542,
+        "undefined_resamples": 0,
+        "upper": -0.10311811746004661,
+        "valid_resamples": 2000
+      }
+    },
+    "tabicl_v2_fixed": {
+      "brier": {
+        "estimate": -0.0007110994708146856,
+        "lower": -0.002720213759809311,
+        "undefined_resamples": 0,
+        "upper": 0.0011855278625344616,
+        "valid_resamples": 2000
+      },
+      "log_loss": {
+        "estimate": 0.0003549454838583377,
+        "lower": -0.005019531800956015,
+        "undefined_resamples": 0,
+        "upper": 0.005699828285360386,
+        "valid_resamples": 2000
+      }
+    }
+  },
+  "computation": "Shared per-group metric means multiplied by group row counts and pooled with the exact saved group draws.",
+  "difference": "candidate minus each named reference; negative favours candidate",
+  "draw_file_sha256": "2e03357db8a59d3e121dd53464bb2687dbb8118f612329d61591db37ebfcb6d1",
+  "interval": "95% percentile, numpy linear quantile; no multiplicity adjustment",
+  "metric_implementation": "baseline.validation_metrics",
+  "metrics": [
+    "log_loss",
+    "brier"
+  ],
+  "resamples": 2000,
+  "seed": 5644,
+  "status": "secondary_descriptive_development_only"
+}

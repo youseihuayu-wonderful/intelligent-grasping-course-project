@@ -1,0 +1,72 @@
+{
+  "candidate_index": 11,
+  "elapsed_seconds": 226.25336300005438,
+  "fit": {
+    "checkpoint_load_seconds": 0.1047847910085693,
+    "classes": [
+      0,
+      1
+    ],
+    "context_rows": 1696,
+    "encoded_feature_names": [
+      "close_trigger_m",
+      "closing_force_n",
+      "descent_speed_m_s",
+      "mass_kg",
+      "opening_m",
+      "scale",
+      "sliding_friction",
+      "target=bottle",
+      "target=bowl",
+      "target=glass",
+      "target=pen",
+      "target=spoon",
+      "x_m",
+      "y_m",
+      "yaw_rad"
+    ],
+    "fit_seconds": 0.1521859170170501
+  },
+  "fold_index": 2,
+  "kind": "fold",
+  "log_loss": 0.46214088639912676,
+  "parameters": {
+    "n_estimators": 32,
+    "softmax_temperature": 1.3
+  },
+  "peak_rss_bytes": 4043456512,
+  "prediction_file": "predictions.csv",
+  "prediction_seconds": 225.48970299999928,
+  "query_rows": 864,
+  "query_split": "train",
+  "resolved_parameters": {
+    "allow_auto_download": false,
+    "average_logits": true,
+    "batch_size": 8,
+    "checkpoint_version": "tabicl-classifier-v2-20260212.ckpt",
+    "class_shuffle_method": "shift",
+    "device": "cpu",
+    "disk_offload_dir": null,
+    "feat_shuffle_method": "latin",
+    "inference_config": null,
+    "kv_cache": false,
+    "model_path": "/private/tmp/intelligent-grasping-tabicl-v2-plan/environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+    "n_estimators": 32,
+    "n_jobs": 1,
+    "norm_methods": [
+      "none",
+      "power"
+    ],
+    "offload_mode": "cpu",
+    "outlier_threshold": 4.0,
+    "random_state": 5644,
+    "softmax_temperature": 1.3,
+    "support_many_classes": true,
+    "use_amp": false,
+    "use_fa3": false,
+    "verbose": false
+  },
+  "status": "completed",
+  "torch_interop_threads": 1,
+  "torch_threads": 1
+}

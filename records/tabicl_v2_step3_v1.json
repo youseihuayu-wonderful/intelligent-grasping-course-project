@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "record_type": "registered_train_only_compatibility_and_resource_smoke",
+  "verified_at_utc": "2026-12-12T20:29:05.950849+00:00",
+  "status": "accepted",
+  "protocol_id": "tabicl_v2_comparison_v1",
+  "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+  "attempts": [
+    {
+      "directory": "results/tabicl_v2_smoke_v1",
+      "source_revision": "0cd0993692eaa25e78ef42bd85c623b7130ff035",
+      "execution_status": "completed",
+      "accepted": false,
+      "reason": "The five correct query rows were emitted in alphabetical family order, violating the declared loader-order policy. Numerical/resource checks passed; raw evidence is retained unchanged."
+    },
+    {
+      "directory": "results/tabicl_v2_smoke_v1_loader_order",
+      "source_revision": "c3efaa79513a0fd305e56b47f06451a491fbd748",
+      "execution_status": "completed",
+      "accepted": true,
+      "reason": "Committed ordering correction; same fixture membership, unchanged protocol/checkpoint/settings, loader-order outputs and all smoke checks verified."
+    }
+  ],
+  "checks_after_ordering_fix": [
+    {
+      "command": "uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p 'test_tabicl_runner.py' -v",
+      "exit_code": 0,
+      "tests_run": 8,
+      "test_seconds": 0.069,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "command": "uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --smoke --output results/tabicl_v2_smoke_v1_loader_order",
+      "exit_code": 0
+    },
+    {
+      "check": "Read-only artifact audit in the pinned environment",
+      "exit_code": 0,
+      "covers": [
+        "committed source hashes and unchanged protocol/frozen inputs",
+        "complete context groups and disjoint held-out queries",
+        "unchanged query membership and original loader order",
+        "prediction CSV schema, identities, labels, finite probabilities and threshold decisions",
+        "query-equivalence tolerance and recorded timing summaries",
+        "resource limits, explicit CPU parameters, warning records and smoke-only outputs"
+      ]
+    }
+  ],
+  "audit": {
+    "status": "passed",
+    "accepted_run": "results/tabicl_v2_smoke_v1_loader_order",
+    "source_revision": "c3efaa79513a0fd305e56b47f06451a491fbd748",
+    "worker_wall_seconds": 17.213213457958773,
+    "parent_run_seconds": 17.256734040973242,
+    "worker_peak_rss_bytes": 843939840,
+    "sampled_tree_peak_rss_bytes": 843939840,
+    "warning_count": 0,
+    "fit": {
+      "checkpoint_load_seconds": 0.1326112499809824,
+      "classes": [
+        0,
+        1
+      ],
+      "context_rows": 320,
+      "encoded_feature_names": [
+        "close_trigger_m",
+        "closing_force_n",
+        "descent_speed_m_s",
+        "mass_kg",
+        "opening_m",
+        "scale",
+        "sliding_friction",
+        "target=bottle",
+        "target=bowl",
+        "target=glass",
+        "target=pen",
+        "target=spoon",
+        "x_m",
+        "y_m",
+        "yaw_rad"
+      ],
+      "fit_seconds": 0.16643020801711828
+    },
+    "first_batch_prediction_seconds": 1.2771830830024555,
+    "timing_repeats": {
+      "singleton_seconds": {
+        "maximum": 1.1845150829758495,
+        "median": 1.1803840409847908,
+        "minimum": 1.1774426249903627,
+        "seconds": [
+          1.1845150829758495,
+          1.1803840409847908,
+          1.1774426249903627
+        ]
+      },
+      "warm_batch_seconds": {
+        "maximum": 1.198585708043538,
+        "median": 1.1979053340037353,
+        "minimum": 1.1925294999964535,
+        "seconds": [
+          1.1925294999964535,
+          1.1979053340037353,
+          1.198585708043538
+        ]
+      }
+    },
+    "query_equivalence": {
+      "reordered_max_absolute_difference": 8.642673492431641e-07,
+      "singleton_max_absolute_difference": 9.238719940185547e-07,
+      "tolerance": {
+        "absolute": 1e-06,
+        "relative": 1e-05
+      }
+    },
+    "context_rows": 320,
+    "context_group_ids": [
+      "group_02058bf064e615e44e36c6b51ea2c2c1abc9a4ee7b38aa3b761898f38eb18ad9",
+      "group_051083093fdea6fc2c7441e3abcc1987e60d5c4638c1e8f5005cdb392f705481",
+      "group_064d51e536d13f6370fa636c4341ddbf0aa32cc5f9bf4ab79f4c3c5c13c6a0ce",
+      "group_0ac766be283b76338644904d024639675e7f8934045763f88eb1468d062fa975",
+      "group_11540bd1b821c5b8b508e85953a0f6f02d627fb14537a2530e8ab423f639082e",
+      "group_1471cc236349a68015510ec5a492139e215eefc685e88c3fdc0fe5e7fd338f31",
+      "group_15c37a4b3ddaf9bb17ec268c0d35437f85ff7a6eeffd93a49616adffe743cf9f",
+      "group_16b44bc2ed54ef9b911a827b95946a050ebf8b3d82bb41b71012b2a1041f9219",
+      "group_1cb39d890e7ba5399bc1ec17445e596c3b4c28f214735b1f4869b797872be474",
+      "group_1e8159d59636a65bd8c84cb1f7a0ed399ec0a35342c858c26420f9b235d59fa9",
+      "group_206f40b5b4161f12aed6fc9537eb36b0019ba1d94ce2752374bc9cbe69bcadc9",
+      "group_21a130283a6a65d37ac8f3ab4d9abfba7f976ea32999e4b696f77c80f54c5b39",
+      "group_220410a5bd5ad1e059d688bab15db65d745635f5d94e4d1b0cb302f34b62b589",
+      "group_2273b715edfd2ba2beeefc4c3eee931cfef6302503ec0d4b7acad0f7c40a6866",
+      "group_287c9f28acf3de5b4e91aaf5d60820c585d811e4ef9cfe6ec07761c771721851",
+      "group_2975a6f30a0f321e0bb2ee18a956e37b6053d8fa237187b67298cda568baa026",
+      "group_2abb2a11719a16af76105cc52799ad6b2cfa1c421853d473029a44b8843d9641",
+      "group_33b6603dc5247b71b248f80d5a9fe698c6c9fa854b91e2177189310147846b1c",
+      "group_351bcf6edd32741895a93ed7335526d56e441d99c03fcf190bd2745061816ba8",
+      "group_39cba7965843c197801c5c005cef8e716ae72eece8a3d0729ea7b11637d266e1"
+    ],
+    "query_row_indices": [
+      0,
+      768,
+      1584,
+      2400,
+      3072
+    ],
+    "query_trial_ids": [
+      "five_object_v2.s20261121.bowl_00.control_0.draw_0",
+      "five_object_v2.s20261121.bottle_00.control_0.draw_0",
+      "five_object_v2.s20261121.spoon_03.control_0.draw_0",
+      "five_object_v2.s20261121.glass_06.control_0.draw_0",
+      "five_object_v2.s20261121.pen_00.control_0.draw_0"
+    ],
+    "original_query_row_indices": [
+      768,
+      0,
+      2400,
+      3072,
+      1584
+    ],
+    "same_query_membership": true,
+    "complete_context_groups": true,
+    "fit_query_groups_disjoint": true,
+    "loader_order_verified": true,
+    "csv_schema_identities_and_decisions_verified": true,
+    "protocol_unchanged": true,
+    "protected_inputs_unchanged": 10,
+    "hardware": {
+      "logical_cpus": 15,
+      "machine": "arm64",
+      "physical_cpus": 15,
+      "physical_memory_bytes": 51539607552,
+      "processor": "Apple M5 Pro",
+      "release": "25.6.0",
+      "system": "Darwin"
+    },
+    "resource_limits": {
+      "peak_process_rss_bytes": 8589934592,
+      "smoke_wall_time_seconds": 120,
+      "candidate_fold_wall_time_seconds": 600,
+      "full_train_adaptation_and_validation_wall_time_seconds": 600,
+      "exceeded_policy": "Abort and preserve evidence; review a new protocol before changing device, context size, candidate budget, precision, caching or offloading. These are proposed execution caps, not measured costs or an implemented enforcement claim."
+    },
+    "artifacts": {
+      "results/tabicl_v2_smoke_v1/run_config.json": {
+        "sha256": "69355a76f142598090a1963f90e767bfc7a393da5d4ec74de707c469145657fa",
+        "size_bytes": 18825
+      },
+      "results/tabicl_v2_smoke_v1/run_log.txt": {
+        "sha256": "9b4cfb82a6e3b79d0ac93e2f8ced372a78c8f16fbcd89db722b65abc89111247",
+        "size_bytes": 146
+      },
+      "results/tabicl_v2_smoke_v1/smoke/execution.json": {
+        "sha256": "5cfe29d7f2f30eb4267659ad84f4e67dab688c8794c4b0f5078f3ddedb37c671",
+        "size_bytes": 134
+      },
+      "results/tabicl_v2_smoke_v1/smoke/job.json": {
+        "sha256": "fab0ee123028daaaa06d5f6b55e4c7743da382bc305ceb22548ee15cb65238e0",
+        "size_bytes": 4558
+      },
+      "results/tabicl_v2_smoke_v1/smoke/predictions.csv": {
+        "sha256": "a07a78bc54867822ab08480c511b74a09f38c5259ed1e52cf0d7abbd011c5f74",
+        "size_bytes": 850
+      },
+      "results/tabicl_v2_smoke_v1/smoke/result.json": {
+        "sha256": "368ccd34737e4bc9ca008fe2667eaa3d15e1767aa3a227e25f258830a87a7d04",
+        "size_bytes": 2577
+      },
+      "results/tabicl_v2_smoke_v1/smoke/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_smoke_v1/smoke/worker.log": {
+        "sha256": "06f7e283c56f1c68f0a179695b2c9e8c01857fe998378ba3a6825adb873a205b",
+        "size_bytes": 1029
+      },
+      "results/tabicl_v2_smoke_v1/status.json": {
+        "sha256": "8defbb202f8e8273fdc3d3179b5e5f0e904783dcab77bafd12b55fb42aed0c9f",
+        "size_bytes": 3015
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/run_config.json": {
+        "sha256": "312d0e7dc60999fcfbd632c900ab6ce8ab4b5f372618d57a62d6250526210397",
+        "size_bytes": 18825
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/run_log.txt": {
+        "sha256": "346a6a0ac5eb1aae97a87fb7825952bf3a9c496072dbf5e1c96cd6afcdf4ec95",
+        "size_bytes": 159
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/smoke/execution.json": {
+        "sha256": "447744808c18f31b96f4297a93c68457e01f1854f71b4a435d8ed2b8e1bf416d",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/smoke/job.json": {
+        "sha256": "82fa2f71376fac282e3142faf742050b8d00497f059806f92364509ae2f35872",
+        "size_bytes": 4558
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/smoke/predictions.csv": {
+        "sha256": "dd96e87ddc83bc9dc09c3f9eed388a27cb096f0dbb0b1e047c2ddc1b8a554c29",
+        "size_bytes": 850
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/smoke/result.json": {
+        "sha256": "9932cdb0e31b0bdbcf1457824c741936ce56b83c5e821328fe5b6e0757589f2d",
+        "size_bytes": 2582
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/smoke/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/smoke/worker.log": {
+        "sha256": "8730dcc2f9ac967cd0f2d11deed8b2a2f0409198e27d2f9100f538d4f5514227",
+        "size_bytes": 1031
+      },
+      "results/tabicl_v2_smoke_v1_loader_order/status.json": {
+        "sha256": "6feaafe51b144eedf6c00308518781ff165e05227fe773821ae83d62285c4963",
+        "size_bytes": 3020
+      }
+    }
+  },
+  "command_output": {
+    "path": "records/tabicl_v2_step3_v1.log",
+    "sha256": "c803a8abc860d149cbd2eff90d23a83bd82b177eef0e24e650d95b45af37115b"
+  },
+  "interpretation": "The registered 320-row/20-group TRAIN context and five TRAIN-held-out queries pass the CPU compatibility/resource gate. This is not a classifier-quality score or evidence that the full CV workload fits its limits.",
+  "not_executed": [
+    "36 candidate/fold CV adaptations",
+    "full-TRAIN refits",
+    "640-row validation scoring",
+    "submission acceptance and unified comparison",
+    "private independent final-test access, collection or scoring"
+  ],
+  "limits": [
+    "Measurements are for Apple M5 Pro, macOS arm64, with one compute thread and no KV cache.",
+    "Fit timing includes the separately reported checkpoint load; uncached prediction uses the retained training context.",
+    "RSS sampling is not an OS hard memory limit; the worker OS peak RSS was also checked.",
+    "Python socket/Hub-offline controls are not an OS network sandbox.",
+    "Linux/Windows runtime execution remains unverified."
+  ]
+}
