@@ -1,0 +1,57 @@
+{
+  "completed_train_refits": 2,
+  "completed_utc": "2026-12-12T22:56:05.089927+00:00",
+  "models": {
+    "baseline": {
+      "fit_seconds": 0.012623374990653247,
+      "validation": {
+        "balanced_accuracy": 0.7160649314301708,
+        "brier": 0.16302074261804203,
+        "confusion_matrix": [
+          [
+            348,
+            49
+          ],
+          [
+            108,
+            135
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8765743073047859,
+        "log_loss": 0.4926094017528836,
+        "roc_auc": 0.8403406204973515,
+        "undefined": {}
+      }
+    },
+    "interactions": {
+      "fit_seconds": 0.3564205830334686,
+      "validation": {
+        "balanced_accuracy": 0.7880451120025708,
+        "brier": 0.13809530836678563,
+        "confusion_matrix": [
+          [
+            330,
+            67
+          ],
+          [
+            62,
+            181
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8312342569269522,
+        "log_loss": 0.42829544638905065,
+        "roc_auc": 0.8787977734241379,
+        "undefined": {}
+      }
+    }
+  },
+  "new_cv_fits": 0
+}

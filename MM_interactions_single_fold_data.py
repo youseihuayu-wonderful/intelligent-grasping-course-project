@@ -83,16 +83,16 @@ for i in range(0,N):
 
     # Test & Evaluate Model
     y_pred = model.predict(X_val_lifted)
-    y_prob = model.predict_proba(X_val_lifted)
+    y_prob = model.predict_proba(X_val_lifted)[:, 1]
 
     # Load Output Scores
     Eval_out[i,(len(Eval_out[0])-num_metrics):] = \
         np.hstack((
             log_loss(y_validation, y_prob),
             brier_score_loss(y_validation, y_prob),
-            roc_auc_score(y_validation, y_pred),
+            roc_auc_score(y_validation, y_prob),
             balanced_accuracy_score(y_validation,y_pred),
-            recall_score(y_validation, y_pred)
+            recall_score(y_validation, y_pred, pos_label=0)
             ))
 
 # Generate Header Row

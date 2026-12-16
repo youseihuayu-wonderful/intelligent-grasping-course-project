@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/matt/MM_interactions_compare.py", line 356, in <module>
+    main()
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/matt/MM_interactions_compare.py", line 220, in main
+    output = new_output(args.output)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/matt/evaluate_models.py", line 46, in new_output
+    require(not path.exists() and not path.is_symlink(), "Evaluation output must be a new path")
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/matt/evaluate_models.py", line 33, in require
+    raise ValueError(message)
+ValueError: Evaluation output must be a new path

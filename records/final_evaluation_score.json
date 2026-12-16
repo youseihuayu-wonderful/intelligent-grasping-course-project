@@ -1,0 +1,89 @@
+{
+  "batch_summary": {
+    "family_groups": {
+      "bottle": 4,
+      "bowl": 4,
+      "glass": 4,
+      "pen": 4,
+      "spoon": 4
+    },
+    "groups": 20,
+    "rows": 320
+  },
+  "class_support": {
+    "0": 180,
+    "1": 140
+  },
+  "concrete_final_plan_opened": false,
+  "labels_joined_after_lock_verification": true,
+  "labels_sha256": "0a8a79fd9f0304454d1d66f0028b649cce6017f99eb75ecc92ae93ed8f0d2fc0",
+  "limits": [
+    "Hashes bind reviewed bytes, not honesty, model safety, or a human review.",
+    "External custody of the expected review/lock/label commitments is required.",
+    "Deterministic 0/1 outputs are not calibrated probabilities; their probability losses are descriptive only.",
+    "Development labels are already public; this rehearsal proves plumbing, not blinded generalization.",
+    "No model selection, parameter update, threshold tuning, or retries are performed during scoring."
+  ],
+  "lock_sha256": "14e49739adb08673b7b9f00b789b7450734da9b79c315cdd72c33babe988971e",
+  "metrics": {
+    "constant_train_prior": {
+      "balanced_accuracy": 0.5,
+      "brier": 0.24611221313476564,
+      "confusion_matrix": [
+        [
+          180,
+          0
+        ],
+        [
+          140,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 1.0,
+      "log_loss": 0.6853517757604669,
+      "roc_auc": 0.5,
+      "undefined": {}
+    },
+    "logistic_reference": {
+      "balanced_accuracy": 0.8365079365079365,
+      "brier": 0.12207150866086988,
+      "confusion_matrix": [
+        [
+          152,
+          28
+        ],
+        [
+          24,
+          116
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8444444444444444,
+      "log_loss": 0.3844738714215861,
+      "roc_auc": 0.9098412698412699,
+      "undefined": {}
+    }
+  },
+  "model_output_kinds": {
+    "constant_train_prior": "probability",
+    "logistic_reference": "probability"
+  },
+  "models_trained": 0,
+  "new_simulation_trials": 0,
+  "probability_ranking_models": [
+    "constant_train_prior",
+    "logistic_reference"
+  ],
+  "purpose": "development",
+  "reference": "constant_train_prior",
+  "schema_version": 1,
+  "scope": "Public development rehearsal, NOT independent final evidence",
+  "status": "completed_locked_prediction_evaluation"
+}

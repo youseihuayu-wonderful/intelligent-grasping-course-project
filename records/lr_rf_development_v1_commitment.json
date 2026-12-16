@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-12-04T23:16:15.437111+00:00",
+  "groups": 20,
+  "inputs_sha256": "8445474ea535a31722a1ff736e28dd5231fac483d5fb71055954a975e490476d",
+  "labels_sha256": "0a8a79fd9f0304454d1d66f0028b649cce6017f99eb75ecc92ae93ed8f0d2fc0",
+  "models": {
+    "logistic_reference": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+    "random_forest": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
+  },
+  "notice": "Already-public development labels; local lock custody rehearsal, not public preregistration or blind testing.",
+  "prediction_lock_sha256": "358a85e182d4ce1b4ca59975a60b0b36897b76a377cefc567a8bbb97f673ef9c",
+  "public_before_labels": false,
+  "purpose": "development",
+  "retained_outside_predictions_before_score": true,
+  "review_sha256": "18a6b57af4f445e0d130a4d4ce085aad0d3d704a5f6358873a873c08fa7529df",
+  "rows": 320,
+  "schema_version": 1
+}

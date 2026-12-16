@@ -1,0 +1,1691 @@
+{
+  "record_schema": 1,
+  "step": 4,
+  "status": "completed_and_audited",
+  "recorded_at_utc": "2026-12-12T22:27:20.164162+00:00",
+  "experiment_source_revision": "85525606ecfbc02a1509b7605d96e9445e95a8e9",
+  "run_directory": "results/tabicl_v2_cv_v1",
+  "command": "uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --cv-only --output results/tabicl_v2_cv_v1",
+  "command_log": "records/tabicl_v2_step4_v1.log",
+  "command_log_sha256": "a3e1c65a41fdcc109170f9e28595acc42fb26228a62022fc091916a15c54765c",
+  "software_verification": "records/tabicl_v2_step4_controls_v1.json",
+  "audit": {
+    "status": "passed",
+    "mode": "TRAIN-only CV",
+    "source_revision": "85525606ecfbc02a1509b7605d96e9445e95a8e9",
+    "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+    "environment_lock_sha256": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+    "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+    "hardware": {
+      "system": "Darwin",
+      "release": "25.6.0",
+      "machine": "arm64",
+      "processor": "Apple M5 Pro",
+      "physical_cpus": 15,
+      "logical_cpus": 15,
+      "physical_memory_bytes": 51539607552
+    },
+    "candidate_count": 12,
+    "fold_count": 3,
+    "unique_fold_adaptations": 36,
+    "train_rows": 2560,
+    "train_groups": 160,
+    "prediction_rows_checked": 30720,
+    "every_training_row_predicted_once_per_candidate": true,
+    "fit_query_groups_disjoint": true,
+    "csv_schema_identities_probabilities_and_thresholds_verified": true,
+    "fold_geometry": [
+      {
+        "fit_rows": 1712,
+        "fit_groups": 107,
+        "held_out_rows": 848,
+        "held_out_groups": 53,
+        "encoded_features": [
+          "close_trigger_m",
+          "closing_force_n",
+          "descent_speed_m_s",
+          "mass_kg",
+          "opening_m",
+          "scale",
+          "sliding_friction",
+          "target=bottle",
+          "target=bowl",
+          "target=glass",
+          "target=pen",
+          "target=spoon",
+          "x_m",
+          "y_m",
+          "yaw_rad"
+        ]
+      },
+      {
+        "fit_rows": 1712,
+        "fit_groups": 107,
+        "held_out_rows": 848,
+        "held_out_groups": 53,
+        "encoded_features": [
+          "close_trigger_m",
+          "closing_force_n",
+          "descent_speed_m_s",
+          "mass_kg",
+          "opening_m",
+          "scale",
+          "sliding_friction",
+          "target=bottle",
+          "target=bowl",
+          "target=glass",
+          "target=pen",
+          "target=spoon",
+          "x_m",
+          "y_m",
+          "yaw_rad"
+        ]
+      },
+      {
+        "fit_rows": 1696,
+        "fit_groups": 106,
+        "held_out_rows": 864,
+        "held_out_groups": 54,
+        "encoded_features": [
+          "close_trigger_m",
+          "closing_force_n",
+          "descent_speed_m_s",
+          "mass_kg",
+          "opening_m",
+          "scale",
+          "sliding_friction",
+          "target=bottle",
+          "target=bowl",
+          "target=glass",
+          "target=pen",
+          "target=spoon",
+          "x_m",
+          "y_m",
+          "yaw_rad"
+        ]
+      }
+    ],
+    "maximum_recomputed_log_loss_difference": 0.0,
+    "independently_recomputed_means_and_selection": true,
+    "selected_candidate_index": 9,
+    "fixed_candidate_index": 1,
+    "candidates": [
+      {
+        "candidate_index": 0,
+        "fold_log_losses": [
+          0.5270330692900147,
+          0.46340624849949363,
+          0.4364209313137821
+        ],
+        "mean_cv_log_loss": 0.47562008303443015,
+        "parameters": {
+          "n_estimators": 8,
+          "softmax_temperature": 0.7
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 1,
+        "fold_log_losses": [
+          0.508856876658527,
+          0.45948619523366274,
+          0.4378762682536352
+        ],
+        "mean_cv_log_loss": 0.46873978004860833,
+        "parameters": {
+          "n_estimators": 8,
+          "softmax_temperature": 0.9
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 2,
+        "fold_log_losses": [
+          0.5065213320891088,
+          0.46607281216652063,
+          0.4480874752306722
+        ],
+        "mean_cv_log_loss": 0.4735605398287672,
+        "parameters": {
+          "n_estimators": 8,
+          "softmax_temperature": 1.1
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 3,
+        "fold_log_losses": [
+          0.5107957460568223,
+          0.4763382262751714,
+          0.4609716893296688
+        ],
+        "mean_cv_log_loss": 0.4827018872205542,
+        "parameters": {
+          "n_estimators": 8,
+          "softmax_temperature": 1.3
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 4,
+        "fold_log_losses": [
+          0.5308459474774411,
+          0.45867678128944867,
+          0.4363501316802708
+        ],
+        "mean_cv_log_loss": 0.47529095348238687,
+        "parameters": {
+          "n_estimators": 16,
+          "softmax_temperature": 0.7
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 5,
+        "fold_log_losses": [
+          0.5123995919559098,
+          0.4556350647046355,
+          0.4386961193815487
+        ],
+        "mean_cv_log_loss": 0.46891025868069797,
+        "parameters": {
+          "n_estimators": 16,
+          "softmax_temperature": 0.9
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 6,
+        "fold_log_losses": [
+          0.5098541809258132,
+          0.46281426002678694,
+          0.4494160234021037
+        ],
+        "mean_cv_log_loss": 0.4740281547849013,
+        "parameters": {
+          "n_estimators": 16,
+          "softmax_temperature": 1.1
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 7,
+        "fold_log_losses": [
+          0.5139438226234876,
+          0.47351199947798445,
+          0.46259700259782544
+        ],
+        "mean_cv_log_loss": 0.4833509415664325,
+        "parameters": {
+          "n_estimators": 16,
+          "softmax_temperature": 1.3
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 8,
+        "fold_log_losses": [
+          0.5262355975073086,
+          0.4594217861904388,
+          0.43653019598544096
+        ],
+        "mean_cv_log_loss": 0.4740625265610628,
+        "parameters": {
+          "n_estimators": 32,
+          "softmax_temperature": 0.7
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 9,
+        "fold_log_losses": [
+          0.5089225018165439,
+          0.4554903380638924,
+          0.43858615019568065
+        ],
+        "mean_cv_log_loss": 0.4676663300253723,
+        "parameters": {
+          "n_estimators": 32,
+          "softmax_temperature": 0.9
+        },
+        "selected": true
+      },
+      {
+        "candidate_index": 10,
+        "fold_log_losses": [
+          0.5070294823751285,
+          0.4621432112191848,
+          0.4491016904037001
+        ],
+        "mean_cv_log_loss": 0.4727581279993378,
+        "parameters": {
+          "n_estimators": 32,
+          "softmax_temperature": 1.1
+        },
+        "selected": false
+      },
+      {
+        "candidate_index": 11,
+        "fold_log_losses": [
+          0.5115323748141674,
+          0.4725115911136872,
+          0.46214088639912676
+        ],
+        "mean_cv_log_loss": 0.4820616174423271,
+        "parameters": {
+          "n_estimators": 32,
+          "softmax_temperature": 1.3
+        },
+        "selected": false
+      }
+    ],
+    "cv_wall_time_seconds": 4757.4129175829585,
+    "total_run_seconds": 4775.383621375018,
+    "resources": [
+      {
+        "candidate_index": 0,
+        "fold_index": 0,
+        "worker_wall_seconds": 57.58744120801566,
+        "worker_peak_rss_bytes": 2332573696,
+        "sampled_tree_peak_rss_bytes": 2332573696,
+        "fit_seconds": 0.15075029199942946,
+        "checkpoint_load_seconds": 0.10354070801986381,
+        "prediction_seconds": 56.28871183301089
+      },
+      {
+        "candidate_index": 0,
+        "fold_index": 1,
+        "worker_wall_seconds": 57.70101187500404,
+        "worker_peak_rss_bytes": 2332344320,
+        "sampled_tree_peak_rss_bytes": 2332344320,
+        "fit_seconds": 0.15250712499255314,
+        "checkpoint_load_seconds": 0.10716516600223258,
+        "prediction_seconds": 56.151094541011844
+      },
+      {
+        "candidate_index": 0,
+        "fold_index": 2,
+        "worker_wall_seconds": 57.632943582953885,
+        "worker_peak_rss_bytes": 2316943360,
+        "sampled_tree_peak_rss_bytes": 2316943360,
+        "fit_seconds": 0.15400470804888755,
+        "checkpoint_load_seconds": 0.10713487496832386,
+        "prediction_seconds": 56.07740254100645
+      },
+      {
+        "candidate_index": 1,
+        "fold_index": 0,
+        "worker_wall_seconds": 57.76428424997721,
+        "worker_peak_rss_bytes": 2332033024,
+        "sampled_tree_peak_rss_bytes": 2332033024,
+        "fit_seconds": 0.1565205410006456,
+        "checkpoint_load_seconds": 0.10698450001655146,
+        "prediction_seconds": 56.19577695801854
+      },
+      {
+        "candidate_index": 1,
+        "fold_index": 1,
+        "worker_wall_seconds": 57.62901316600619,
+        "worker_peak_rss_bytes": 2332721152,
+        "sampled_tree_peak_rss_bytes": 2332721152,
+        "fit_seconds": 0.14631300000473857,
+        "checkpoint_load_seconds": 0.10079212498385459,
+        "prediction_seconds": 56.126658832945395
+      },
+      {
+        "candidate_index": 1,
+        "fold_index": 2,
+        "worker_wall_seconds": 57.772106166987214,
+        "worker_peak_rss_bytes": 2317385728,
+        "sampled_tree_peak_rss_bytes": 2317385728,
+        "fit_seconds": 0.152144749998115,
+        "checkpoint_load_seconds": 0.10461529099848121,
+        "prediction_seconds": 56.17013187496923
+      },
+      {
+        "candidate_index": 2,
+        "fold_index": 0,
+        "worker_wall_seconds": 57.84949650004273,
+        "worker_peak_rss_bytes": 2332098560,
+        "sampled_tree_peak_rss_bytes": 2332098560,
+        "fit_seconds": 0.15620666596805677,
+        "checkpoint_load_seconds": 0.10603958298452199,
+        "prediction_seconds": 56.27638595801545
+      },
+      {
+        "candidate_index": 2,
+        "fold_index": 1,
+        "worker_wall_seconds": 57.87242791597964,
+        "worker_peak_rss_bytes": 2332573696,
+        "sampled_tree_peak_rss_bytes": 2332573696,
+        "fit_seconds": 0.15662399999564514,
+        "checkpoint_load_seconds": 0.10757195798214525,
+        "prediction_seconds": 56.29408974997932
+      },
+      {
+        "candidate_index": 2,
+        "fold_index": 2,
+        "worker_wall_seconds": 57.107399000029545,
+        "worker_peak_rss_bytes": 2317156352,
+        "sampled_tree_peak_rss_bytes": 2317156352,
+        "fit_seconds": 0.15273420797893777,
+        "checkpoint_load_seconds": 0.10390466696117073,
+        "prediction_seconds": 55.54927487496752
+      },
+      {
+        "candidate_index": 3,
+        "fold_index": 0,
+        "worker_wall_seconds": 57.68092199997045,
+        "worker_peak_rss_bytes": 2332737536,
+        "sampled_tree_peak_rss_bytes": 2332737536,
+        "fit_seconds": 0.15527112496783957,
+        "checkpoint_load_seconds": 0.10561374999815598,
+        "prediction_seconds": 56.13307179196272
+      },
+      {
+        "candidate_index": 3,
+        "fold_index": 1,
+        "worker_wall_seconds": 57.83472375001293,
+        "worker_peak_rss_bytes": 2332688384,
+        "sampled_tree_peak_rss_bytes": 2332688384,
+        "fit_seconds": 0.15420166699914262,
+        "checkpoint_load_seconds": 0.1089115830254741,
+        "prediction_seconds": 56.29067449999275
+      },
+      {
+        "candidate_index": 3,
+        "fold_index": 2,
+        "worker_wall_seconds": 57.11069125001086,
+        "worker_peak_rss_bytes": 2317221888,
+        "sampled_tree_peak_rss_bytes": 2317221888,
+        "fit_seconds": 0.152473459020257,
+        "checkpoint_load_seconds": 0.10526483302237466,
+        "prediction_seconds": 55.57174258300802
+      },
+      {
+        "candidate_index": 4,
+        "fold_index": 0,
+        "worker_wall_seconds": 115.14517045899993,
+        "worker_peak_rss_bytes": 4149379072,
+        "sampled_tree_peak_rss_bytes": 4149379072,
+        "fit_seconds": 0.15403612499358132,
+        "checkpoint_load_seconds": 0.10549533402081579,
+        "prediction_seconds": 113.58161970798392
+      },
+      {
+        "candidate_index": 4,
+        "fold_index": 1,
+        "worker_wall_seconds": 113.73899137502303,
+        "worker_peak_rss_bytes": 4149559296,
+        "sampled_tree_peak_rss_bytes": 4149559296,
+        "fit_seconds": 0.15300937503343448,
+        "checkpoint_load_seconds": 0.10741783300181851,
+        "prediction_seconds": 112.18200587504543
+      },
+      {
+        "candidate_index": 4,
+        "fold_index": 2,
+        "worker_wall_seconds": 112.0469932500273,
+        "worker_peak_rss_bytes": 4118528000,
+        "sampled_tree_peak_rss_bytes": 4118528000,
+        "fit_seconds": 0.15217175002908334,
+        "checkpoint_load_seconds": 0.10473687498597428,
+        "prediction_seconds": 110.41159000003245
+      },
+      {
+        "candidate_index": 5,
+        "fold_index": 0,
+        "worker_wall_seconds": 113.43050208297791,
+        "worker_peak_rss_bytes": 4149559296,
+        "sampled_tree_peak_rss_bytes": 4149559296,
+        "fit_seconds": 0.15231674996903166,
+        "checkpoint_load_seconds": 0.10380787501344457,
+        "prediction_seconds": 111.76876537501812
+      },
+      {
+        "candidate_index": 5,
+        "fold_index": 1,
+        "worker_wall_seconds": 113.38984187500319,
+        "worker_peak_rss_bytes": 4149280768,
+        "sampled_tree_peak_rss_bytes": 4149280768,
+        "fit_seconds": 0.15038474998436868,
+        "checkpoint_load_seconds": 0.10526116704568267,
+        "prediction_seconds": 111.75068812497193
+      },
+      {
+        "candidate_index": 5,
+        "fold_index": 2,
+        "worker_wall_seconds": 111.78274279198376,
+        "worker_peak_rss_bytes": 4118904832,
+        "sampled_tree_peak_rss_bytes": 4118904832,
+        "fit_seconds": 0.1508652080083266,
+        "checkpoint_load_seconds": 0.10291199997300282,
+        "prediction_seconds": 110.15703687496716
+      },
+      {
+        "candidate_index": 6,
+        "fold_index": 0,
+        "worker_wall_seconds": 113.5506404589978,
+        "worker_peak_rss_bytes": 4148772864,
+        "sampled_tree_peak_rss_bytes": 4148772864,
+        "fit_seconds": 0.1507203329820186,
+        "checkpoint_load_seconds": 0.10230062500340864,
+        "prediction_seconds": 111.90835695795249
+      },
+      {
+        "candidate_index": 6,
+        "fold_index": 1,
+        "worker_wall_seconds": 113.91412487498019,
+        "worker_peak_rss_bytes": 4150034432,
+        "sampled_tree_peak_rss_bytes": 4149231616,
+        "fit_seconds": 0.17634204198839143,
+        "checkpoint_load_seconds": 0.12403504201211035,
+        "prediction_seconds": 112.22793799999636
+      },
+      {
+        "candidate_index": 6,
+        "fold_index": 2,
+        "worker_wall_seconds": 113.03877720795572,
+        "worker_peak_rss_bytes": 4118626304,
+        "sampled_tree_peak_rss_bytes": 4118626304,
+        "fit_seconds": 0.14994966704398394,
+        "checkpoint_load_seconds": 0.10274187498725951,
+        "prediction_seconds": 111.39738095895154
+      },
+      {
+        "candidate_index": 7,
+        "fold_index": 0,
+        "worker_wall_seconds": 115.48000908398535,
+        "worker_peak_rss_bytes": 4149641216,
+        "sampled_tree_peak_rss_bytes": 4149641216,
+        "fit_seconds": 0.15299041697289795,
+        "checkpoint_load_seconds": 0.10274008300621063,
+        "prediction_seconds": 113.84336166694993
+      },
+      {
+        "candidate_index": 7,
+        "fold_index": 1,
+        "worker_wall_seconds": 113.86139716603793,
+        "worker_peak_rss_bytes": 4151377920,
+        "sampled_tree_peak_rss_bytes": 4151377920,
+        "fit_seconds": 0.14612824999494478,
+        "checkpoint_load_seconds": 0.10054945800220594,
+        "prediction_seconds": 112.2315393339959
+      },
+      {
+        "candidate_index": 7,
+        "fold_index": 2,
+        "worker_wall_seconds": 115.25358908402268,
+        "worker_peak_rss_bytes": 4117921792,
+        "sampled_tree_peak_rss_bytes": 4117921792,
+        "fit_seconds": 0.14912987500429153,
+        "checkpoint_load_seconds": 0.10219700000016019,
+        "prediction_seconds": 113.61010604101466
+      },
+      {
+        "candidate_index": 8,
+        "fold_index": 0,
+        "worker_wall_seconds": 224.45982904103585,
+        "worker_peak_rss_bytes": 4158849024,
+        "sampled_tree_peak_rss_bytes": 4158849024,
+        "fit_seconds": 0.17200562497600913,
+        "checkpoint_load_seconds": 0.11616320797475055,
+        "prediction_seconds": 222.71977654198417
+      },
+      {
+        "candidate_index": 8,
+        "fold_index": 1,
+        "worker_wall_seconds": 223.1471058339812,
+        "worker_peak_rss_bytes": 4156669952,
+        "sampled_tree_peak_rss_bytes": 4156669952,
+        "fit_seconds": 0.1444412909913808,
+        "checkpoint_load_seconds": 0.09905866597546265,
+        "prediction_seconds": 221.5955152089591
+      },
+      {
+        "candidate_index": 8,
+        "fold_index": 2,
+        "worker_wall_seconds": 221.76373604201945,
+        "worker_peak_rss_bytes": 4125229056,
+        "sampled_tree_peak_rss_bytes": 4125229056,
+        "fit_seconds": 0.15142820903565735,
+        "checkpoint_load_seconds": 0.103788833017461,
+        "prediction_seconds": 220.18062599998666
+      },
+      {
+        "candidate_index": 9,
+        "fold_index": 0,
+        "worker_wall_seconds": 223.74502074997872,
+        "worker_peak_rss_bytes": 4157325312,
+        "sampled_tree_peak_rss_bytes": 4157325312,
+        "fit_seconds": 0.14716541703091934,
+        "checkpoint_load_seconds": 0.09980349999386817,
+        "prediction_seconds": 222.1447641660343
+      },
+      {
+        "candidate_index": 9,
+        "fold_index": 1,
+        "worker_wall_seconds": 224.0603460840066,
+        "worker_peak_rss_bytes": 4156719104,
+        "sampled_tree_peak_rss_bytes": 4156719104,
+        "fit_seconds": 0.14508729201043025,
+        "checkpoint_load_seconds": 0.10006258299108595,
+        "prediction_seconds": 222.47691445797682
+      },
+      {
+        "candidate_index": 9,
+        "fold_index": 2,
+        "worker_wall_seconds": 223.57985608302988,
+        "worker_peak_rss_bytes": 4125540352,
+        "sampled_tree_peak_rss_bytes": 4125540352,
+        "fit_seconds": 0.14722774998517707,
+        "checkpoint_load_seconds": 0.10149454104248434,
+        "prediction_seconds": 221.98747574997833
+      },
+      {
+        "candidate_index": 10,
+        "fold_index": 0,
+        "worker_wall_seconds": 225.1479878750397,
+        "worker_peak_rss_bytes": 4156948480,
+        "sampled_tree_peak_rss_bytes": 4156948480,
+        "fit_seconds": 0.15673362504458055,
+        "checkpoint_load_seconds": 0.10792008298449218,
+        "prediction_seconds": 223.51243933400838
+      },
+      {
+        "candidate_index": 10,
+        "fold_index": 1,
+        "worker_wall_seconds": 234.60549183300463,
+        "worker_peak_rss_bytes": 4127490048,
+        "sampled_tree_peak_rss_bytes": 4127490048,
+        "fit_seconds": 0.14921325002796948,
+        "checkpoint_load_seconds": 0.10363995801890269,
+        "prediction_seconds": 233.0104239170323
+      },
+      {
+        "candidate_index": 10,
+        "fold_index": 2,
+        "worker_wall_seconds": 222.88103358296212,
+        "worker_peak_rss_bytes": 4125622272,
+        "sampled_tree_peak_rss_bytes": 4125622272,
+        "fit_seconds": 0.18730683298781514,
+        "checkpoint_load_seconds": 0.13803108304273337,
+        "prediction_seconds": 221.1904241250013
+      },
+      {
+        "candidate_index": 11,
+        "fold_index": 0,
+        "worker_wall_seconds": 225.5682802919764,
+        "worker_peak_rss_bytes": 4156850176,
+        "sampled_tree_peak_rss_bytes": 4156850176,
+        "fit_seconds": 0.15136879199417308,
+        "checkpoint_load_seconds": 0.1003960000234656,
+        "prediction_seconds": 223.9819838749827
+      },
+      {
+        "candidate_index": 11,
+        "fold_index": 1,
+        "worker_wall_seconds": 224.9796675000107,
+        "worker_peak_rss_bytes": 4155916288,
+        "sampled_tree_peak_rss_bytes": 4155916288,
+        "fit_seconds": 0.14834808302111924,
+        "checkpoint_load_seconds": 0.10231462499359623,
+        "prediction_seconds": 223.4227084160084
+      },
+      {
+        "candidate_index": 11,
+        "fold_index": 2,
+        "worker_wall_seconds": 227.20229662500788,
+        "worker_peak_rss_bytes": 4043456512,
+        "sampled_tree_peak_rss_bytes": 3995254784,
+        "fit_seconds": 0.1521859170170501,
+        "checkpoint_load_seconds": 0.1047847910085693,
+        "prediction_seconds": 225.48970299999928
+      }
+    ],
+    "maximum_worker_wall_seconds": 234.60549183300463,
+    "maximum_worker_peak_rss_bytes": 4158849024,
+    "maximum_sampled_tree_peak_rss_bytes": 4158849024,
+    "warnings": [],
+    "warning_count": 0,
+    "full_train_adaptations": 0,
+    "validation_inspections": 0,
+    "protected_inputs_unchanged": 10,
+    "verified_refit_handoff": {
+      "directory": "results/tabicl_v2_cv_v1",
+      "source_revision": "85525606ecfbc02a1509b7605d96e9445e95a8e9",
+      "cv_evidence_sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+      "cv_results_sha256": "7d3b6b6cbf7caf50316b6eceff73cd07f60d3c5fada03c96967a8bf4d0965ed1",
+      "smoke_result": {
+        "candidate_index": 1,
+        "elapsed_seconds": 17.157460874994285,
+        "fit": {
+          "checkpoint_load_seconds": 0.2639033329905942,
+          "classes": [
+            0,
+            1
+          ],
+          "context_rows": 320,
+          "encoded_feature_names": [
+            "close_trigger_m",
+            "closing_force_n",
+            "descent_speed_m_s",
+            "mass_kg",
+            "opening_m",
+            "scale",
+            "sliding_friction",
+            "target=bottle",
+            "target=bowl",
+            "target=glass",
+            "target=pen",
+            "target=spoon",
+            "x_m",
+            "y_m",
+            "yaw_rad"
+          ],
+          "fit_seconds": 0.2983402500394732
+        },
+        "kind": "smoke",
+        "parameters": {
+          "n_estimators": 8,
+          "softmax_temperature": 0.9
+        },
+        "peak_rss_bytes": 845070336,
+        "prediction_file": "predictions.csv",
+        "prediction_seconds": 1.3307190419873223,
+        "query_equivalence": {
+          "reordered_max_absolute_difference": 8.642673492431641e-07,
+          "singleton_max_absolute_difference": 9.238719940185547e-07,
+          "tolerance": {
+            "absolute": 1e-06,
+            "relative": 1e-05
+          }
+        },
+        "query_rows": 5,
+        "query_split": "train",
+        "resolved_parameters": {
+          "allow_auto_download": false,
+          "average_logits": true,
+          "batch_size": 8,
+          "checkpoint_version": "tabicl-classifier-v2-20260212.ckpt",
+          "class_shuffle_method": "shift",
+          "device": "cpu",
+          "disk_offload_dir": null,
+          "feat_shuffle_method": "latin",
+          "inference_config": null,
+          "kv_cache": false,
+          "model_path": "/private/tmp/intelligent-grasping-tabicl-v2-plan/environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+          "n_estimators": 8,
+          "n_jobs": 1,
+          "norm_methods": [
+            "none",
+            "power"
+          ],
+          "offload_mode": "cpu",
+          "outlier_threshold": 4.0,
+          "random_state": 5644,
+          "softmax_temperature": 0.9,
+          "support_many_classes": true,
+          "use_amp": false,
+          "use_fa3": false,
+          "verbose": false
+        },
+        "scope": "TRAIN-only compatibility/resource smoke; no score, selection or validation claim",
+        "status": "completed",
+        "timing_repeats": {
+          "singleton_seconds": {
+            "maximum": 1.2168196249986067,
+            "median": 1.2163541250047274,
+            "minimum": 1.2148250000318512,
+            "seconds": [
+              1.2148250000318512,
+              1.2163541250047274,
+              1.2168196249986067
+            ]
+          },
+          "warm_batch_seconds": {
+            "maximum": 1.2379672499955632,
+            "median": 1.2318001660169102,
+            "minimum": 1.2300236250157468,
+            "seconds": [
+              1.2379672499955632,
+              1.2318001660169102,
+              1.2300236250157468
+            ]
+          }
+        },
+        "torch_interop_threads": 1,
+        "torch_threads": 1
+      }
+    },
+    "artifact_count": 227,
+    "artifacts": {
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_0/execution.json": {
+        "sha256": "a4f19b2a6981b4218a415f586e9c4daa2e6899f1e407ad3da491e359355d846b",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_0/job.json": {
+        "sha256": "e40fedd091dbea408fc45a92c2ea132ac55a27ec8ba07f5003f77938831d76c8",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_0/predictions.csv": {
+        "sha256": "e9ee75d4104a7de1108e7cb95ba278f4465a9a498c8fd23231245d1460f4801f",
+        "size_bytes": 132905
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_0/result.json": {
+        "sha256": "ec6fa2ce6208ad72a6a9c09959560b25df09d00eacaef9303ed11c5ed98100ec",
+        "size_bytes": 1776
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_0/worker.log": {
+        "sha256": "bb0af46458da4cd004338b8848db6277dd453c36aa6eba21486b07315e8d25a3",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_1/execution.json": {
+        "sha256": "c7ff5d2b2989a4c3d60533caa935ef02101a20a22a03722c15285ad4faedea61",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_1/job.json": {
+        "sha256": "2a808123bdca75837ab2cd3c6d2ba1f46ddca9037a865c4e67e15006a487cf94",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_1/predictions.csv": {
+        "sha256": "7016363568dc5c2082cad89b04558d063eb5ba299518222b8b1d2b8e770d8559",
+        "size_bytes": 133121
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_1/result.json": {
+        "sha256": "dc7788bc3bf2d88e8032db4e557741f571704ddf26b5e783a18bc37d5a28a716",
+        "size_bytes": 1779
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_1/worker.log": {
+        "sha256": "3c9700cf419fb20b09ab91b218056e42884fd5ad4441ef4ff78a56b1488ede34",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_2/execution.json": {
+        "sha256": "c7537d59f9e9bfa4ce0c0c60fc46da50171dd33b05f9e972029a88bd41f18fd6",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_2/job.json": {
+        "sha256": "453a8af4b0a9f8be5ba4d7c4f9b59588d5a4c353e4e4f80e823961d4c07bdfd9",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_2/predictions.csv": {
+        "sha256": "bc6f744ef15910c5b92db9ded3d60ee8a037385b96f461080cd789f684f615c3",
+        "size_bytes": 135633
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_2/result.json": {
+        "sha256": "27b2851036fca1871736b214ab5fe90649abf87afa3e9d9738c9a780010f2996",
+        "size_bytes": 1778
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_00/fold_2/worker.log": {
+        "sha256": "c7b07c29c9640c6ed35ccf106a19d69ca1d7692ee54888fccbd2cd7888f9c410",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_0/execution.json": {
+        "sha256": "329a5fb98e5086e03428f76071bdefe43f6a43c616c426df7ce9f75a3dbf9e0f",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_0/job.json": {
+        "sha256": "0c4668f4a7d1f70e3953c90976b55211cc04c501a7858f79ba959411dc1940d3",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_0/predictions.csv": {
+        "sha256": "5c7bd54e23a4e9212826fe341f84d42d5fe45d978ebdb5f1fc24eb75ba0bad32",
+        "size_bytes": 132783
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_0/result.json": {
+        "sha256": "e82d205af6db4ff203520ebfcb57ea5bdbea8a19925fe8c700564ff5c81dbe1a",
+        "size_bytes": 1775
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_0/worker.log": {
+        "sha256": "418fbc81edc1e02bcff266e8dcb5b6dab6c3a373ab5a1eefb9b540ade381b283",
+        "size_bytes": 582
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_1/execution.json": {
+        "sha256": "d2df5691ecd88b8712152e256283fb9ad859707f57b6251a25c7045db3405796",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_1/job.json": {
+        "sha256": "36d8d15123a65c923e7bd2769e9d5d84713f01d1f40d979a0d384c6dba99db5c",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_1/predictions.csv": {
+        "sha256": "f262b8c4bb96dc566abe1b87264fdac61471a57666983457762df0dc664403c0",
+        "size_bytes": 133023
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_1/result.json": {
+        "sha256": "dd47745f98f0c3b8ee156526d5dfceb47152b15ec7cb1fcb93643e1fffb0e2ec",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_1/worker.log": {
+        "sha256": "1625208970e1f67eaaf1bdbc03535ccab83241a757c378e11679bad9fa35f36a",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_2/execution.json": {
+        "sha256": "5c2ef21b6dfaa8b3a81f9050b4501b865c41c4c9e33a3ac8519b65ceb32fdc7b",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_2/job.json": {
+        "sha256": "a9e1b16dceba4777a044cf750dfb2818e9ad7931f7340b8af706897c1532f317",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_2/predictions.csv": {
+        "sha256": "c61dd3099c52fc7e12bc3b4d9c82932b6d1dac04f1d753a2b36b93f037627387",
+        "size_bytes": 135577
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_2/result.json": {
+        "sha256": "9eea51875847f353b7a012ec3496aaa148883190cd123c0d18173db1807c64e3",
+        "size_bytes": 1775
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_01/fold_2/worker.log": {
+        "sha256": "62ea29c2c7a7aa8adca20dc40c04b069d9eade250141cd2100dea56d1c891c5b",
+        "size_bytes": 581
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_0/execution.json": {
+        "sha256": "a4414600bcfd65f33dece860c411f02e6b88ba8f25d1c374cbf5315891f96fc7",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_0/job.json": {
+        "sha256": "079c4cd396be6621c0875132f5262eb462df787985bfe6f2b0b96d908bff6a6d",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_0/predictions.csv": {
+        "sha256": "a3014b841bf374f62b776c46f03f4c025b1cb6940d79b32b1f71ea548d4f1e68",
+        "size_bytes": 132737
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_0/result.json": {
+        "sha256": "3c60870753ff2dcecfbc8cb820dadbe582dfe7a0e2f3fa5cf111a957fa0ca441",
+        "size_bytes": 1778
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_0/worker.log": {
+        "sha256": "224a90ff7291e0cf0a8836968353e5b88ca35b3b5cb33d2f10df6f0d1cc6047c",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_1/execution.json": {
+        "sha256": "7d15c8461796b10e25311b8e29857f6e5364ef6fd939e1726d2ba74c7a1e0f3d",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_1/job.json": {
+        "sha256": "51ee5a8a4fd5c2e1572b143ab0545ca4e879be2db6858a4f4937f7ee611819e0",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_1/predictions.csv": {
+        "sha256": "4590159deaafe3209e910f0305445e72b337b6a1c4b4c630a606bc840c67d72f",
+        "size_bytes": 132999
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_1/result.json": {
+        "sha256": "7ee6f6c6c6a382f850d212fd241256f1971d22888d0706a4382906d848ebfbf1",
+        "size_bytes": 1778
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_1/worker.log": {
+        "sha256": "ca70ac045b0568c38849211cf2f427645a3847c2c5519cd934b3904e13c6be03",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_2/execution.json": {
+        "sha256": "08bc7915a6b8e6dc23601046e10f501ed7daf4e6711e37a2b9dc3a8458b579d9",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_2/job.json": {
+        "sha256": "1497729928896c35623c8bae395a1a8f2816a2bff17ef4e393bb65e3519d041a",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_2/predictions.csv": {
+        "sha256": "f61bd8d6a8d41acf3fb069f83ad798f2a20a6ada9b3f17664f80161e2bf00b69",
+        "size_bytes": 135513
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_2/result.json": {
+        "sha256": "bf25c37178c61a6d9bf02482f0a494430310f6b20f7b2be0d4608e36c8d39c7c",
+        "size_bytes": 1777
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_02/fold_2/worker.log": {
+        "sha256": "becb6dd133a38f84ee727a07fed4ddc2ee844bdbe219b3e429974e215c0e98a4",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_0/execution.json": {
+        "sha256": "248c049a1e28894aa7faa3095d9964eab04b4b55af0fc60fe4ca393fad06a3f4",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_0/job.json": {
+        "sha256": "8715507ca348b7e002f8e542cf3deb52b975bccd1ed764fee24fe0a2dd2c2dfc",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_0/predictions.csv": {
+        "sha256": "4fc5fdf9723d2405ad1100bc5efb19e0e21f278a163d3f1e4ca813f954c6dacc",
+        "size_bytes": 132701
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_0/result.json": {
+        "sha256": "151e8580050c544e2e62908ddc733dfc19f76290d96962c5f7b2ced74d8c1703",
+        "size_bytes": 1778
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_0/worker.log": {
+        "sha256": "1137288228ae1d1ba7c41bd77c744bc775eb187a02341007352a560b44ca0b1f",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_1/execution.json": {
+        "sha256": "3f0b3af29e9cf7334b6b1cac85f41f42f20ef724c177fb996114f186491bbe85",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_1/job.json": {
+        "sha256": "5008574a2739267a1b3938757957344007d8978e2ccab211895f8590932cdb78",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_1/predictions.csv": {
+        "sha256": "68ab07698029a09d4904cbfff643c848eabf688be740471eaefd8060d1e0944e",
+        "size_bytes": 132915
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_1/result.json": {
+        "sha256": "c3fb7aee7076751abcee5517f839e8f76f957d78d1774e6ae044af9f03e52331",
+        "size_bytes": 1776
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_1/worker.log": {
+        "sha256": "6ac065aa085c2ec1f17ddfbfdb92800559e9e5ae28314c71854f73a4dec4d50e",
+        "size_bytes": 582
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_2/execution.json": {
+        "sha256": "ef6b337c4c269220a75d415e4823819bf747788a616e5a879c8742195d49af43",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_2/job.json": {
+        "sha256": "48d4dd6d26b9add6ba8dbc0a452c443500d47bdd89fc020b50503fa0a212d7cd",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_2/predictions.csv": {
+        "sha256": "c7ded14613ab5229ce42b8d0abcdca20d2a56a6443ca5fc6a21152ffb7ff2a27",
+        "size_bytes": 135439
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_2/result.json": {
+        "sha256": "1e7a8e5ddbd081b84c9996a062c8cd942367233285e480bc700798964c556681",
+        "size_bytes": 1776
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_03/fold_2/worker.log": {
+        "sha256": "56c3ffbb7d377b98f3d08ef599cd359fece05a7adb6fcfc57f03721ba9195888",
+        "size_bytes": 581
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_0/execution.json": {
+        "sha256": "be40e09f20bf156602684f20ed9a3bd10cd45f71f69ef9a563ecaf515a5ba34b",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_0/job.json": {
+        "sha256": "2d88fd6d7cd43ca8f6edec3d82a7f58caad6f32c29ef5090a3f2ace3f58f8f17",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_0/predictions.csv": {
+        "sha256": "428aa6b1f0f36460489a2bced16928c11dcd3dd80c7294f5f982248cfdbbd6ef",
+        "size_bytes": 132903
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_0/result.json": {
+        "sha256": "90ab8beae9c074a532311fe016a73819e11b807737fa00934deb7a63769c1d00",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_0/worker.log": {
+        "sha256": "4e2eea1e9763e55eedbe4abadfb21c04083af405df022f7ed46632bc24d1ee1a",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_1/execution.json": {
+        "sha256": "fb84dd2e842ad12d8729eb3a554892438c214133396aa383ee68e169cf16dec7",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_1/job.json": {
+        "sha256": "c10e0fa9a7d6406cd8368a866c3839fcebf929fd62a384c81c23e2b803f2b8c0",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_1/predictions.csv": {
+        "sha256": "547317971a6e1ed16549b0b2fa3c33d1c63317bda6b696bd98bd228255ca85ef",
+        "size_bytes": 133135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_1/result.json": {
+        "sha256": "ba09e7c592e755c1a765ec3d12e499b24858bc7f343a2f5658d8e80fa671b5c1",
+        "size_bytes": 1782
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_1/worker.log": {
+        "sha256": "93273444c960c423434cff9b717914c27bc19b7cceb116dad702b07dcb512a3c",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_2/execution.json": {
+        "sha256": "de3fe69914824cde0248f765e8ac283c8be2d6ea4a71e1e0646e10cb728bafb0",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_2/job.json": {
+        "sha256": "4b1463deb0f96866ab11710b98e66ac48b8e2ba9fa487a82a8294735b2f452fb",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_2/predictions.csv": {
+        "sha256": "599b41f85f2027e907f57ee2cc0bf74fbc52fe90a878a38d2887065b10bcc577",
+        "size_bytes": 135661
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_2/result.json": {
+        "sha256": "31cf0cbbe997e93c7d278145940b1e4c299096d525e3442bacc1e7b25f6b043c",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_04/fold_2/worker.log": {
+        "sha256": "1d3391e305f3ff945e938abda8ce6f72c92af87a0e95474149786b93fa82c8f1",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_0/execution.json": {
+        "sha256": "619ce22d3bf3cb2422959af18ba637f0d0e7b798011286f4ce1fc1d81cb8347f",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_0/job.json": {
+        "sha256": "668d7a326a8ec35f887276ebb9bbf96121ad25ae7ebc2b794489f16a1ab7c5a2",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_0/predictions.csv": {
+        "sha256": "91b3efea15d6132ce565d61be8df8f338dd4f334fe981b7c208c15deb2e706d2",
+        "size_bytes": 132799
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_0/result.json": {
+        "sha256": "086a2e86b2f708d2d25c90fe109e4a6205aa49d86ee0e66c0c31b27c35542376",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_0/worker.log": {
+        "sha256": "50c441e4993aa832031cdf8236cb0b68076e24957965ac9d2321f383edac1aa0",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_1/execution.json": {
+        "sha256": "f9ea794d9aec5d037ec0404af775bcba1b754fdd026b341c954d9559441e9886",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_1/job.json": {
+        "sha256": "aa362bea8e8f55653f14da0be561f3a97df4919fdb3af62d1458ffabf59d9de7",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_1/predictions.csv": {
+        "sha256": "12c9632cd497e0d4b827e9f3048077611d2f46ac32c06ec94a186a9b46ad781e",
+        "size_bytes": 133001
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_1/result.json": {
+        "sha256": "3565731f329825f2fa676f49f2f4aa950eb88ce6ee011df7b4b7223fdf9cde5a",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_1/worker.log": {
+        "sha256": "106f9be39e42eed8007cbe3a69c7547b7c5203f077c5f88f1b444810261dedd2",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_2/execution.json": {
+        "sha256": "e474ba7a01e89c9d9dc71b960d94d06b8a05c215d52ae90f01a094e776bc6411",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_2/job.json": {
+        "sha256": "590a037c54f075a53c84890b3484d4c8409e2c6c3addd51a360d3bf09d2f5347",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_2/predictions.csv": {
+        "sha256": "8aa6b0f5e62df9c6b55a9b9d0535a4ea00937db24e8eaf06284d4c4148386f8d",
+        "size_bytes": 135535
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_2/result.json": {
+        "sha256": "1ce2a13b15d3de35eef27489d4f7e54407abbad21d25434a03ff6da8efba66f6",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_05/fold_2/worker.log": {
+        "sha256": "ffd6f7b504a4ec39fbacfbb5b343229bdf2d0749b4004492b38c094f109e09c2",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_0/execution.json": {
+        "sha256": "99187a71b2f9dc295e2726284d157846cc445e5e68b5a4751dfb23a997427780",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_0/job.json": {
+        "sha256": "0717744441c8e38a22a243d77e04452bb744d652a8fd0bfa1fa4a15a5e46b921",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_0/predictions.csv": {
+        "sha256": "8bc2afa8b7f78d0234b8fa123827202260f39098e548acb7101b0bb0e1db5ec0",
+        "size_bytes": 132751
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_0/result.json": {
+        "sha256": "7e5a8eab0b22c13469c8ffc1654f8a62a6de440019e6e0446ec7e8bc36e245ef",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_0/worker.log": {
+        "sha256": "e6d7b68429a0d96ce54878fc81d302dc7d66885d1258e0c82ade04a5be87a311",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_1/execution.json": {
+        "sha256": "c77c8cd7f1bc9a65aff513c752ae82e6f44f507a6f8bc9d717526635d5257891",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_1/job.json": {
+        "sha256": "7796bb5c344fcdf1131d380b810a195f1a7c9adcbbebf039d927c4352f7c4190",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_1/predictions.csv": {
+        "sha256": "207387e154586f98e74350c3fa2d075d0ae3720265d2e475bbbfb949c5c6da77",
+        "size_bytes": 132957
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_1/result.json": {
+        "sha256": "5a53671c0499c4711dd73649883ea7f6ae1877061410158693ead0bed0b93b24",
+        "size_bytes": 1782
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_1/worker.log": {
+        "sha256": "e1f4878560930570a9d4aacaf76fd6fb2dc160801f54e05bb04a2a6596749bdc",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_2/execution.json": {
+        "sha256": "b2086b4edba99820ba6ee85405bb7939e3e040049dc0a18ba73f4f54c562ec79",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_2/job.json": {
+        "sha256": "9999fbc044e1a216386ebcec11249e55646072d04d211f6280c76d1d3f1593e7",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_2/predictions.csv": {
+        "sha256": "f794c1f292270f8b73e5723a093cdf987390dd13adff511f9fb2b6819629a2d6",
+        "size_bytes": 135449
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_2/result.json": {
+        "sha256": "1006a439871e579b7c5ea4f902a8dc9907c6aad45bbf3a9d2cc93e963418eaf8",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_06/fold_2/worker.log": {
+        "sha256": "118c9cd4fe850e0c8432194d770b7eb80ad091b82391245add9e4a19e8a398a7",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_0/execution.json": {
+        "sha256": "2397a92648d9ed5db226fda31ab467e48eabd5e45c8778869f024274485f4feb",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_0/job.json": {
+        "sha256": "82df79b75b19eb4bf14d14f06fbb4943a5af8cc4aad4d7c46468cab246b691d8",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_0/predictions.csv": {
+        "sha256": "b80474f73e8c7ea7028620683ded40d0b8d21071f649c3c2bf90e422c353e1b7",
+        "size_bytes": 132717
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_0/result.json": {
+        "sha256": "03826c42b76f2d2d4dc514205e4b490f28b6d7265d8c6b7098bfd5972ae9c4fc",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_0/worker.log": {
+        "sha256": "f55e927d3facb742c6e4694a3a18754cecd3041e9563ab6472908177af891d08",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_1/execution.json": {
+        "sha256": "fb0c2454138384d15c65f3eb767e57272f17a2367c188e8efffefbcba5bf1578",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_1/job.json": {
+        "sha256": "bd9efe9a7a6d270b916e0a9cdf25ad67956fa6b0c014e3405a9aa04e579f10ce",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_1/predictions.csv": {
+        "sha256": "9fe8bbbb0a5559cdf80d0fb2e33e98d3aefa3cf45aa3ac79eff1409b8ae2749d",
+        "size_bytes": 132941
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_1/result.json": {
+        "sha256": "65420f03301c44c1c9fe88eb3049058e8a5c8b568b1a2457f0781909d953cdf8",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_1/worker.log": {
+        "sha256": "79f9d0ccba7799caad3cf2e8d5e550f7d5f3abb91ef05692b0e579e5eef01300",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_2/execution.json": {
+        "sha256": "0ba21ce06ac7a1a61ebe01432ccb441aa1479f56e1813e4ef4a971c7a4c09720",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_2/job.json": {
+        "sha256": "e05f4cd3099476bd84d5cffcfe7643148e2654cf51fa227d239b9c0b0468d97c",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_2/predictions.csv": {
+        "sha256": "ca842b671c630f734d3e08d5deb3ae8522cdd824a9715378df9632ebdcfae707",
+        "size_bytes": 135467
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_2/result.json": {
+        "sha256": "9a45907178089f9f3e90bb02fb9294e77f612f6f48d4858fa570ac3a877e40c3",
+        "size_bytes": 1782
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_07/fold_2/worker.log": {
+        "sha256": "a56e071b21cc0da7d6ec3287740742cc0f289c1e7e01b9c5af843562f79547fa",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_0/execution.json": {
+        "sha256": "7413f85afd76c847cfdc499fe2a6fd4e7d89a7c179b13231c44c9a0d324abf57",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_0/job.json": {
+        "sha256": "17a02618025e1d49a9c55849e71bf5f29a6fcaf0ab13479215b2f49e82fcd7cc",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_0/predictions.csv": {
+        "sha256": "f9afcbcf667b7eb4f08beef00b04c14d0bf976cb00132a901922e63a482e1a08",
+        "size_bytes": 132901
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_0/result.json": {
+        "sha256": "ba8dacd1b01d5b3f4e408838d4f10e0ed18fab3748a5d8301b5d22678f397cd7",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_0/worker.log": {
+        "sha256": "c5fbe0de3667b8a6cce53bc737f4cf2df6366a6f4677b37029aa0092f68b2491",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_1/execution.json": {
+        "sha256": "278e686daffa9c3c0a3ca2c8862d9a36af22b670e6ccba10465d31cde5840543",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_1/job.json": {
+        "sha256": "b093500eea61773a9db9a76c2e35d47db0fa7f8567b52c3712f388ac26d10607",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_1/predictions.csv": {
+        "sha256": "3e25ba4a131d5dc1298d3490a80480dd739c150228990d5bbee26c37eb52374a",
+        "size_bytes": 133177
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_1/result.json": {
+        "sha256": "2b4c99de6a3d5ed41f5a40df786cca74472f841861e3e4209c12d56aef4c1f01",
+        "size_bytes": 1779
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_1/worker.log": {
+        "sha256": "7bd05156e9c32827751dec9007b0757e306a795b5e55160643f939e4ec941efc",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_2/execution.json": {
+        "sha256": "4706384c3146b00ccf822788d82756ec2145c1259efbbf209940ac31e11c20a1",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_2/job.json": {
+        "sha256": "245b96a3f70b1f7b28c422af94d5030b0d76c24296813739b8dc6b2f5c20bc3c",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_2/predictions.csv": {
+        "sha256": "fe008073111468c668587eefe7e67a993dbda3de9d6322e2977b94c269632101",
+        "size_bytes": 135635
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_2/result.json": {
+        "sha256": "9547e636a67710a20f569c67de7c6da088168372ca7a7e8e0ec7d669b2a4fbd8",
+        "size_bytes": 1779
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_08/fold_2/worker.log": {
+        "sha256": "60fc964d833623159ed52a7bc939818cfd693bdab5b07e8f168a3b3e76d0cc2b",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_0/execution.json": {
+        "sha256": "2b0530f5efcc85d849ed9bf1887b1d495335e0177ea12c0f8c72d5890d7ccb05",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_0/job.json": {
+        "sha256": "ee58b90db4ebe8b6333843f6557cd5358bf4cb9619a905ec0dd41488c81802a6",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_0/predictions.csv": {
+        "sha256": "c32fd7ab5e577c6bd850fcb2295b5d41ff36eb1ecdcd7d48c348cae8fcc1e6ae",
+        "size_bytes": 132801
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_0/result.json": {
+        "sha256": "7bbc4ecf578997bb2d42275b7bd1f0222f2ed7093378cbdd873acca844e4e14c",
+        "size_bytes": 1778
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_0/worker.log": {
+        "sha256": "00d092c20b52a9626d2b323fbfc323fb661106c0b88df3554d505ddfb4ba6787",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_1/execution.json": {
+        "sha256": "43c234d416791e1b98849aff26fc56393dc460c7d8ac1b0fcc18cbefc4bb8278",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_1/job.json": {
+        "sha256": "04f7e9411eb07e70c8d822a007c9e08981ae87809a26c2c06fa191a0dbf72d90",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_1/predictions.csv": {
+        "sha256": "bdb2a676e7205deb76dc7098d7c7bdc6f7c70bc09b3bb668749d4e66628660cc",
+        "size_bytes": 133025
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_1/result.json": {
+        "sha256": "7415ce876938d9d827e1f9c42df13df3137c1beed3dd02d4c0c02aebe1e8bbea",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_1/worker.log": {
+        "sha256": "6bfd54ac6ce24d30c38c4f41d4b01765fb53d7a3ad3556875d081856ec48df10",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_2/execution.json": {
+        "sha256": "f256f68188bcdfda3558f3f86c4464ee61f96d407ed486563fd384b6ea9231b4",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_2/job.json": {
+        "sha256": "8b81d91b501960fafc5da15497502397235240ae05e0bb7a319735954f6ba80a",
+        "size_bytes": 4676
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_2/predictions.csv": {
+        "sha256": "d4813d7f555e1e94bb6807bbe846071e0db39ff017ddb9741c53e4474538ff1f",
+        "size_bytes": 135539
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_2/result.json": {
+        "sha256": "d785ce475827b51d892beb8a109d0392617b77641060d56a3d48f96a79d98889",
+        "size_bytes": 1782
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_09/fold_2/worker.log": {
+        "sha256": "1b913484f812dc853a61ae4535712b1de678dab58b1188b4981f44534160d32c",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_0/execution.json": {
+        "sha256": "74ce939644c63b9423514e0cf37efdf3df61e1be3000d9a1767c9915690a8fd6",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_0/job.json": {
+        "sha256": "862acac0a8120d3b33640cbdac7c1b280277466f890aeaf4a45d99045ee84e17",
+        "size_bytes": 4677
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_0/predictions.csv": {
+        "sha256": "4373882cb53e1bda629df71147ed1697dc79a8e30ba6f16e9bb335f1cf72ac3a",
+        "size_bytes": 132777
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_0/result.json": {
+        "sha256": "d95f24e82d0ae51262ba9fd6adeffa3c3579bc56f558835f1ba3f67fbb51aca3",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_0/worker.log": {
+        "sha256": "0bb735030b682276ece686277b9520baca886d303191945afb4471c4f9b292a0",
+        "size_bytes": 585
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_1/execution.json": {
+        "sha256": "f496d2d6d307cf746f1351b50be03ddb1d304966d360e3a2ad5549e6b6dbf240",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_1/job.json": {
+        "sha256": "ac49554c93b26e6ed171feea1a09b4c8a20972504216515ac6236f7e3d9d9ca3",
+        "size_bytes": 4677
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_1/predictions.csv": {
+        "sha256": "3818404327459e3abc50f38c5fcc7202cf9111895cc627fcf821c1e60c07ca48",
+        "size_bytes": 132933
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_1/result.json": {
+        "sha256": "8649254f3cb736e057261e13a18c13bd7fc7db6dbf54c2c46df9862272571957",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_1/worker.log": {
+        "sha256": "268d4da695f09b552f82fcaf5ab9b3f50df4c8d449022c53ea13b0cfd2983ca9",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_2/execution.json": {
+        "sha256": "a0836f4d56454ce32dd2ae4f08fbf2222c776d8e7d62750dab78995dee11c7a3",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_2/job.json": {
+        "sha256": "dba884b905d4e47593af94f52b244878510ee04da1f80eb0965a2b575a1942b0",
+        "size_bytes": 4677
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_2/predictions.csv": {
+        "sha256": "f3971b17c18a453f812ccd7e0f6cd132a4419862b5b31e2f0815cdf4fc3e5e51",
+        "size_bytes": 135497
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_2/result.json": {
+        "sha256": "2622766f32f1860052cebf1a9ccbaa91bc90a37adce53a4a246d95001a1b38a0",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_10/fold_2/worker.log": {
+        "sha256": "4f6a4c2115b51628ab32b452e8603e7dc1d7eae5b40da84c0a26fe10a9be1c93",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_0/execution.json": {
+        "sha256": "4f6a93959d68b4f16f3b34c25240177d3a03ec6ff1ef8353eb6ae23a4e63bbb3",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_0/job.json": {
+        "sha256": "c2777ceb45125bf9384c479be0ea82cb5aace14b1ff68b0fa59763adeec54ab3",
+        "size_bytes": 4677
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_0/predictions.csv": {
+        "sha256": "921485e614b3d12f9a8d5a022420e57fe2f1f0fc61a04c6433f0793ffb12a096",
+        "size_bytes": 132669
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_0/result.json": {
+        "sha256": "58116bfc230746993abfa2a19fa30b6c22d4524363e2c87b876e783f59904f17",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_0/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_0/worker.log": {
+        "sha256": "eee8c6f082094ba9eca613c6df7e64310bdac6a7b6d1f40932831ba7ca4e1962",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_1/execution.json": {
+        "sha256": "5bd1b82697a35751338a85f9cae1bfca080c5e077d154bfaf75d8e596157aa8e",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_1/job.json": {
+        "sha256": "fb92c422ca19c3d5162eec08d906be28a6a68452b742425a7392ed0830a9e517",
+        "size_bytes": 4677
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_1/predictions.csv": {
+        "sha256": "3851ec3c889f60a9f290f1bdd562531860dca1850ac505b674f880595fe1c21e",
+        "size_bytes": 132929
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_1/result.json": {
+        "sha256": "2d12a0c508ad673ee84b1ae66704d54b71b650659cac24342bfc29c7a27cd5d0",
+        "size_bytes": 1780
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_1/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_1/worker.log": {
+        "sha256": "9188937a57dcca4e8687294383a0de63671e2c2497b28223882936ae7e73de70",
+        "size_bytes": 584
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_2/execution.json": {
+        "sha256": "68b27365c052428eb0745dacf38002ff9a50d8dbbb4b0cfe862326e323cd1b2f",
+        "size_bytes": 136
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_2/job.json": {
+        "sha256": "1f7e8ef938ba16145ef77abbbc569d960df11550e7351c5324fed0d55449dca0",
+        "size_bytes": 4677
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_2/predictions.csv": {
+        "sha256": "e8ff010193002670a055d737e3709d09ec072beded914030db221195a7a54791",
+        "size_bytes": 135385
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_2/result.json": {
+        "sha256": "6a06f83eda96366eeaab49ac785f657b6bd14dcab77e3a52bae13bbc5e4a17f6",
+        "size_bytes": 1781
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_2/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/cv/candidate_11/fold_2/worker.log": {
+        "sha256": "644657ffaafa53f7b8869e78b800ed6ac4e967f3dd10fa7a8b07383ad80e0ecd",
+        "size_bytes": 583
+      },
+      "results/tabicl_v2_cv_v1/cv_results.json": {
+        "sha256": "7d3b6b6cbf7caf50316b6eceff73cd07f60d3c5fada03c96967a8bf4d0965ed1",
+        "size_bytes": 78545
+      },
+      "results/tabicl_v2_cv_v1/run_config.json": {
+        "sha256": "fbe71445c5cc7427eab7054c51d6c9dc2a3392243c2cf8ba59da17ceae39dd53",
+        "size_bytes": 18948
+      },
+      "results/tabicl_v2_cv_v1/smoke/execution.json": {
+        "sha256": "a1cf0822e8e323bd81669dbfaf415ba4240ec0eef92deb861f4bb1b8fb46b36a",
+        "size_bytes": 135
+      },
+      "results/tabicl_v2_cv_v1/smoke/job.json": {
+        "sha256": "cc64cf9241a036a910ee2e9a2cb5775a2f098de30dd351f20899e446447ef361",
+        "size_bytes": 4658
+      },
+      "results/tabicl_v2_cv_v1/smoke/predictions.csv": {
+        "sha256": "dd96e87ddc83bc9dc09c3f9eed388a27cb096f0dbb0b1e047c2ddc1b8a554c29",
+        "size_bytes": 850
+      },
+      "results/tabicl_v2_cv_v1/smoke/result.json": {
+        "sha256": "76aa4eebf0993cc1deee66c9b821aa6ec056d2b6b459af4b4aca1f81bd9443f4",
+        "size_bytes": 2583
+      },
+      "results/tabicl_v2_cv_v1/smoke/warnings.json": {
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "size_bytes": 3
+      },
+      "results/tabicl_v2_cv_v1/smoke/worker.log": {
+        "sha256": "cc194adc1288564cba2e79a6b2c89c4fbffc67745cc4cc50c83738633fbf966b",
+        "size_bytes": 1031
+      },
+      "results/tabicl_v2_cv_v1/cv_evidence.json": {
+        "sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+        "size_bytes": 24729
+      },
+      "results/tabicl_v2_cv_v1/status.json": {
+        "sha256": "0a4a3b0264f23f47190df220d56158019a5720d0f33fc1234ef270d0e74e8160",
+        "size_bytes": 4805
+      },
+      "results/tabicl_v2_cv_v1/run_log.txt": {
+        "sha256": "4920b278b640b8f2fc2bf8ff0c4ef347ea9e857f43953a47842356cc6a9b8867",
+        "size_bytes": 2959
+      }
+    },
+    "scope": "TRAIN-CV selection only; no validation score, refit, comparative superiority or final-test claim"
+  },
+  "audit_reproduction": {
+    "command": "uv run --offline --locked --project environments/tabicl_v2 python - 85525606ecfbc02a1509b7605d96e9445e95a8e9",
+    "stdin_python": "import csv\nimport hashlib\nimport json\nimport math\nfrom collections import Counter\nfrom pathlib import Path\nimport sys\n\nfrom models.tabicl_v2.config import ROOT, candidates, load_plan, preflight\nfrom models.tabicl_v2.cv import load_cv_run\n\nplan = load_plan()\ndata, evidence = preflight(plan)\nimport numpy as np\nfrom sklearn.metrics import log_loss\nfrom evaluation_submission import FIELDS\n\nrun = ROOT / 'results/tabicl_v2_cv_v1'\nconfiguration = json.loads((run / 'run_config.json').read_text())\nstatus = json.loads((run / 'status.json').read_text())\ncv, provenance = load_cv_run(run, plan, evidence)\nassert configuration['git'] == {'revision': sys.argv[1], 'tracked_changes': False}\nassert status['mode'] == 'cv_only' and status['status'] == 'completed'\nassert status['new_fold_adaptations'] == status['unique_fold_adaptations'] == 36\nassert status['reused_fold_adaptations'] == status['full_train_adaptations'] == 0\nassert status['validation_inspections'] == status['models'] == []\nassert not (run / 'models').exists()\nassert len(status['completed_jobs']) == 37\nparameters = candidates(plan)\ntrain = data['train']\ntraining_ids = {row['row_index'] for row in train['metadata']}\ncoverage = [Counter() for _ in parameters]\nrecomputed_losses = np.empty((len(parameters), len(data['cv'])), dtype=np.float64)\nnumeric_features = set(train['X'][0]) - {'target'}\nassert numeric_features == {'scale', 'mass_kg', 'sliding_friction', 'x_m', 'y_m', 'yaw_rad',\n                            'opening_m', 'closing_force_n', 'close_trigger_m', 'descent_speed_m_s'}\nfolds = []\nfor fit, held in data['cv']:\n    assert list(fit) == sorted(fit) and list(held) == sorted(held)\n    fit_groups = {str(train['groups'][index]) for index in fit}\n    held_groups = {str(train['groups'][index]) for index in held}\n    assert not fit_groups & held_groups\n    assert len(fit) + len(held) == len(train['X'])\n    encoded_features = sorted([*numeric_features, *(f'target={family}' for family in {train['X'][index]['target'] for index in fit})])\n    folds.append({'fit': fit, 'held': held, 'fit_groups': fit_groups, 'held_groups': held_groups,\n                  'labels': train['y'][held], 'encoded_features': encoded_features})\nresources = []\nwarning_records = []\nmaximum_loss_difference = 0.0\nfor record in cv['folds']:\n    candidate, fold = record['candidate_index'], record['fold_index']\n    context = folds[fold]\n    directory = run / f'cv/candidate_{candidate:02d}/fold_{fold}'\n    execution = json.loads((directory / 'execution.json').read_text())\n    warnings = json.loads((directory / 'warnings.json').read_text())\n    assert record['kind'] == 'fold' and record['status'] == 'completed'\n    assert record['parameters'] == parameters[candidate]\n    assert record['fit']['context_rows'] == len(context['fit'])\n    assert record['fit']['classes'] == [0, 1]\n    assert record['fit']['encoded_feature_names'] == context['encoded_features']\n    assert record['query_rows'] == len(context['held']) and record['query_split'] == 'train'\n    assert record['torch_threads'] == record['torch_interop_threads'] == 1\n    for key, expected in {**plan['common_training']['fixed_parameters'], **parameters[candidate]}.items():\n        actual = record['resolved_parameters'][key]\n        assert (Path(actual).resolve() == (ROOT / expected).resolve()) if key == 'model_path' else actual == expected\n    assert execution['returncode'] == 0 and 'reason' not in execution\n    cap = plan['common_training']['resource_limits']\n    assert execution['elapsed_seconds'] <= cap['candidate_fold_wall_time_seconds']\n    assert record['peak_rss_bytes'] <= cap['peak_process_rss_bytes']\n    assert execution['peak_rss_bytes'] <= cap['peak_process_rss_bytes']\n    assert 0 <= record['fit']['checkpoint_load_seconds'] <= record['fit']['fit_seconds']\n    assert record['prediction_seconds'] >= 0\n    assert not any(item['category'] in ('RuntimeWarning', 'ConvergenceWarning') for item in warnings)\n    warning_records.extend({'candidate_index': candidate, 'fold_index': fold, **item} for item in warnings)\n    probabilities = np.empty(len(context['held']), dtype=np.float64)\n    with (directory / 'predictions.csv').open(newline='') as stream:\n        reader = csv.DictReader(stream)\n        assert reader.fieldnames == FIELDS\n        for position, (row, index) in enumerate(zip(reader, context['held'], strict=True)):\n            metadata = train['metadata'][index]\n            for key, expected in metadata.items():\n                assert row[key] == str(expected)\n            assert row['success'] == str(train['y'][index])\n            probability = float(row['p_success'])\n            assert math.isfinite(probability) and 0 <= probability <= 1\n            assert repr(probability) == row['p_success']\n            assert row['predicted_success'] == str(int(probability >= 0.5))\n            probabilities[position] = probability\n            coverage[candidate][metadata['row_index']] += 1\n    recomputed_loss = float(log_loss(context['labels'], probabilities, labels=[0, 1]))\n    recomputed_losses[candidate, fold] = recomputed_loss\n    difference = abs(recomputed_loss - record['log_loss'])\n    maximum_loss_difference = max(maximum_loss_difference, difference)\n    assert difference <= 1e-12\n    resources.append({'candidate_index': candidate, 'fold_index': fold,\n                      'worker_wall_seconds': execution['elapsed_seconds'],\n                      'worker_peak_rss_bytes': record['peak_rss_bytes'],\n                      'sampled_tree_peak_rss_bytes': execution['peak_rss_bytes'],\n                      'fit_seconds': record['fit']['fit_seconds'],\n                      'checkpoint_load_seconds': record['fit']['checkpoint_load_seconds'],\n                      'prediction_seconds': record['prediction_seconds']})\nfor seen in coverage:\n    assert set(seen) == training_ids and set(seen.values()) == {1}\nindependent_means = [sum(map(float, row)) / len(row) for row in recomputed_losses]\nindependent_selected = min(range(len(parameters)), key=lambda index: (independent_means[index], index))\nassert cv['selected_candidate_index'] == independent_selected and cv['fixed_candidate_index'] == 1\nfor candidate, mean in enumerate(independent_means):\n    assert abs(cv['candidates'][candidate]['mean_cv_log_loss'] - mean) <= 1e-12\nsmoke = provenance['smoke_result']\nsmoke_execution = json.loads((run / 'smoke/execution.json').read_text())\nassert smoke['fit']['context_rows'] == 320 and smoke['query_rows'] == 5 and smoke['query_split'] == 'train'\nassert smoke['parameters'] == plan['future_smoke']['configuration']\nassert smoke_execution['returncode'] == 0 and 'reason' not in smoke_execution\nassert smoke_execution['elapsed_seconds'] <= cap['smoke_wall_time_seconds']\nassert max(smoke['peak_rss_bytes'], smoke_execution['peak_rss_bytes']) <= cap['peak_process_rss_bytes']\nassert smoke['query_equivalence']['tolerance'] == plan['common_training']['query_policy']['tolerance']\nwith (run / 'smoke/predictions.csv').open(newline='') as stream:\n    assert [int(row['row_index']) for row in csv.DictReader(stream)] == [0, 768, 1584, 2400, 3072]\nprotected = json.loads((ROOT / 'records/tabicl_v2_step2_v1.json').read_text())['protected_inputs_sha256']\nfor relative, expected in protected.items():\n    with (ROOT / relative).open('rb') as stream:\n        assert hashlib.file_digest(stream, 'sha256').hexdigest() == expected, relative\nmanifest = json.loads((run / 'cv_evidence.json').read_text())['sha256']\nartifacts = {str((run / relative).relative_to(ROOT)): {'sha256': checksum, 'size_bytes': (run / relative).stat().st_size}\n             for relative, checksum in manifest.items()}\nfor name in ('cv_evidence.json', 'status.json', 'run_log.txt'):\n    path = run / name\n    with path.open('rb') as stream:\n        artifacts[str(path.relative_to(ROOT))] = {'sha256': hashlib.file_digest(stream, 'sha256').hexdigest(), 'size_bytes': path.stat().st_size}\nprint(json.dumps({'status': 'passed', 'mode': 'TRAIN-only CV', 'source_revision': configuration['git']['revision'],\n    'protocol_sha256': evidence['protocol_sha256'], 'environment_lock_sha256': evidence['environment_lock_sha256'],\n    'checkpoint_sha256': evidence['checkpoint']['sha256'], 'hardware': evidence['platform'],\n    'candidate_count': len(parameters), 'fold_count': len(folds), 'unique_fold_adaptations': len(cv['folds']),\n    'train_rows': len(train['X']), 'train_groups': len(set(train['groups'])),\n    'prediction_rows_checked': sum(sum(seen.values()) for seen in coverage),\n    'every_training_row_predicted_once_per_candidate': True, 'fit_query_groups_disjoint': True,\n    'csv_schema_identities_probabilities_and_thresholds_verified': True,\n    'fold_geometry': [{'fit_rows': len(fold['fit']), 'fit_groups': len(fold['fit_groups']),\n                       'held_out_rows': len(fold['held']), 'held_out_groups': len(fold['held_groups']),\n                       'encoded_features': fold['encoded_features']} for fold in folds],\n    'maximum_recomputed_log_loss_difference': maximum_loss_difference,\n    'independently_recomputed_means_and_selection': True,\n    'selected_candidate_index': cv['selected_candidate_index'], 'fixed_candidate_index': cv['fixed_candidate_index'],\n    'candidates': cv['candidates'], 'cv_wall_time_seconds': cv['cv_wall_time_seconds'],\n    'total_run_seconds': status['elapsed_seconds'], 'resources': resources,\n    'maximum_worker_wall_seconds': max(item['worker_wall_seconds'] for item in resources),\n    'maximum_worker_peak_rss_bytes': max(item['worker_peak_rss_bytes'] for item in resources),\n    'maximum_sampled_tree_peak_rss_bytes': max(item['sampled_tree_peak_rss_bytes'] for item in resources),\n    'warnings': warning_records, 'warning_count': len(warning_records),\n    'full_train_adaptations': 0, 'validation_inspections': 0,\n    'protected_inputs_unchanged': len(protected), 'verified_refit_handoff': provenance,\n    'artifact_count': len(artifacts), 'artifacts': artifacts,\n    'scope': 'TRAIN-CV selection only; no validation score, refit, comparative superiority or final-test claim'},\n    indent=2, allow_nan=False))\n",
+    "stdin_sha256": "ce73313b39f073c23bbce17a0f18db6e9743c239ce371851d95f9fe60a52aaea",
+    "description": "Executed read-only after the full run. Does not fit a model or score validation; checks actual CSVs and verifies the CV-to-refit handoff."
+  },
+  "next_step": {
+    "step": 5,
+    "status": "not_started",
+    "command": "uv run --offline --locked --project environments/tabicl_v2 python -m models.tabicl_v2.train --refit-from results/tabicl_v2_cv_v1 --output results/tabicl_v2_refit_v1",
+    "roles": {
+      "fixed": 1,
+      "tuned": 9
+    },
+    "note": "Use two fresh full-TRAIN adaptations and actual 640-row validation predictions. Reuse these CV records without another search."
+  },
+  "scope": "Complete TRAIN-only CV. No full-TRAIN refit, validation scoring, accepted classifier submission, comparative superiority claim, or private final-test access."
+}

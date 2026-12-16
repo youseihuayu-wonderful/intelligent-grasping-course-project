@@ -1,0 +1,186 @@
+{
+  "constant_train_prior": [
+    {
+      "bin": 0,
+      "count": 0,
+      "lower": 0.0,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.1
+    },
+    {
+      "bin": 1,
+      "count": 0,
+      "lower": 0.1,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.2
+    },
+    {
+      "bin": 2,
+      "count": 0,
+      "lower": 0.2,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.3
+    },
+    {
+      "bin": 3,
+      "count": 0,
+      "lower": 0.3,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.4
+    },
+    {
+      "bin": 4,
+      "count": 320,
+      "lower": 0.4,
+      "mean_p_success": 0.433203125,
+      "observed_success_fraction": 0.4375,
+      "right_closed": false,
+      "upper": 0.5
+    },
+    {
+      "bin": 5,
+      "count": 0,
+      "lower": 0.5,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.6
+    },
+    {
+      "bin": 6,
+      "count": 0,
+      "lower": 0.6,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.7
+    },
+    {
+      "bin": 7,
+      "count": 0,
+      "lower": 0.7,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.8
+    },
+    {
+      "bin": 8,
+      "count": 0,
+      "lower": 0.8,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": false,
+      "upper": 0.9
+    },
+    {
+      "bin": 9,
+      "count": 0,
+      "lower": 0.9,
+      "mean_p_success": null,
+      "observed_success_fraction": null,
+      "right_closed": true,
+      "upper": 1.0
+    }
+  ],
+  "logistic_reference": [
+    {
+      "bin": 0,
+      "count": 76,
+      "lower": 0.0,
+      "mean_p_success": 0.04031926726257961,
+      "observed_success_fraction": 0.0,
+      "right_closed": false,
+      "upper": 0.1
+    },
+    {
+      "bin": 1,
+      "count": 32,
+      "lower": 0.1,
+      "mean_p_success": 0.14112343313735454,
+      "observed_success_fraction": 0.21875,
+      "right_closed": false,
+      "upper": 0.2
+    },
+    {
+      "bin": 2,
+      "count": 32,
+      "lower": 0.2,
+      "mean_p_success": 0.24702447089787669,
+      "observed_success_fraction": 0.125,
+      "right_closed": false,
+      "upper": 0.3
+    },
+    {
+      "bin": 3,
+      "count": 20,
+      "lower": 0.3,
+      "mean_p_success": 0.35656443685977574,
+      "observed_success_fraction": 0.35,
+      "right_closed": false,
+      "upper": 0.4
+    },
+    {
+      "bin": 4,
+      "count": 16,
+      "lower": 0.4,
+      "mean_p_success": 0.4360706439185023,
+      "observed_success_fraction": 0.375,
+      "right_closed": false,
+      "upper": 0.5
+    },
+    {
+      "bin": 5,
+      "count": 24,
+      "lower": 0.5,
+      "mean_p_success": 0.552268946592655,
+      "observed_success_fraction": 0.5416666666666666,
+      "right_closed": false,
+      "upper": 0.6
+    },
+    {
+      "bin": 6,
+      "count": 26,
+      "lower": 0.6,
+      "mean_p_success": 0.631597446039875,
+      "observed_success_fraction": 0.8461538461538461,
+      "right_closed": false,
+      "upper": 0.7
+    },
+    {
+      "bin": 7,
+      "count": 22,
+      "lower": 0.7,
+      "mean_p_success": 0.736981057190469,
+      "observed_success_fraction": 0.8636363636363636,
+      "right_closed": false,
+      "upper": 0.8
+    },
+    {
+      "bin": 8,
+      "count": 34,
+      "lower": 0.8,
+      "mean_p_success": 0.8467920287291912,
+      "observed_success_fraction": 0.7352941176470589,
+      "right_closed": false,
+      "upper": 0.9
+    },
+    {
+      "bin": 9,
+      "count": 38,
+      "lower": 0.9,
+      "mean_p_success": 0.9229651442910959,
+      "observed_success_fraction": 0.9736842105263158,
+      "right_closed": true,
+      "upper": 1.0
+    }
+  ]
+}

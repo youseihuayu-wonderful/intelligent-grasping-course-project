@@ -1,0 +1,90 @@
+{
+  "status": "passed_local_handoff_repair_and_development_validation",
+  "scope": "isolated maintainer repair, not original teammate producer history and not a final-test result",
+  "upstream": {
+    "main": "c79050c471806051a676095b01103573e79154c8",
+    "matt": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+    "ben": "8471464396e1953bf7c34ee98164e6cb8667ca24"
+  },
+  "verification": {
+    "syntax_checked_python_files": 4,
+    "full_train_models_produced": 4,
+    "fresh_consumer_processes_passed": 4,
+    "validation_rows_per_model": 640,
+    "strict_submissions_accepted": 4,
+    "common_scorer_passed": true,
+    "group_bootstrap_resamples": 2000,
+    "edge_and_integrity_checks": {
+      "matt_import_has_no_training_or_output": true,
+      "matt_existing_output_refused_without_model_change": true,
+      "ben_import_has_no_training_or_output": true,
+      "ben_existing_output_refused_without_model_change": true,
+      "reviewed_source_unchanged_during_training_and_verification": true,
+      "all_data_and_fold_snapshots_unchanged": true
+    }
+  },
+  "verification_history": [
+    {
+      "stage": "first overwrite check",
+      "outcome": "reviewer assertion expected the word existing; actual correct Matt refusal said new path",
+      "original_refusal_log": "verification/matt_overwrite_refusal.log",
+      "production_source_changed": false
+    },
+    {
+      "stage": "corrected semantic overwrite assertion",
+      "outcome": "passed for both models; artifact bytes unchanged"
+    }
+  ],
+  "replay_results": {
+    "matt_baseline": {
+      "saved_model_prediction_max_abs_difference": 0.0,
+      "previous_reference_max_abs_difference": 0.0,
+      "log_loss": 0.4926094017528836,
+      "classifier_input_dimensions": 15
+    },
+    "matt_interactions": {
+      "saved_model_prediction_max_abs_difference": 0.0,
+      "previous_reference_max_abs_difference": 0.0,
+      "log_loss": 0.42829544638905065,
+      "classifier_input_dimensions": 60
+    },
+    "ben_baseline": {
+      "saved_model_prediction_max_abs_difference": 0.0,
+      "previous_reference_max_abs_difference": 2.9411315938254745e-08,
+      "log_loss": 0.38890748484227766,
+      "classifier_input_dimensions": 15
+    },
+    "ben_selected": {
+      "saved_model_prediction_max_abs_difference": 0.0,
+      "previous_reference_max_abs_difference": 2.966461176701074e-08,
+      "log_loss": 0.3869984520725106,
+      "classifier_input_dimensions": 15
+    }
+  },
+  "new_fit_scope": {
+    "matt_selected_full_train_refits": 2,
+    "matt_new_cv_fits": 0,
+    "ben_cv_candidate_fits": 36,
+    "ben_full_train_refits": 2
+  },
+  "reproducibility_limits": [
+    "Matt historical CV producer logs/timings and full-precision old coefficient values were not supplied; preserved as missing rather than invented.",
+    "Ben original producer environment remains unknown; the new repair run has its own exact dependency pins and actual logs.",
+    "Local repair sources are content-addressed snapshots, not newly committed upstream revisions.",
+    "Final roster and model-freeze approval must distinguish Matt L1 routes from the original squared-loss LASSO-plus-L2 route."
+  ],
+  "next_gate": "Review/adopt these repaired artifacts and record final model/source/environment/threshold hashes before launching independent final collection.",
+  "github_changed": false,
+  "teammate_branches_changed": false,
+  "private_final_accessed": false,
+  "historical_test_scored": false,
+  "pilot_scored": false,
+  "final_test_executed": false,
+  "artifacts": {
+    "matt_run": "matt/handoff_runs/matt_repair_20261212_01",
+    "ben_run": "ben/results/xgboost_handoff_repair_20261212",
+    "submissions": "verification/submissions",
+    "unified_validation": "verification/unified_validation",
+    "replay_entry": "verification/replay_consumer.py"
+  }
+}

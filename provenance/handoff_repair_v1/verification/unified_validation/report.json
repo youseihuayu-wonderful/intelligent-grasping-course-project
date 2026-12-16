@@ -1,0 +1,584 @@
+{
+  "artifacts_sha256": {
+    "bootstrap_group_weights.csv": "2e03357db8a59d3e121dd53464bb2687dbb8118f612329d61591db37ebfcb6d1",
+    "calibration_bins.json": "8f34a9538f215018c2986ee3ef017c43d174e509ce83261f83cf48ad1ec043c5",
+    "comparison.csv": "882c3e975c0b955129185550b9a96e3a541a49688519e2bf987a06aca383a9ae",
+    "confusion_matrices.json": "019d4568f34776393f4a3a85cb7d5836d0843395e69012cc305fbbf0a7c0ea2e",
+    "error_summary.json": "b39c4a27432e8c4cddbf559e24d790526585326c8215df1862e9b77a93791348",
+    "errors/ben_xgb_baseline.csv": "0ca986e0c95cf9d2bc0460e0fb87c9db98eeb2661688aaee29f2135f09d14eca",
+    "errors/ben_xgb_selected.csv": "e7a7e7ba6fc01723b0ccf73862a541df08041c67a9434bfc9cee8d06cf48123b",
+    "errors/constant_train_prior.csv": "72606673f8767422851af6f94717dee641ac904130f6932872524bb72b7cdc82",
+    "errors/matt_l1_baseline.csv": "041db52e4654a5cb9acef7cad2fca47ca791336c4c59b3510b0304fc733c1c8f",
+    "errors/matt_l1_interactions.csv": "d7e983147dfaa1a59f0902f10001a89ab8588ed1b20e167f567e5fac240d3291",
+    "family_metrics.json": "05aca053d998cf22a356bd3148c77bfeccb09af763e9fe30a231a9aede8cf13b",
+    "predictions/ben_xgb_baseline.csv": "30bf3521b538f72de7df7d2441276a3b7b124204a17598903c17b8c3529517e5",
+    "predictions/ben_xgb_selected.csv": "a95b33c8cf25a408624867d776c38a356a0870a9a503c55aaea8d8a051a06650",
+    "predictions/constant_train_prior.csv": "dc1459682553b82261f71e13da9a4490a0a2d17c4a36ec5475d29f51d128e109",
+    "predictions/matt_l1_baseline.csv": "72a3c013908fd04148fff1a080ab30fd7af1ffea0bc1b9b25bb20a41260158a5",
+    "predictions/matt_l1_interactions.csv": "2f529489e7585a5b5cb2f56fe89bb6e2413b33efe21c3cf074de14e11585fe35",
+    "summary.md": "ab46ca60a30341ffe5843f61de6c1baf81ca894bb4102f0653423494462a42dd",
+    "uncertainty.json": "c8478e37ce6c0db4c4787fe7ead2183cd6e3bc23dd3db47c223c7a7818afa5cb"
+  },
+  "command": [
+    "evaluate_models.py",
+    "--submission",
+    "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/verification/submissions/matt_l1_baseline.json",
+    "--submission",
+    "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/verification/submissions/matt_l1_interactions.json",
+    "--submission",
+    "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/verification/submissions/ben_xgb_baseline.json",
+    "--submission",
+    "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/verification/submissions/ben_xgb_selected.json",
+    "--reference",
+    "matt_l1_baseline",
+    "--output",
+    "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/verification/unified_validation"
+  ],
+  "constant_train_prior": {
+    "fit_support": {
+      "failures_0": 1451,
+      "groups": 160,
+      "rows": 2560,
+      "successes_1": 1109
+    },
+    "metrics": {
+      "balanced_accuracy": 0.5,
+      "brier": 0.23838882446289061,
+      "confusion_matrix": [
+        [
+          397,
+          0
+        ],
+        [
+          243,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 1.0,
+      "log_loss": 0.6698121072842929,
+      "roc_auc": 0.5,
+      "undefined": {}
+    },
+    "p_success": 0.433203125
+  },
+  "frozen_data_audit": {
+    "counts": {
+      "test": {
+        "failures": 423,
+        "groups": 40,
+        "rows": 640,
+        "successes": 217
+      },
+      "train": {
+        "failures": 1451,
+        "groups": 160,
+        "rows": 2560,
+        "successes": 1109
+      },
+      "validation": {
+        "failures": 397,
+        "groups": 40,
+        "rows": 640,
+        "successes": 243
+      }
+    },
+    "cv_folds": 3,
+    "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+    "historical_test_already_inspected": true,
+    "sha256": {
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+    }
+  },
+  "implementation_sha256": {
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+    "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "limitations": [
+    "This is repeatedly usable development validation, not an untouched final assessment or proof of real-robot success.",
+    "Only submitted models have results. No LASSO/Random Forest/XGBoost run is fabricated or inferred from another model.",
+    "Artifact hashes and feature/training declarations are checked, but arbitrary training execution, fold-local transformations and prediction origin are not independently proven from CSV/report files.",
+    "No artifact is unpickled. Review producer code and training evidence before claiming fully controlled or leakage-free model development.",
+    "Tuning budgets and hardware may differ; provenance records actual supplied information, not a certification of equal training effort.",
+    "Group-bootstrap intervals are approximate descriptive uncertainty, not row-IID or multiplicity-adjusted significance guarantees.",
+    "Failure recall alone can favour a constant all-failure classifier; interpret it with the other metrics and supports.",
+    "Calibration bins are descriptive diagnostics, not a fitted calibrator or proof of calibrated probabilities."
+  ],
+  "models": {
+    "ben_xgb_baseline": {
+      "declared_cv_candidate_count": 12,
+      "declared_training_metadata": {
+        "protocol": {
+          "decision_threshold": 0.5,
+          "features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "fit_partition": "train",
+          "score_partition": "validation",
+          "seed": 5644,
+          "selection": "Fixed predeclared baseline candidate 0; separate TRAIN refit."
+        },
+        "selection": {
+          "candidate_index": 0,
+          "mean_cv_log_loss": 0.4631875554720561,
+          "parameters": {
+            "clf__learning_rate": 0.03,
+            "clf__max_depth": 3,
+            "clf__min_child_weight": 1
+          },
+          "search_selected_candidate_index": 1
+        },
+        "versions": {
+          "cloudpickle": "3.1.3",
+          "joblib": "1.6.0",
+          "narwhals": "2.31.0",
+          "numpy": "2.5.0",
+          "pandas": "3.0.0",
+          "python": "3.12.12",
+          "python-dateutil": "4.0.0",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "threadpoolctl": "3.8.0",
+          "tzdata": "2026.6",
+          "xgboost": "3.2.0"
+        }
+      },
+      "metrics": {
+        "balanced_accuracy": 0.8089944128287258,
+        "brier": 0.12533569134371203,
+        "confusion_matrix": [
+          [
+            345,
+            52
+          ],
+          [
+            61,
+            182
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8690176322418136,
+        "log_loss": 0.38890748484227766,
+        "roc_auc": 0.9009287765235148,
+        "undefined": {}
+      },
+      "provenance": {
+        "feature_declaration_checked": true,
+        "files": {
+          "model_artifact": {
+            "path": "../../ben/results/xgboost_handoff_repair_20261212/xgb_baseline.joblib",
+            "sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc"
+          },
+          "predictions": {
+            "path": "../../ben/results/xgboost_handoff_repair_20261212/val_predictions_xgb_baseline.csv",
+            "sha256": "30bf3521b538f72de7df7d2441276a3b7b124204a17598903c17b8c3529517e5"
+          },
+          "run_report": {
+            "path": "../../ben/results/xgboost_handoff_repair_20261212/report_xgb_baseline.json",
+            "sha256": "d1f535507dd8027d8903c3f477e389226ba3ae635904a5b70ea2a5a44c043879"
+          },
+          "training_code": {
+            "path": "../../ben/run_xgboost.py",
+            "sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+          }
+        },
+        "limitations": [
+          "Feature names and training protocol are checked declarations, not model introspection.",
+          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
+          "Prediction validation cannot rule out malicious or misreported training leakage."
+        ],
+        "manifest_path_relative_to_repository": "../verification/submissions/ben_xgb_baseline.json",
+        "manifest_sha256": "eea304e518a98e3d26b6b01510182c739db69a596ce3126f3238340618ac737d",
+        "model_artifact_deserialized": false,
+        "probability_class": 1,
+        "schema_version": 1,
+        "training_execution_independently_verified": false
+      }
+    },
+    "ben_xgb_selected": {
+      "declared_cv_candidate_count": 12,
+      "declared_training_metadata": {
+        "protocol": {
+          "decision_threshold": 0.5,
+          "features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "fit_partition": "train",
+          "score_partition": "validation",
+          "seed": 5644,
+          "selection": "Minimum unweighted mean frozen TRAIN-CV log loss; exact ties choose lowest candidate index."
+        },
+        "selection": {
+          "candidate_index": 1,
+          "mean_cv_log_loss": 0.46074873208999634,
+          "parameters": {
+            "clf__learning_rate": 0.03,
+            "clf__max_depth": 3,
+            "clf__min_child_weight": 5
+          },
+          "search_selected_candidate_index": 1
+        },
+        "versions": {
+          "cloudpickle": "3.1.3",
+          "joblib": "1.6.0",
+          "narwhals": "2.31.0",
+          "numpy": "2.5.0",
+          "pandas": "3.0.0",
+          "python": "3.12.12",
+          "python-dateutil": "4.0.0",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "threadpoolctl": "3.8.0",
+          "tzdata": "2026.6",
+          "xgboost": "3.2.0"
+        }
+      },
+      "metrics": {
+        "balanced_accuracy": 0.8113889148034124,
+        "brier": 0.12456432703742415,
+        "confusion_matrix": [
+          [
+            342,
+            55
+          ],
+          [
+            58,
+            185
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8614609571788413,
+        "log_loss": 0.3869984520725106,
+        "roc_auc": 0.9021519420343939,
+        "undefined": {}
+      },
+      "provenance": {
+        "feature_declaration_checked": true,
+        "files": {
+          "model_artifact": {
+            "path": "../../ben/results/xgboost_handoff_repair_20261212/xgb_selected.joblib",
+            "sha256": "197c2c99e1342370d11a312763584db0e805b102d7e593ce6b1def7fa4f39632"
+          },
+          "predictions": {
+            "path": "../../ben/results/xgboost_handoff_repair_20261212/val_predictions_xgb_selected.csv",
+            "sha256": "a95b33c8cf25a408624867d776c38a356a0870a9a503c55aaea8d8a051a06650"
+          },
+          "run_report": {
+            "path": "../../ben/results/xgboost_handoff_repair_20261212/report_xgb_selected.json",
+            "sha256": "0e31d4e8ac88b7fa9945f88d52cd38b7302078f137c57b0f16e6751acf665526"
+          },
+          "training_code": {
+            "path": "../../ben/run_xgboost.py",
+            "sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+          }
+        },
+        "limitations": [
+          "Feature names and training protocol are checked declarations, not model introspection.",
+          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
+          "Prediction validation cannot rule out malicious or misreported training leakage."
+        ],
+        "manifest_path_relative_to_repository": "../verification/submissions/ben_xgb_selected.json",
+        "manifest_sha256": "bd8a645353c3e474433d5487f1af92a541606b2282bd74580e472d2067a7b47d",
+        "model_artifact_deserialized": false,
+        "probability_class": 1,
+        "schema_version": 1,
+        "training_execution_independently_verified": false
+      }
+    },
+    "matt_l1_baseline": {
+      "declared_cv_candidate_count": null,
+      "declared_training_metadata": {
+        "protocol": {
+          "decision_threshold": 0.5,
+          "features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "fit_partition": "train",
+          "historical_test_already_inspected": true,
+          "probability_class": 1,
+          "score_partition": "validation",
+          "seed": 5644,
+          "selection": "Original unweighted arithmetic mean of three TRAIN-CV log losses; np.argmin chooses first candidate on an exact tie. The audited C is frozen, not reselected from rounded CSV values."
+        },
+        "selection": {
+          "C": 0.1,
+          "class_weight": null,
+          "fit_intercept": true,
+          "l1_ratio": 1.0,
+          "max_iter": 10000,
+          "origin": "previously audited frozen PR5 TRAIN-CV selection",
+          "random_state": 5644,
+          "solver": "saga",
+          "tol": 0.0001
+        },
+        "versions": {
+          "cloudpickle": "3.1.3",
+          "joblib": "1.6.0",
+          "narwhals": "2.29.0",
+          "numpy": "2.5.0",
+          "python": "3.12.12",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "threadpoolctl": "3.8.0"
+        }
+      },
+      "metrics": {
+        "balanced_accuracy": 0.7160649314301708,
+        "brier": 0.16302074261804203,
+        "confusion_matrix": [
+          [
+            348,
+            49
+          ],
+          [
+            108,
+            135
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8765743073047859,
+        "log_loss": 0.4926094017528836,
+        "roc_auc": 0.8403406204973515,
+        "undefined": {}
+      },
+      "provenance": {
+        "feature_declaration_checked": true,
+        "files": {
+          "model_artifact": {
+            "path": "../../matt/handoff_runs/matt_repair_20261212_01/baseline_pipeline.joblib",
+            "sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb"
+          },
+          "predictions": {
+            "path": "../../matt/handoff_runs/matt_repair_20261212_01/baseline_validation_predictions.csv",
+            "sha256": "72a3c013908fd04148fff1a080ab30fd7af1ffea0bc1b9b25bb20a41260158a5"
+          },
+          "run_report": {
+            "path": "../../matt/handoff_runs/matt_repair_20261212_01/baseline_report.json",
+            "sha256": "249427fb8791f9a259d393311c07975ee873625e15f855871b595a12ad9aba97"
+          },
+          "training_code": {
+            "path": "../../matt/MM_interactions_compare.py",
+            "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+          }
+        },
+        "limitations": [
+          "Feature names and training protocol are checked declarations, not model introspection.",
+          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
+          "Prediction validation cannot rule out malicious or misreported training leakage."
+        ],
+        "manifest_path_relative_to_repository": "../verification/submissions/matt_l1_baseline.json",
+        "manifest_sha256": "f40910ad57ac933a1a08b276297367dbec8c1cdb89e98b92f9917f88dae0e378",
+        "model_artifact_deserialized": false,
+        "probability_class": 1,
+        "schema_version": 1,
+        "training_execution_independently_verified": false
+      }
+    },
+    "matt_l1_interactions": {
+      "declared_cv_candidate_count": null,
+      "declared_training_metadata": {
+        "protocol": {
+          "decision_threshold": 0.5,
+          "features": [
+            "target",
+            "scale",
+            "mass_kg",
+            "sliding_friction",
+            "x_m",
+            "y_m",
+            "yaw_rad",
+            "opening_m",
+            "closing_force_n",
+            "close_trigger_m",
+            "descent_speed_m_s"
+          ],
+          "fit_partition": "train",
+          "historical_test_already_inspected": true,
+          "probability_class": 1,
+          "score_partition": "validation",
+          "seed": 5644,
+          "selection": "Original unweighted arithmetic mean of three TRAIN-CV log losses; np.argmin chooses first candidate on an exact tie. The audited C is frozen, not reselected from rounded CSV values."
+        },
+        "selection": {
+          "C": 0.3,
+          "class_weight": null,
+          "fit_intercept": true,
+          "l1_ratio": 1.0,
+          "max_iter": 10000,
+          "origin": "previously audited frozen PR5 TRAIN-CV selection",
+          "random_state": 5644,
+          "solver": "saga",
+          "tol": 0.0001
+        },
+        "versions": {
+          "cloudpickle": "3.1.3",
+          "joblib": "1.6.0",
+          "narwhals": "2.29.0",
+          "numpy": "2.5.0",
+          "python": "3.12.12",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "threadpoolctl": "3.8.0"
+        }
+      },
+      "metrics": {
+        "balanced_accuracy": 0.7880451120025708,
+        "brier": 0.13809530836678563,
+        "confusion_matrix": [
+          [
+            330,
+            67
+          ],
+          [
+            62,
+            181
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8312342569269522,
+        "log_loss": 0.42829544638905065,
+        "roc_auc": 0.8787977734241379,
+        "undefined": {}
+      },
+      "provenance": {
+        "feature_declaration_checked": true,
+        "files": {
+          "model_artifact": {
+            "path": "../../matt/handoff_runs/matt_repair_20261212_01/interactions_pipeline.joblib",
+            "sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae"
+          },
+          "predictions": {
+            "path": "../../matt/handoff_runs/matt_repair_20261212_01/interactions_validation_predictions.csv",
+            "sha256": "2f529489e7585a5b5cb2f56fe89bb6e2413b33efe21c3cf074de14e11585fe35"
+          },
+          "run_report": {
+            "path": "../../matt/handoff_runs/matt_repair_20261212_01/interactions_report.json",
+            "sha256": "ffee4349416c1a1ca1689e23fcb84e88c9b877e8fc3ce90c04fa308f2c621f98"
+          },
+          "training_code": {
+            "path": "../../matt/MM_interactions_compare.py",
+            "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+          }
+        },
+        "limitations": [
+          "Feature names and training protocol are checked declarations, not model introspection.",
+          "Hash binding does not prove fit data, fold-local preprocessing, or probability origin.",
+          "Prediction validation cannot rule out malicious or misreported training leakage."
+        ],
+        "manifest_path_relative_to_repository": "../verification/submissions/matt_l1_interactions.json",
+        "manifest_sha256": "582f18cab56151f6a6d255a8e51ef7a2e37446a6573ca4e8e3de01c188aeca10",
+        "model_artifact_deserialized": false,
+        "probability_class": 1,
+        "schema_version": 1,
+        "training_execution_independently_verified": false
+      }
+    }
+  },
+  "protocol": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 5644,
+    "dataset": "frozen_v1",
+    "decision_threshold": 0.5,
+    "features": [
+      "target",
+      "scale",
+      "mass_kg",
+      "sliding_friction",
+      "x_m",
+      "y_m",
+      "yaw_rad",
+      "opening_m",
+      "closing_force_n",
+      "close_trigger_m",
+      "descent_speed_m_s"
+    ],
+    "historical_test_rows_scored": 0,
+    "log_loss_clipping_epsilon": 2.220446049250313e-16,
+    "lower_is_better": [
+      "log_loss",
+      "brier"
+    ],
+    "metric_keys": [
+      "log_loss",
+      "brier",
+      "roc_auc",
+      "balanced_accuracy",
+      "failure_recall"
+    ],
+    "model_artifacts_deserialized": false,
+    "models_trained": 0,
+    "pilot_rows_scored": 0,
+    "primary_metric": "log_loss",
+    "probability_class": 1,
+    "reference": "matt_l1_baseline",
+    "score_partition": "validation",
+    "sealed_final_plan_opened": false,
+    "threshold_tie_class": 1
+  },
+  "software": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "python": "3.12.12",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "status": "passed_validation_prediction_and_metric_checks",
+  "support": {
+    "failures_0": 397,
+    "groups": 40,
+    "rows": 640,
+    "successes_1": 243
+  },
+  "wall_s": 13.819467666966375
+}

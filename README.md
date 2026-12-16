@@ -10,6 +10,8 @@ Predict the probability that a robotic **grasp-and-hold** will succeed from an o
 
 [Quick start](#install-validate-and-run) · [Data and splits](#frozen-data-and-its-limits) · [Published results](#development-results) · [Proposal and study plan](docs/proposal/README.md) · [Simulation demo](#simulation-demo)
 
+- **[Reviewed models → locked predictions → label scoring](docs/FINAL_EVALUATION.md)** — [LR/RF public-pilot rehearsal](docs/LR_RF_DEVELOPMENT.md) and [all-model freeze acceptance](docs/FULL_MODEL_FREEZE.md). These checks do not use a fresh independent test or demonstrate improved robot execution.
+
 ## Install, validate, and run
 
 Prerequisites: **Python 3.12** and [uv](https://docs.astral.sh/uv/getting-started/installation/). The examples use a POSIX shell; Windows users should set the same environment variables in their shell.
@@ -98,9 +100,9 @@ uv run --locked python package_data.py --output grasp_dataset_v1_local_001.zip
 | Compact-feature exploration | Nested full / sparse / speed-only / object-only comparisons | [Separate exploratory protocol and results](docs/SPARSE_FEATURE_EXPERIMENT.md#executed-results) |
 | Random Forest | Original candidate-8 forest as the designated reference | [Accepted proxy/RF comparison](docs/RULE_VS_RF_RESULTS.md); training archive linked below |
 | Physical proxy | Log friction–force–mass ratio → scaled L2 Logistic | [Accepted implementation and results](models/rule_proxy/) |
-| L1 Logistic interactions | Main effects versus main effects + 45 numeric pairwise products | [Matt's PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5); integration pending |
-| XGBoost | Boosted-tree baseline and parameter search | [Ben's PR #3](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3); integration pending |
-| TabICLv2 | Pretrained tabular transformer; TRAIN-only in-context learning with fixed neural weights | [Shihua's PR #8](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/8); draft, integration pending |
+| L1 Logistic interactions | Main effects versus main effects + 45 numeric pairwise products | [Matt's merged PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5); [reviewed integration](docs/FULL_MODEL_FREEZE.md) |
+| XGBoost | Boosted-tree baseline and parameter search | [Ben's merged PR #3](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3); [reviewed integration](docs/FULL_MODEL_FREEZE.md) |
+| TabICLv2 | Pretrained tabular transformer; TRAIN-only in-context learning with fixed neural weights | [Shihua's merged PR #8](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/8); [separate environment](environments/tabicl_v2/README.md) |
 
 **Common procedure:** use the same TRAIN rows and three grouped folds; fit encoding, scaling and feature selection only within the fitting fold; minimize mean held-out-fold log loss; then refit on all TRAIN rows and evaluate the same 640 validation rows. Do not regenerate random row-wise splits or refit on TRAIN + validation.
 
@@ -110,7 +112,7 @@ The [machine-readable plan](protocols/model_training_v1.json) and [training/deli
 
 ### Classifier branches
 
-[`logistic-lasso`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/logistic-lasso) preserves linear-model work. [`random-forest`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/random-forest) archives the complete RF snapshot at [367c033](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb), including its original comparison, baseline and physical-execution dependencies. The accepted proxy/RF comparison is also available on `main`; this does not mean the archived forest was newly retrained here.
+[`logistic-lasso`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/logistic-lasso) preserves linear-model work. [`random-forest`](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/random-forest) archives the complete RF snapshot at [367c033](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/tree/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb), including its original comparison, baseline and physical-execution dependencies. The accepted proxy/RF comparison is also available on `main`; this does not mean the archived forest was newly retrained here. The [development rehearsal](docs/LR_RF_DEVELOPMENT.md) uses that reviewed RF for inference only.
 
 ## Run additional experiments
 
@@ -124,7 +126,7 @@ uv run --locked python train_lasso.py --output results/lasso_logistic_local_001
 uv run --locked python -m models.rule_proxy.train --output results/rule_proxy_local_001
 ```
 
-XGBoost and TabICLv2 are **not** in the root lockfile; their method-specific environments and artifacts must be reviewed before integration. The root quick start trains neither extension. Local repair runs or PR experiments must not be described as already merged results.
+XGBoost and TabICLv2 are **not** in the root lockfile. Use the [XGBoost handoff environment](requirements-xgboost-handoff.txt) or [TabICLv2 method environment](environments/tabicl_v2/README.md), respectively; the root quick start trains neither extension. [Reviewed handoff records](docs/FULL_MODEL_FREEZE.md) distinguish source-bound maintainer repairs from original producer outputs. Large frozen model artifacts remain separate and must be hash-checked before loading.
 
 To recompute the published Logistic/LASSO comparison from committed predictions, without loading model binaries:
 
@@ -170,10 +172,16 @@ Rounded overview of **the same 640 development-validation trials / 40 groups**:
 | LASSO selector + L2 Logistic | 0.4942 | 0.8380 | [Run report](results/lasso_logistic_v1/report.json) |
 | Original Random Forest | 0.4235 | 0.8923 | [Accepted comparison](results/rule_vs_rf_v1/comparison.csv) |
 | Physical proxy + L2 Logistic | 0.5571 | 0.7863 | [Run report](results/rule_proxy_v1/report.json) |
+| L1 Logistic main effects | 0.4926 | 0.8403 | [Reviewed common comparison](results/full_model_freeze_acceptance_v1/validation/comparison.csv) |
+| L1 Logistic interactions | 0.4283 | 0.8788 | [Reviewed common comparison](results/full_model_freeze_acceptance_v1/validation/comparison.csv) |
+| XGBoost baseline | 0.3889 | 0.9009 | [Reviewed common comparison](results/full_model_freeze_acceptance_v1/validation/comparison.csv) |
+| XGBoost selected | 0.3870 | 0.9022 | [Reviewed common comparison](results/full_model_freeze_acceptance_v1/validation/comparison.csv) |
+| TabICLv2 fixed | 0.3996 | 0.8945 | [Reviewed common comparison](results/full_model_freeze_acceptance_v1/validation/comparison.csv) |
+| TabICLv2 CV-selected | 0.4000 | 0.8948 | [Reviewed common comparison](results/full_model_freeze_acceptance_v1/validation/comparison.csv) |
 
-The forest has lower point-estimate loss than this simple proxy. The original LASSO route does not remove a raw predictor or demonstrate an improvement over full Logistic. Different search budgets and repeated validation inspection prevent treating this table as an equal-budget final ranking.
+XGBoost has the lowest observed validation log loss; CV-selected TabICLv2 has the highest observed accuracy. The original LASSO route does not remove a raw predictor or demonstrate an improvement over full Logistic. Different search budgets, pretraining resources and repeated validation inspection prevent treating this table as an equal-budget final ranking.
 
-These are **classifier scores, not newly executed robot success rates or speedups**. Final independent-test and configuration-policy execution results are not yet available. The L1, XGBoost and TabICLv2 branch results remain separate until their handoffs are integrated.
+These are **classifier scores, not newly executed robot success rates or speedups**. Final independent-test and matched configuration-policy execution results are not yet available. Integration and replay acceptance do not replace those scientific evaluations.
 
 For deeper analysis: [proxy/RF findings and disagreements](docs/RULE_VS_RF_RESULTS.md), [RF reproduction audit](docs/RF_REPRODUCTION_AUDIT.md), [audit conclusion](results/rf_reproduction_audit_6c7d376/audit_conclusion.json), and [feature-subset exploration](docs/SPARSE_FEATURE_EXPERIMENT.md).
 
@@ -193,12 +201,12 @@ The storage demo is not an additional classifier-training batch. Older two-objec
 
 ## Team workflow
 
-| Member | Responsibility | Current handoff |
+| Member | Responsibility | Published contribution |
 |---|---|---|
-| Shihua Yu | Simulation/data foundation, quality checks, shared evaluation, TabICLv2 comparison, integration and final-test coordination | Shared infrastructure and development evidence published; independent final evaluation pending. [TabICLv2 / PR #8](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/8) (draft; integration pending) |
-| Francesco Di Mise | Physical proxy, RF comparison, reproduction records and disagreement analysis | [PR #4](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/4) merged |
-| Matthew Mikalsen | L1 Logistic main-effect / interaction comparison and coefficient analysis | [PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5), integration pending |
-| Benjamin Heep | XGBoost baseline, tuning and validation | [PR #3](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3), integration pending |
+| Shihua Yu | Simulation/data foundation, quality checks, shared evaluation, TabICLv2 comparison, integration and final-test coordination | [TabICLv2 / merged PR #8](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/8); [all-model acceptance](docs/FULL_MODEL_FREEZE.md); fresh independent evaluation remains separate |
+| Francesco Di Mise | Physical proxy, RF comparison, reproduction records and disagreement analysis | [Merged PR #4](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/4) |
+| Matthew Mikalsen | L1 Logistic main-effect / interaction comparison and coefficient analysis | [Merged PR #5](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/5); reviewed repair provenance preserved |
+| Benjamin Heep | XGBoost baseline, tuning and validation | [Merged PR #3](https://github.com/youseihuayu-wonderful/intelligent-grasping-course-project/pull/3); reviewed repair provenance preserved |
 
 1. Validate the shared package and use the same inputs, group assignments, CV folds and metric definitions.
 2. Develop methods in separate branches. Preserve actual source, attempts, dependency versions, predictions and logs; review against the [handoff checklist](docs/MODEL_TRAINING_AND_DELIVERY.md#7-as-acceptance-gate-and-final-test-boundary).

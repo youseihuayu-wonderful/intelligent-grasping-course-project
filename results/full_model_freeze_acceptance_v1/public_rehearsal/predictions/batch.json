@@ -1,0 +1,10 @@
+{
+  "collection_plan_sha256": "ca384e9b365eddaa56c6aa09762181eeca3706773645ced3db01bed508a8f2b9",
+  "input_file": "inputs.csv",
+  "inputs_sha256": "8445474ea535a31722a1ff736e28dd5231fac483d5fb71055954a975e490476d",
+  "policy_sha256": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+  "protocol_id": "course_independent_test_v1",
+  "purpose": "development",
+  "schema_version": 1,
+  "source_dataset_sha256": "9ebd410dee2d5eaa8fcda61c9ed792a67cbf17dcfe93b32abdd6f87bfc7a1445"
+}

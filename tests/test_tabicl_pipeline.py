@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 import zipfile
 
 import numpy as np
@@ -18,6 +19,7 @@ from sklearn.pipeline import Pipeline
 from baseline import FEATURES
 from data_access import make_preprocessor
 from evaluation_submission import FIELDS
+from models.tabicl_v2.config import digest, load_plan
 from models.tabicl_v2.pipeline import (
     RawFeatureGuard, build_pipeline, fit_pipeline, load_bundle,
     predict_success, save_bundle, success_probabilities, write_predictions,
@@ -304,9 +306,15 @@ class RealCheckpointTests(unittest.TestCase):
     def test_real_offline_bundle_replay_and_query_independence(self):
         self.assertIsNotNone(importlib.util.find_spec("tabicl"),
                              "The requested real-checkpoint test requires the pinned TabICL package")
-        plan = json.loads((ROOT / "protocols/tabicl_v2_comparison_v1.json").read_text())
-        self.assertTrue((ROOT / plan["foundation_model"]["local_checkpoint"]).is_file(),
+        plan = load_plan()
+        foundation = plan["foundation_model"]
+        checkpoint = ROOT / foundation["local_checkpoint"]
+        self.assertTrue(checkpoint.is_file(),
                         "The requested real-checkpoint test requires the pinned checkpoint")
+        self.assertEqual(checkpoint.stat().st_size, foundation["checkpoint_size_bytes"],
+                         "The requested real-checkpoint test requires the pinned checkpoint size")
+        self.assertEqual(digest(checkpoint), foundation["checkpoint_sha256"],
+                         "The requested real-checkpoint test requires the pinned checkpoint SHA-256")
         with tempfile.TemporaryDirectory() as directory:
             environment = dict(os.environ, **plan["common_training"]["thread_environment"],
                                HF_HUB_OFFLINE="1", HF_HOME=str(Path(directory) / "empty-hub-cache"),
@@ -319,15 +327,35 @@ class RealCheckpointTests(unittest.TestCase):
 
 
 class CheckpointGateTests(unittest.TestCase):
+    def test_wrong_checkpoint_is_rejected_before_launching_replay(self):
+        expected = b"good"
+        with tempfile.TemporaryDirectory() as directory:
+            checkpoint = Path(directory) / "wrong.ckpt"
+            plan = {"foundation_model": {
+                "local_checkpoint": str(checkpoint),
+                "checkpoint_size_bytes": len(expected),
+                "checkpoint_sha256": hashlib.sha256(expected).hexdigest(),
+            }}
+            case = RealCheckpointTests("test_real_offline_bundle_replay_and_query_independence")
+            for content, message in ((b"bad", "checkpoint size"), (b"evil", "checkpoint SHA-256")):
+                checkpoint.write_bytes(content)
+                with (self.subTest(content=content),
+                      mock.patch.dict(globals(), {"load_plan": lambda: plan}),
+                      mock.patch.object(importlib.util, "find_spec", return_value=object()),
+                      mock.patch.object(subprocess, "run") as launch):
+                    with self.assertRaisesRegex(AssertionError, message):
+                        case.test_real_offline_bundle_replay_and_query_independence()
+                    launch.assert_not_called()
+
     def test_requested_replay_fails_instead_of_skipping_missing_prerequisites(self):
         code = """
 import importlib.util, json, os, runpy, sys, unittest
 from unittest import mock
 requested, dependency = json.loads(sys.argv[2])
-if requested:
-    os.environ["TABICL_REAL_CHECKPOINT_TESTS"] = "1"
-else:
+if requested is None:
     os.environ.pop("TABICL_REAL_CHECKPOINT_TESTS", None)
+else:
+    os.environ["TABICL_REAL_CHECKPOINT_TESTS"] = requested
 original_find_spec = importlib.util.find_spec
 def find_spec(name, *args, **kwargs):
     if name == "tabicl":
@@ -344,9 +372,10 @@ print(json.dumps({"ran": result.testsRun, "skipped": len(result.skipped),
                   "errors": [message for _, message in result.errors]}))
 """
         for requested, dependency, message in (
-                (False, False, None),
-                (True, False, "requires the pinned TabICL package"),
-                (True, True, "requires the pinned checkpoint")):
+                (None, False, None),
+                ("0", True, None),
+                ("1", False, "requires the pinned TabICL package"),
+                ("1", True, "requires the pinned checkpoint")):
             with self.subTest(requested=requested, dependency=dependency):
                 process = subprocess.run(
                     [sys.executable, "-c", code, str(Path(__file__).resolve()),
@@ -355,8 +384,8 @@ print(json.dumps({"ran": result.testsRun, "skipped": len(result.skipped),
                 result = json.loads(process.stdout)
                 self.assertEqual(result["ran"], 1)
                 self.assertEqual(result["errors"], [])
-                self.assertEqual(result["skipped"], 0 if requested else 1)
-                if requested:
+                self.assertEqual(result["skipped"], 0 if requested == "1" else 1)
+                if requested == "1":
                     self.assertEqual(len(result["failures"]), 1)
                     self.assertIn(message, result["failures"][0])
                 else:

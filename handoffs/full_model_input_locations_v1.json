@@ -1,0 +1,225 @@
+{
+  "models": {
+    "l1_logistic_interactions": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "l1_logistic_interactions/model.joblib",
+        "sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "l1_logistic_interactions/evidence/interactions_validation_predictions.csv",
+        "sha256": "2f529489e7585a5b5cb2f56fe89bb6e2413b33efe21c3cf074de14e11585fe35"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "l1_logistic_interactions/evidence/interactions_report.json",
+        "sha256": "ffee4349416c1a1ca1689e23fcb84e88c9b877e8fc3ce90c04fa308f2c621f98"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/l1_logistic_interactions/training/MM_interactions_compare.py",
+        "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+      }
+    },
+    "l1_logistic_main": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "l1_logistic_main/model.joblib",
+        "sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "l1_logistic_main/evidence/baseline_validation_predictions.csv",
+        "sha256": "72a3c013908fd04148fff1a080ab30fd7af1ffea0bc1b9b25bb20a41260158a5"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "l1_logistic_main/evidence/baseline_report.json",
+        "sha256": "249427fb8791f9a259d393311c07975ee873625e15f855871b595a12ad9aba97"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/l1_logistic_main/training/MM_interactions_compare.py",
+        "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+      }
+    },
+    "lasso_logistic": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "lasso_logistic/model.joblib",
+        "sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "lasso_logistic/evidence/validation_predictions.csv",
+        "sha256": "b88fdfb47330ef4cfaa6a39f7b9a1c96d5a0c9c675d2df8cf7cd59d63b014566"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "lasso_logistic/evidence/report.json",
+        "sha256": "dc228efc90b31aa792237375c61c7df9bcbb302fcbf98f0bf498728c0f1fa41c"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/lasso_logistic/training/train_lasso.py",
+        "sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c"
+      }
+    },
+    "logistic": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "logistic/model.joblib",
+        "sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "logistic/evidence/validation_predictions.csv",
+        "sha256": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "logistic/evidence/report.json",
+        "sha256": "9aa53e61eb9541d1d24d7c1872221938c5f815a3cf96321f4d2aff8707c0d245"
+      },
+      "training_code": {
+        "base": "repository",
+        "path": "handoffs/reference_v1/source/baseline.py",
+        "sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+      }
+    },
+    "random_forest": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "random_forest/model.joblib",
+        "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "random_forest/evidence/results/random_forest_v1/models/random_forest/validation_predictions.csv",
+        "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "random_forest/evidence/results/random_forest_v1/models/random_forest/report.json",
+        "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/random_forest/training/train_random_forest.py",
+        "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+      }
+    },
+    "rule_proxy": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "rule_proxy/model.joblib",
+        "sha256": "dd1fbb6ee25dc0e032021b48605553930accb032fb038ec4e8deac6408a9c370"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "rule_proxy/evidence/validation_predictions.csv",
+        "sha256": "bfea9ad66e03252f7741d6d3fc6949987c9dce850f2511187d886d6cd16a0bfe"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "rule_proxy/evidence/report.json",
+        "sha256": "177bb94b513c788fd132d72522394f23c95d5cfb07685b1ba264c6ba39b0f5e6"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/rule_proxy/training/models/rule_proxy/train.py",
+        "sha256": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a"
+      }
+    },
+    "tabicl_v2_fixed": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "tabicl_v2_fixed/model.zip",
+        "sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722"
+      },
+      "predictions": {
+        "base": "repository",
+        "path": "handoffs/tabicl_v2_v1/tabicl_v2_fixed/validation_predictions.csv",
+        "sha256": "eb0400f749671e9c0c223a51c6f8aa9b4524da8b5481a417d1cd94d798907868"
+      },
+      "run_report": {
+        "base": "repository",
+        "path": "handoffs/tabicl_v2_v1/tabicl_v2_fixed/report.json",
+        "sha256": "8970c01a96fd0d53fc586f092e123eedc724cab911a14b77ecef541f23808278"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/train.py",
+        "sha256": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a"
+      }
+    },
+    "tabicl_v2_tuned": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "tabicl_v2_tuned/model.zip",
+        "sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9"
+      },
+      "predictions": {
+        "base": "repository",
+        "path": "handoffs/tabicl_v2_v1/tabicl_v2_tuned/validation_predictions.csv",
+        "sha256": "834e28e2c5ac7f80ce3c1746f6b37ddb88f7c5527d9fc14fa96a48150e223e87"
+      },
+      "run_report": {
+        "base": "repository",
+        "path": "handoffs/tabicl_v2_v1/tabicl_v2_tuned/report.json",
+        "sha256": "058abb60c483bde216607bb9d9baa9d7e243e83d15723284d82bacc3eb46492c"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/train.py",
+        "sha256": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a"
+      }
+    },
+    "xgboost": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "xgboost/model.joblib",
+        "sha256": "197c2c99e1342370d11a312763584db0e805b102d7e593ce6b1def7fa4f39632"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "xgboost/evidence/val_predictions_xgb_selected.csv",
+        "sha256": "a95b33c8cf25a408624867d776c38a356a0870a9a503c55aaea8d8a051a06650"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "xgboost/evidence/report_xgb_selected.json",
+        "sha256": "0e31d4e8ac88b7fa9945f88d52cd38b7302078f137c57b0f16e6751acf665526"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/xgboost/training/run_xgboost.py",
+        "sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+      }
+    },
+    "xgboost_baseline": {
+      "model_artifact": {
+        "base": "model_cache",
+        "path": "xgboost_baseline/model.joblib",
+        "sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc"
+      },
+      "predictions": {
+        "base": "model_cache",
+        "path": "xgboost_baseline/evidence/val_predictions_xgb_baseline.csv",
+        "sha256": "30bf3521b538f72de7df7d2441276a3b7b124204a17598903c17b8c3529517e5"
+      },
+      "run_report": {
+        "base": "model_cache",
+        "path": "xgboost_baseline/evidence/report_xgb_baseline.json",
+        "sha256": "d1f535507dd8027d8903c3f477e389226ba3ae635904a5b70ea2a5a44c043879"
+      },
+      "training_code": {
+        "base": "model_cache",
+        "path": "sources/xgboost_baseline/training/run_xgboost.py",
+        "sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+      }
+    }
+  },
+  "schema_version": 1
+}

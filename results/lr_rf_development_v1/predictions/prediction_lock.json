@@ -1,0 +1,58 @@
+{
+  "batch_summary": {
+    "family_groups": {
+      "bottle": 4,
+      "bowl": 4,
+      "glass": 4,
+      "pen": 4,
+      "spoon": 4
+    },
+    "groups": 20,
+    "rows": 320
+  },
+  "created_at_utc": "2026-12-04T23:16:15.409404+00:00",
+  "decision_threshold": 0.5,
+  "files": {
+    "batch.json": "787036f982f548adb3a0e115fbd5152c1c9a213712679f07ba63dc18a80a8354",
+    "inputs.csv": "8445474ea535a31722a1ff736e28dd5231fac483d5fb71055954a975e490476d",
+    "predictions_000.csv": "b608319510da6fc9c712947607eca9fbc61443dbfa6e73d16bfffdb2f8049162",
+    "predictions_001.csv": "77eb3dcacf7413acdedd3867aba2f60e27e690ffff180d5aeba3ab778a209acf",
+    "review.json": "18a6b57af4f445e0d130a4d4ce085aad0d3d704a5f6358873a873c08fa7529df"
+  },
+  "implementation_sha256": {
+    "baseline.py": "66d29a4887391af977eb30263761747dea5311782c22465eec3487369e6f92f8",
+    "evaluation_statistics.py": "99fc4c3a5eee7329bfe842cb50029ee259c75ec4d7f73e0abfa0c1378b60c620",
+    "final_evaluation.py": "5f88ad5c1b9929ba25d8ad6907ae9857bb20c32e2b9a59e496b3bfa426e50e6a",
+    "final_model_review.py": "ce45012301be49c4dd0e2453c7f727841e0ad1ec443261c8a43804bdd494f9c3"
+  },
+  "metric_runtime": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "python": "3.12",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "models": [
+    {
+      "artifact_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "file": "predictions_000.csv",
+      "model_id": "logistic_reference",
+      "output_kind": "probability",
+      "sha256": "b608319510da6fc9c712947607eca9fbc61443dbfa6e73d16bfffdb2f8049162"
+    },
+    {
+      "artifact_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "file": "predictions_001.csv",
+      "model_id": "random_forest",
+      "output_kind": "probability",
+      "sha256": "77eb3dcacf7413acdedd3867aba2f60e27e690ffff180d5aeba3ab778a209acf"
+    }
+  ],
+  "probability_class": 1,
+  "purpose": "development",
+  "reference": "logistic_reference",
+  "review_sha256": "18a6b57af4f445e0d130a4d4ce085aad0d3d704a5f6358873a873c08fa7529df",
+  "schema_version": 1,
+  "train_dataset_sha256": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+  "train_prior": 0.433203125
+}

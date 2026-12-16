@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "matt_l1_baseline",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../../matt/handoff_runs/matt_repair_20261212_01/baseline_validation_predictions.csv",
+      "sha256": "72a3c013908fd04148fff1a080ab30fd7af1ffea0bc1b9b25bb20a41260158a5"
+    },
+    "run_report": {
+      "path": "../../matt/handoff_runs/matt_repair_20261212_01/baseline_report.json",
+      "sha256": "249427fb8791f9a259d393311c07975ee873625e15f855871b595a12ad9aba97"
+    },
+    "training_code": {
+      "path": "../../matt/MM_interactions_compare.py",
+      "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+    },
+    "model_artifact": {
+      "path": "../../matt/handoff_runs/matt_repair_20261212_01/baseline_pipeline.joblib",
+      "sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb"
+    }
+  }
+}
