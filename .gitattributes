@@ -9,3 +9,10 @@ submissions/** -text
 *.py -text
 pyproject.toml -text
 uv.lock -text
+
+# Preserve the reviewed handoff snapshots and method requirement bytes.
+handoffs/** -text
+provenance/** -text
+MM_requirements.txt -text
+requirements-xgboost-handoff.txt -text
+environments/tabicl_v2/TABICL_LICENSE.txt -text

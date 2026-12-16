@@ -1,0 +1,162 @@
+{
+  "head": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+  "previous_head": "7001a617b594b3e819fd937eb8a9c3ca484cba10",
+  "cv_rerun": false,
+  "cv_rerun_reason": "CV source, lifting, data/folds, helpers and locked dependencies unchanged; retain prior verified CV selections.",
+  "unchanged_training_inputs": {
+    "MM_baseline_CV.py": true,
+    "MM_interactions_CV.py": true,
+    "MM_lift.py": true,
+    "data_access.py": true,
+    "baseline.py": true,
+    "data/v1/dataset.csv": true,
+    "data/v1/cv_manifest.json": true,
+    "data/v1/split_assignments.csv": true,
+    "pyproject.toml": true,
+    "uv.lock": true
+  },
+  "source_sha256": {
+    "MM_interactions_compare.py": "f6786a8fb1d33d6f399a009b76e7ee7804769e2a827c7df8a2b6db4187623f71",
+    "MM_lift.py": "113cce311337473ca94f005ade85485b1ee4271b15c9e0620b2ad086a42251a1",
+    "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+    "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "run_source_unchanged": true,
+  "execution": [
+    {
+      "name": "producer",
+      "command": [
+        "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+        "-c",
+        "\nimport os,sys,runpy,json,csv\nfrom pathlib import Path\nimport numpy as np,matplotlib,sklearn,scipy,joblib\nfrom matplotlib import image\nroot=Path(sys.argv[1]);run=root/'run';src=root/'source';os.chdir(run);sys.path.insert(0,str(run))\ng=runpy.run_path(str(run/'MM_interactions_compare.py'),run_name='__main__')\nfrom evaluation_submission import _prediction_probabilities\nrows=[{**m,'success':int(y)} for m,y in zip(g['data']['validation']['metadata'],g['y_validation'],strict=True)]\nresult={'fit_rows':len(g['y_train']),'validation_rows':len(rows),'versions':{'numpy':np.__version__,'sklearn':sklearn.__version__,'scipy':scipy.__version__,'joblib':joblib.__version__,'matplotlib':matplotlib.__version__},'routes':{}}\nfor short,name in [('base','baseline'),('int','interactions')]:\n    p=g['y_prob_'+short][:,1];y=np.asarray(g['y_validation']);pred=(p>=.5).astype(int);pc=np.clip(p,np.finfo(float).eps,1-np.finfo(float).eps)\n    published=next((src/'results/l1_logistic_feature_interactions').glob('shared_eval_'+short+'_*.csv'))\n    a=np.loadtxt(published,delimiter=',',skiprows=1)\n    try:_prediction_probabilities(published.read_bytes(),rows);compatible=True;error=None\n    except ValueError as e:compatible=False;error=str(e)\n    model=g['model_'+short];actual=float(np.abs(model[-1].coef_).sum());reported=float(g['perf_'+short][-1]);assert abs(actual-reported)<1e-12\n    result['routes'][name]={'C':g['C_opt_'+short],'log_loss':float(-np.mean(y*np.log(pc)+(1-y)*np.log1p(-pc))),'accuracy':float(np.mean(pred==y)),'failure_recall':float(np.mean(pred[y==0]==0)),'actual_L1':actual,'reported_L1':reported,'input_dimensions':int(model.n_features_in_),'published_probability_match_6dp':bool(np.array_equal(np.round(p,6),a[:,1])),'published_labels_match':bool(np.array_equal(y,a[:,3])),'canonical_csv_accepted':compatible,'csv_error':error}\n    np.save(root/('reference_'+short+'.npy'),p)\n    generated=next((run/'results/l1_logistic_feature_interactions').glob('final_model_'+short+'_*.csv'))\n    committed=next((src/'results/l1_logistic_feature_interactions').glob('final_model_'+short+'_*.csv'))\n    coeff=np.loadtxt(generated,delimiter=',',skiprows=1);published_coeff=np.loadtxt(committed,delimiter=',',skiprows=1)\n    assert np.array_equal(coeff,published_coeff)\n    result['routes'][name]['published_coefficients_match_6dp']=True\n    result['routes'][name]['coefficient_columns']=int(coeff.size)\nnp.save(root/'encoded_validation.npy',g['X_validation']);np.save(root/'lifted_validation.npy',g['X_val_lifted'])\n(root/'raw_validation.json').write_text(json.dumps(g['data']['validation']['X']))\nresult['figures']={}\nfor role,path in [('published',next((src/'results/l1_logistic_feature_interactions').glob('baseline_comparison_table_*.png'))),('regenerated',next((run/'results/l1_logistic_feature_interactions').glob('baseline_comparison_table_*.png')))]:\n    im=image.imread(path);result['figures'][role]={'path':str(path),'shape':list(im.shape),'nonblank':bool(im.std()>0),'pixel_std':float(im.std())}\n(root/'producer_result.json').write_text(json.dumps(result,indent=2))\n",
+        "/Users/shihuayu/Downloads/Matt_PR5_Review_e8cc93f.AURmyO"
+      ],
+      "cwd": "/Users/shihuayu/Downloads/Matt_PR5_Review_e8cc93f.AURmyO/run",
+      "exit_status": 0,
+      "elapsed_s": 11.770191833958961
+    },
+    {
+      "name": "fresh_process",
+      "command": [
+        "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+        "-c",
+        "\nimport sys,json\nfrom pathlib import Path\nimport numpy as np,joblib\nroot=Path(sys.argv[1]);sys.path.insert(0,str(root/'run'))\nx=np.load(root/'encoded_validation.npy',allow_pickle=False);xl=np.load(root/'lifted_validation.npy',allow_pickle=False);raw=json.loads((root/'raw_validation.json').read_text());base=np.load(root/'reference_base.npy',allow_pickle=False)\nresult={}\nfor path in (root/'run/results/l1_logistic_feature_interactions').glob('*.joblib'):\n    model=joblib.load(path);record={'input_dimensions':int(model.n_features_in_),'encoded_predict_shape':list(model.predict_proba(x).shape),'max_difference_from_baseline_probability':float(np.max(np.abs(model.predict_proba(x)[:,1]-base)))}\n    try:model.predict_proba(raw);record['raw_dicts_accepted']=True\n    except (TypeError,ValueError) as e:record.update(raw_dicts_accepted=False,raw_dict_error=str(e))\n    try:model.predict_proba(xl);record['sixty_columns_accepted']=True\n    except ValueError as e:record.update(sixty_columns_accepted=False,sixty_column_error=str(e))\n    result[path.name]=record\n(root/'fresh_process_result.json').write_text(json.dumps(result,indent=2))\n",
+        "/Users/shihuayu/Downloads/Matt_PR5_Review_e8cc93f.AURmyO"
+      ],
+      "cwd": "/Users/shihuayu/Downloads/Matt_PR5_Review_e8cc93f.AURmyO/run",
+      "exit_status": 0,
+      "elapsed_s": 0.6083220829605125
+    }
+  ],
+  "producer": {
+    "fit_rows": 2560,
+    "validation_rows": 640,
+    "versions": {
+      "numpy": "2.5.0",
+      "sklearn": "1.9.1",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2"
+    },
+    "routes": {
+      "baseline": {
+        "C": 0.1,
+        "log_loss": 0.4926094017528836,
+        "accuracy": 0.7546875,
+        "failure_recall": 0.8765743073047859,
+        "actual_L1": 4.566930298121985,
+        "reported_L1": 4.566930298121985,
+        "input_dimensions": 15,
+        "published_probability_match_6dp": true,
+        "published_labels_match": true,
+        "canonical_csv_accepted": false,
+        "csv_error": "Predictions require the exact seven-column header",
+        "published_coefficients_match_6dp": true,
+        "coefficient_columns": 16
+      },
+      "interactions": {
+        "C": 0.3,
+        "log_loss": 0.42829544638905065,
+        "accuracy": 0.7984375,
+        "failure_recall": 0.8312342569269522,
+        "actual_L1": 12.976399065117912,
+        "reported_L1": 12.976399065117912,
+        "input_dimensions": 60,
+        "published_probability_match_6dp": true,
+        "published_labels_match": true,
+        "canonical_csv_accepted": false,
+        "csv_error": "Predictions require the exact seven-column header",
+        "published_coefficients_match_6dp": true,
+        "coefficient_columns": 61
+      }
+    },
+    "figures": {
+      "published": {
+        "path": "/Users/shihuayu/Downloads/Matt_PR5_Review_e8cc93f.AURmyO/source/results/l1_logistic_feature_interactions/baseline_comparison_table_2026-12-12_12-07-51.png",
+        "shape": [
+          500,
+          1000,
+          4
+        ],
+        "nonblank": true,
+        "pixel_std": 0.10139645636081696
+      },
+      "regenerated": {
+        "path": "/Users/shihuayu/Downloads/Matt_PR5_Review_e8cc93f.AURmyO/run/results/l1_logistic_feature_interactions/baseline_comparison_table_2026-12-12_12-18-38.png",
+        "shape": [
+          500,
+          1000,
+          4
+        ],
+        "nonblank": true,
+        "pixel_std": 0.10128898918628693
+      }
+    }
+  },
+  "fresh_process": {
+    "interactions_pipleline_2026-12-12_12-18-38.joblib": {
+      "input_dimensions": 15,
+      "encoded_predict_shape": [
+        640,
+        2
+      ],
+      "max_difference_from_baseline_probability": 0.0,
+      "raw_dicts_accepted": false,
+      "raw_dict_error": "float() argument must be a string or a real number, not 'dict'",
+      "sixty_columns_accepted": false,
+      "sixty_column_error": "X has 60 features, but StandardScaler is expecting 15 features as input."
+    },
+    "baseline_pipeline_2026-12-12_12-18-38.joblib": {
+      "input_dimensions": 15,
+      "encoded_predict_shape": [
+        640,
+        2
+      ],
+      "max_difference_from_baseline_probability": 0.0,
+      "raw_dicts_accepted": false,
+      "raw_dict_error": "float() argument must be a string or a real number, not 'dict'",
+      "sixty_columns_accepted": false,
+      "sixty_column_error": "X has 60 features, but StandardScaler is expecting 15 features as input."
+    }
+  },
+  "published_model_hashes": {
+    "baseline_pipeline_2026-12-12_12-07-51.joblib": "c8f5b0be570d0da7c91573d052686c6f839319a8334d724794e8e6a0bb27d9b8",
+    "interactions_pipleline_2026-12-12_12-07-51.joblib": "c8f5b0be570d0da7c91573d052686c6f839319a8334d724794e8e6a0bb27d9b8"
+  },
+  "published_models_identical": true,
+  "regenerated_model_hashes": {
+    "interactions_pipleline_2026-12-12_12-18-38.joblib": "c54e65c10abc2dbbe0c8ad82a366741de93fbe8557296ab739c16ba6e44d707f",
+    "baseline_pipeline_2026-12-12_12-18-38.joblib": "c54e65c10abc2dbbe0c8ad82a366741de93fbe8557296ab739c16ba6e44d707f"
+  },
+  "regenerated_models_identical": true,
+  "unknown_submitted_binaries_deserialized": false,
+  "final_or_historical_test_scored": false,
+  "private_final_opened": false,
+  "project_branch_changed": false,
+  "github_comment_or_merge": false
+}

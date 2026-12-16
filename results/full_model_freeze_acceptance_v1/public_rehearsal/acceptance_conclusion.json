@@ -1,0 +1,60 @@
+{
+  "fitted_routes": 10,
+  "independent_final_opened_or_scored": false,
+  "independent_final_status": "ready_for_custodian_controlled_collection_and_prediction_not_executed",
+  "limits": [
+    "No claim of perfect correctness, final-test performance, or safe arbitrary-pickle loading.",
+    "Public pilot labels were already available; this is not blinded generalization evidence.",
+    "No teammate PR was merged or modified, and no remote push is performed by this entry.",
+    "Formal collection must retain its existing plan, all attempts, nonlabels and audit evidence.",
+    "Keep review and prediction commitments outside the corresponding mutable bundles."
+  ],
+  "models": [
+    "logistic",
+    "lasso_logistic",
+    "random_forest",
+    "rule_proxy",
+    "l1_logistic_main",
+    "l1_logistic_interactions",
+    "xgboost_baseline",
+    "xgboost",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned"
+  ],
+  "models_trained": 0,
+  "new_simulation_trials": 0,
+  "prediction_commitments": {
+    "labels_sha256": "0a8a79fd9f0304454d1d66f0028b649cce6017f99eb75ecc92ae93ed8f0d2fc0",
+    "lock_sha256": "2060bcd6e93eed1eed0fecd8e5b9837fa38637ec6c2d62c6c722b7027d8e44cb",
+    "purpose": "public_development_only",
+    "review_sha256": "e500d365c1ee1f1ea0f80fa843b61fdef5052f282a3c374374575a3d8a745410"
+  },
+  "raw_model_predictions": 3200,
+  "review_commitments": {
+    "development_review_sha256": "e500d365c1ee1f1ea0f80fa843b61fdef5052f282a3c374374575a3d8a745410",
+    "final_inputs_opened": false,
+    "final_plan_sha256": "8862c4d40fbfa71d5bcf7e22ef84c574d29a53232783357cf5419ec404b8919c",
+    "independent_final_review_sha256": "f8ece260da6ebaae8ddc7f3d3a8474562e1d7901944a08e38e6ceeb17bf8de6a",
+    "model_ids": [
+      "logistic",
+      "lasso_logistic",
+      "random_forest",
+      "rule_proxy",
+      "l1_logistic_main",
+      "l1_logistic_interactions",
+      "xgboost_baseline",
+      "xgboost",
+      "tabicl_v2_fixed",
+      "tabicl_v2_tuned"
+    ],
+    "new_fits": 0,
+    "original_policy_sha256": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+    "reviewed_by": "Maintainer source and artifact review requested by Shihua Yu",
+    "roster_amendment_sha256": "3806f2fce1ca2b90ef35847c7a0161b29dedb96363839594882ebe1b81363b8a",
+    "status": "reviewed_runtime_and_submission_preflight_passed_not_final_results",
+    "validation_submission_directory": "/Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/checks/freeze_attempt_02.validation-submissions"
+  },
+  "rows_per_model": 320,
+  "scoring_routes_with_train_prior": 11,
+  "status": "passed_model_freeze_and_public_rehearsal"
+}

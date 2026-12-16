@@ -1,0 +1,91 @@
+PASS logistic {"replay_max_absolute_difference": 0.0, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS lasso_logistic {"replay_max_absolute_difference": 5.551115123125783e-17, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS random_forest {"replay_max_absolute_difference": 0.0, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS rule_proxy {"replay_max_absolute_difference": 0.0, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS l1_logistic_main {"replay_max_absolute_difference": 1.1102230246251565e-16, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS l1_logistic_interactions {"replay_max_absolute_difference": 5.551115123125783e-17, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS xgboost_baseline {"replay_max_absolute_difference": 0.0, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS xgboost {"replay_max_absolute_difference": 0.0, "absolute_tolerance": 2e-07, "relative_tolerance": 0, "threshold_decisions_match": true}
+PASS tabicl_v2_fixed {"replay_max_absolute_difference": 4.76837158203125e-07, "absolute_tolerance": 1e-06, "relative_tolerance": 1e-05, "threshold_decisions_match": true, "singleton_max_absolute_difference": 4.172325134277344e-07, "reordered_max_absolute_difference": 9.5367431640625e-07}
+PASS tabicl_v2_tuned {"replay_max_absolute_difference": 7.748603820800781e-07, "absolute_tolerance": 1e-06, "relative_tolerance": 1e-05, "threshold_decisions_match": true, "singleton_max_absolute_difference": 5.960464477539062e-07, "reordered_max_absolute_difference": 7.748603820800781e-07}
+{
+  "elapsed_seconds": 226.94196650001686,
+  "models": {
+    "l1_logistic_interactions": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 5.551115123125783e-17,
+      "threshold_decisions_match": true
+    },
+    "l1_logistic_main": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 1.1102230246251565e-16,
+      "threshold_decisions_match": true
+    },
+    "lasso_logistic": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 5.551115123125783e-17,
+      "threshold_decisions_match": true
+    },
+    "logistic": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 0.0,
+      "threshold_decisions_match": true
+    },
+    "random_forest": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 0.0,
+      "threshold_decisions_match": true
+    },
+    "rule_proxy": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 0.0,
+      "threshold_decisions_match": true
+    },
+    "tabicl_v2_fixed": {
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05,
+      "reordered_max_absolute_difference": 9.5367431640625e-07,
+      "replay_max_absolute_difference": 4.76837158203125e-07,
+      "singleton_max_absolute_difference": 4.172325134277344e-07,
+      "threshold_decisions_match": true
+    },
+    "tabicl_v2_tuned": {
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05,
+      "reordered_max_absolute_difference": 7.748603820800781e-07,
+      "replay_max_absolute_difference": 7.748603820800781e-07,
+      "singleton_max_absolute_difference": 5.960464477539062e-07,
+      "threshold_decisions_match": true
+    },
+    "xgboost": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 0.0,
+      "threshold_decisions_match": true
+    },
+    "xgboost_baseline": {
+      "absolute_tolerance": 2e-07,
+      "relative_tolerance": 0,
+      "replay_max_absolute_difference": 0.0,
+      "threshold_decisions_match": true
+    }
+  },
+  "new_model_fits": 0,
+  "new_simulation_trials": 0,
+  "private_final_opened": false,
+  "rows_per_model": 5,
+  "status": "passed_frozen_consumer_replay_singleton_and_reorder",
+  "validation_offsets": [
+    0,
+    128,
+    256,
+    512,
+    639
+  ]
+}

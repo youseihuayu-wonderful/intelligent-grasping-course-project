@@ -1,6 +1,60 @@
 # L1 Logistic: original features vs. 45 interactions
 
-**Owner:** @mmika004. This is an assignment, not completed results.
+**Original study owner:** @mmika004. The original brief below is retained for context.
+
+## Current corrected handoff
+
+Use `MM_interactions_compare.py --output <fresh-directory>`. This maintained
+entrypoint refits the two already-audited selections on TRAIN (baseline `C=0.1`,
+interactions `C=0.3`); it does not rerun CV or reselect from rounded archives.
+`MM_lift.NumericInteractions` keeps the numeric lift inside the serialized
+interaction pipeline. Both `baseline_pipeline.joblib` and
+`interactions_pipeline.joblib` accept approved-feature dictionaries and contain
+their fitted encoding and scaling; the interaction artifact is not a second
+baseline artifact.
+
+The per-route validation CSVs retain exactly
+`row_index,trial_id,group_id,split,success,p_success,predicted_success`, with original
+identities, unrounded probabilities and threshold `p_success >= 0.5`. Coefficients
+and new reports retain full precision. Archived six-decimal CV values cannot
+establish coefficient retention below their rounding precision.
+
+Set up a separate CPython 3.12.12 method environment from the repository root:
+
+```sh
+uv venv --python 3.12.12 .venv-l1-handoff
+uv pip sync --python .venv-l1-handoff/bin/python MM_requirements.txt
+```
+
+Do not modify root `uv.lock` or merge these pins with
+`requirements-xgboost-handoff.txt`; their reviewed `narwhals` versions differ.
+The corrected entrypoint does not plot and needs no Matplotlib. Historical
+plotting scripts require Matplotlib 3.11.2 in a separate plotting environment.
+
+Only for an explicitly authorized new selected-model refit, choosing unused
+output/log names:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 BLIS_NUM_THREADS=1
+set -C
+.venv-l1-handoff/bin/python -u MM_interactions_compare.py --output results/l1_handoff_new > l1_handoff_new.log 2>&1
+```
+
+This is training, not an integration check. Data paths are repository-relative;
+the fresh output must remain inside the repository and outside protected inputs,
+provenance and existing result trees. Keep console logs outside that fresh output.
+
+`results/l1_logistic_feature_interactions/` remains original PR5 producer evidence,
+including its rounded predictions and mis-saved historical interaction pipeline.
+The immutable source/CV archive is now at
+`provenance/handoff_repair_v1/matt/provenance/matt_pr5_e8cc93f/`.
+Existing repaired records under `provenance/handoff_repair_v1/matt/` also stay
+unchanged. Never regenerate these trees to make historical evidence appear fixed.
+Optional single-fold diagnostic source now computes AUC from probabilities and
+failure recall for label 0, and its plot uses coefficient columns rather than
+trailing metrics; existing diagnostic CSVs/plots remain historical.
+
 
 ## Task
 

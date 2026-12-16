@@ -1,0 +1,356 @@
+{
+  "accepted_upstream_inputs": {
+    "ben_original_pr_head": "8471464396e1953bf7c34ee98164e6cb8667ca24",
+    "final_chain_base": "0116f86f8380937f81506ce8b5f040c37b2898bf",
+    "matt_original_pr_head": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+    "tabicl_immutable_source_head": "8b4b106fb71de713f025fbca71bf299fca78db58"
+  },
+  "base_main_revision": "c8a56f6daa52b597a2b79b30af66c9395a92c8ac",
+  "checks": {
+    "actual_public_rehearsal": {
+      "actual_model_predictions": 3200,
+      "condition_groups": 20,
+      "fitted_routes": 10,
+      "labels_joined_after_lock_verification": true,
+      "maximum_resident_set_size_bytes": 5934612480,
+      "prediction_lock_sha256": "2060bcd6e93eed1eed0fecd8e5b9837fa38637ec6c2d62c6c722b7027d8e44cb",
+      "rows_per_model": 320,
+      "status": "passed_model_freeze_and_public_rehearsal",
+      "timing_is_not_an_isolated_model_benchmark": true,
+      "wall_seconds_including_scoring": 270.26
+    },
+    "fresh_consumer_replay": {
+      "elapsed_seconds": 226.94196650001686,
+      "models": {
+        "l1_logistic_interactions": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 5.551115123125783e-17,
+          "threshold_decisions_match": true
+        },
+        "l1_logistic_main": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 1.1102230246251565e-16,
+          "threshold_decisions_match": true
+        },
+        "lasso_logistic": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 5.551115123125783e-17,
+          "threshold_decisions_match": true
+        },
+        "logistic": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 0.0,
+          "threshold_decisions_match": true
+        },
+        "random_forest": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 0.0,
+          "threshold_decisions_match": true
+        },
+        "rule_proxy": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 0.0,
+          "threshold_decisions_match": true
+        },
+        "tabicl_v2_fixed": {
+          "absolute_tolerance": 1e-06,
+          "relative_tolerance": 1e-05,
+          "reordered_max_absolute_difference": 9.5367431640625e-07,
+          "replay_max_absolute_difference": 4.76837158203125e-07,
+          "singleton_max_absolute_difference": 4.172325134277344e-07,
+          "threshold_decisions_match": true
+        },
+        "tabicl_v2_tuned": {
+          "absolute_tolerance": 1e-06,
+          "relative_tolerance": 1e-05,
+          "reordered_max_absolute_difference": 7.748603820800781e-07,
+          "replay_max_absolute_difference": 7.748603820800781e-07,
+          "singleton_max_absolute_difference": 5.960464477539062e-07,
+          "threshold_decisions_match": true
+        },
+        "xgboost": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 0.0,
+          "threshold_decisions_match": true
+        },
+        "xgboost_baseline": {
+          "absolute_tolerance": 2e-07,
+          "relative_tolerance": 0,
+          "replay_max_absolute_difference": 0.0,
+          "threshold_decisions_match": true
+        }
+      },
+      "new_model_fits": 0,
+      "new_simulation_trials": 0,
+      "private_final_opened": false,
+      "rows_per_model": 5,
+      "status": "passed_frozen_consumer_replay_singleton_and_reorder",
+      "validation_offsets": [
+        0,
+        128,
+        256,
+        512,
+        639
+      ]
+    },
+    "protected_public_inputs": {
+      "data/v1/cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "data/v1/dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "data/v1/manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "data/v1/split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+      "protocols/independent_test_v1/policy.json": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99"
+    },
+    "strict_validation": {
+      "bootstrap_resamples": 2000,
+      "condition_groups": 40,
+      "fitted_routes": 10,
+      "new_model_inference": false,
+      "rows": 640,
+      "scoring_routes": 11,
+      "status": "passed_validation_prediction_and_metric_checks"
+    },
+    "targeted_unittests": {
+      "log": "results/full_model_freeze_acceptance_v1/targeted_unittests.log",
+      "seconds": 11.918,
+      "status": "passed",
+      "tests": 158
+    }
+  },
+  "created_at_utc": "2026-12-13T02:14:06.422727+00:00",
+  "full_model_freeze_entry_sha256": "f3a459dbf305db608a592f286c1bef6015d30230928c2a2c5fdbdbd7869b9283",
+  "implementation_sha256": {
+    "baseline.py": "0ae60ebf364abebdd0ca22e2f6c82c7de97a315716add431bde635fd5aad6b4a",
+    "evaluation_statistics.py": "99fc4c3a5eee7329bfe842cb50029ee259c75ec4d7f73e0abfa0c1378b60c620",
+    "final_evaluation.py": "4e0b412d2e040a423a317e243ad5b92c7b04d606f2160df83d9e7019c911742a",
+    "final_model_review.py": "494ab7395567726fee0d094b716545b4f4e5f90b9304046a3822a66abd017035",
+    "final_model_worker.py": "5f9f199222db1daf85523c4d2983bb3fb5d3b02f9ed0631e07441e8bfc2e668f"
+  },
+  "independent_final_inputs_plan_seed_or_labels_opened": false,
+  "independent_final_status": "planned_not_collected_private_inputs_withheld",
+  "integration_branch": "integration/full-model-freeze-20261212-202535",
+  "limits": [
+    "This accepts the source-bound maintainer repair deliveries, not a claim that the original Matt/Ben submissions contained complete producer history.",
+    "Historical three-C L2 and squared-loss LASSO-plus-L2 remain distinct from the direct L1 routes.",
+    "Missing original producer logs, full-precision CV coefficients or original environment records are preserved as disclosed limits, not fabricated.",
+    "Validation and the public pilot are development evidence, not an independent final-test result or a new physical grasp-success measurement.",
+    "Model and runtime hashes bind reviewed bytes; they do not prove absence of arbitrary-code risk or guarantee all future cases.",
+    "TabICL singleton/reordered queries passed the preregistered absolute 1e-6 plus relative 1e-5 tolerance; threshold decisions matched.",
+    "No binary model weights or team report draft are included in this repository evidence snapshot."
+  ],
+  "models": [
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "logistic"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "lasso_logistic"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "random_forest"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "dd1fbb6ee25dc0e032021b48605553930accb032fb038ec4e8deac6408a9c370",
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "model_id": "rule_proxy"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb",
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      },
+      "model_id": "l1_logistic_main"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae",
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      },
+      "model_id": "l1_logistic_interactions"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc",
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.31.0",
+        "numpy": "2.5.0",
+        "pandas": "3.0.0",
+        "python": "3.12",
+        "python-dateutil": "4.0.0",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0",
+        "tzdata": "2026.6",
+        "xgboost": "3.2.0"
+      },
+      "model_id": "xgboost_baseline"
+    },
+    {
+      "artifact_format": "joblib",
+      "artifact_sha256": "197c2c99e1342370d11a312763584db0e805b102d7e593ce6b1def7fa4f39632",
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.31.0",
+        "numpy": "2.5.0",
+        "pandas": "3.0.0",
+        "python": "3.12",
+        "python-dateutil": "4.0.0",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0",
+        "tzdata": "2026.6",
+        "xgboost": "3.2.0"
+      },
+      "model_id": "xgboost"
+    },
+    {
+      "artifact_format": "tabicl_bundle",
+      "artifact_sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "einops": "0.8.2",
+        "huggingface-hub": "2.7.0",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.0",
+        "psutil": "7.2.2",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "tabicl": "2.2.1",
+        "threadpoolctl": "3.8.0",
+        "torch": "2.9.1"
+      },
+      "model_id": "tabicl_v2_fixed"
+    },
+    {
+      "artifact_format": "tabicl_bundle",
+      "artifact_sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "einops": "0.8.2",
+        "huggingface-hub": "2.7.0",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.0",
+        "psutil": "7.2.2",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "tabicl": "2.2.1",
+        "threadpoolctl": "3.8.0",
+        "torch": "2.9.1"
+      },
+      "model_id": "tabicl_v2_tuned"
+    }
+  ],
+  "new_cv_searches": 0,
+  "new_production_model_fits": 0,
+  "new_simulation_trials": 0,
+  "next_stage": "Persist and share this frozen integration version, then custodian-controlled independent collection, prediction locking and complete-label scoring under the unchanged protocol.",
+  "pipeline_probability_class": 1,
+  "ready_for_next_stage": true,
+  "remote_push_performed": false,
+  "retained_earlier_attempts": [
+    {
+      "path": "checks/targeted_unittests_attempt_01.log",
+      "reason": "New integration worker initially used NumPy tofile on a nonseekable stdout pipe; corrected with bounded in-memory NPY encoding."
+    },
+    {
+      "path": "checks/freeze_prepare_attempt_01.log",
+      "reason": "Ben historical nonpackage source archive was initially included as an executable import; separated and hash-checked as archival evidence."
+    },
+    {
+      "path": "checks/frozen_consumer_probe_v1.log",
+      "reason": "The temporary consumer audit harness imported nonexistent baseline.ROOT; removed the unused import without changing project code or artifacts."
+    }
+  ],
+  "review_commitments": {
+    "development_review_sha256": "e500d365c1ee1f1ea0f80fa843b61fdef5052f282a3c374374575a3d8a745410",
+    "final_inputs_opened": false,
+    "final_plan_sha256": "8862c4d40fbfa71d5bcf7e22ef84c574d29a53232783357cf5419ec404b8919c",
+    "independent_final_review_sha256": "f8ece260da6ebaae8ddc7f3d3a8474562e1d7901944a08e38e6ceeb17bf8de6a",
+    "model_ids": [
+      "logistic",
+      "lasso_logistic",
+      "random_forest",
+      "rule_proxy",
+      "l1_logistic_main",
+      "l1_logistic_interactions",
+      "xgboost_baseline",
+      "xgboost",
+      "tabicl_v2_fixed",
+      "tabicl_v2_tuned"
+    ],
+    "new_fits": 0,
+    "original_policy_sha256": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+    "reviewed_by": "Maintainer source and artifact review requested by Shihua Yu",
+    "roster_amendment_sha256": "3806f2fce1ca2b90ef35847c7a0161b29dedb96363839594882ebe1b81363b8a",
+    "status": "reviewed_runtime_and_submission_preflight_passed_not_final_results",
+    "validation_submission_directory": "/Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/checks/freeze_attempt_02.validation-submissions"
+  },
+  "schema_version": 1,
+  "status": "passed_full_model_freeze_acceptance",
+  "teammate_branches_modified": false,
+  "teammate_prs_merged": false,
+  "threshold": 0.5,
+  "threshold_tie_class": 1
+}

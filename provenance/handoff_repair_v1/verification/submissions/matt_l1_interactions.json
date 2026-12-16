@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "matt_l1_interactions",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../../matt/handoff_runs/matt_repair_20261212_01/interactions_validation_predictions.csv",
+      "sha256": "2f529489e7585a5b5cb2f56fe89bb6e2413b33efe21c3cf074de14e11585fe35"
+    },
+    "run_report": {
+      "path": "../../matt/handoff_runs/matt_repair_20261212_01/interactions_report.json",
+      "sha256": "ffee4349416c1a1ca1689e23fcb84e88c9b877e8fc3ce90c04fa308f2c621f98"
+    },
+    "training_code": {
+      "path": "../../matt/MM_interactions_compare.py",
+      "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+    },
+    "model_artifact": {
+      "path": "../../matt/handoff_runs/matt_repair_20261212_01/interactions_pipeline.joblib",
+      "sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "pr": 5,
+  "head": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+  "previous_head": "7001a617b594b3e819fd937eb8a9c3ca484cba10",
+  "github_state": {"open": true, "draft": true, "mergeable": true, "mergeable_state": "clean", "merged": false},
+  "training_and_validation_reproduced": true,
+  "fit_rows": 2560,
+  "validation_rows": 640,
+  "baseline_log_loss": 0.4926094017528836,
+  "interaction_log_loss": 0.42829544638905065,
+  "fixed_this_push": [
+    "L1 norm now equals sum of absolute coefficients for both routes.",
+    "Figure is saved before show; committed comparison PNG is visibly nonblank.",
+    "Final baseline and interaction coefficient CSVs added; values reproduce at six decimals."
+  ],
+  "remaining_core_blockers": [
+    "Both joblib.dump calls still save model_base. Published model files are byte-identical; independently regenerated files both expect15 inputs, and interaction-named file rejects60 inputs.",
+    "Saved models still exclude fitted categorical encoding and interaction lifting; fresh-process artifacts reject approved raw feature dictionaries.",
+    "Prediction CSVs still have four columns, replacement validation row numbers and six-decimal probabilities; shared seven-column validator rejects them."
+  ],
+  "remaining_handoff_details": [
+    "Coefficient headers are beta indices, not names mapped to original features/interactions.",
+    "Locked Matplotlib setup and complete source/environment/run/submission records remain outside this update."
+  ],
+  "offline_discussion": {"latest_comment_mentions_items_2_and_4": true, "written_scope_amendment_found": false, "actual_offline_agreement_known": false},
+  "handoff_complete_under_current_written_contract": false,
+  "merge_recommendation": "Do not merge as a completed final-test-ready handoff under the current written requirements. If responsibilities changed offline, document the new scope and ownership before deciding staged integration.",
+  "checks": {"updated_comparison_exit_status": 0, "fresh_process_probe_exit_status": 0, "L1_statistics_correct": true, "published_figure_nonblank_and_visually_checked": true, "published_probability_and_label_reproduction_at_six_decimals": true, "published_coefficient_reproduction_at_six_decimals": true, "correct_interaction_model_saved": false, "raw_input_pipeline_interface_accepted": false, "shared_prediction_CSV_accepted": false},
+  "CV_rerun": false,
+  "CV_rerun_reason": "CV scripts, lifting/helper code, data/folds and locked dependencies have identical hashes to previously verified head7001a617. No new C search or parameter changes.",
+  "scope": {"source_modified": false, "teammate_branch_modified": false, "unknown_submitted_joblibs_deserialized": false, "freshly_generated_artifacts_probed": true, "historical_or_final_test_scored": false, "private_plan_or_seed_opened": false, "GitHub_comment_posted": false, "merge_performed": false},
+  "detailed_runtime_evidence": "recheck_result.json"
+}

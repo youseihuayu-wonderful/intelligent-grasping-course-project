@@ -1,0 +1,1262 @@
+{
+  "bottle": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.24611221313476564,
+        "confusion_matrix": [
+          [
+            72,
+            0
+          ],
+          [
+            56,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6853517757604666,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "l1_logistic_interactions": {
+        "balanced_accuracy": 0.8353174603174603,
+        "brier": 0.1070026471237267,
+        "confusion_matrix": [
+          [
+            65,
+            7
+          ],
+          [
+            13,
+            43
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9027777777777778,
+        "log_loss": 0.39505416613330463,
+        "roc_auc": 0.9171626984126985,
+        "undefined": {}
+      },
+      "l1_logistic_main": {
+        "balanced_accuracy": 0.8353174603174603,
+        "brier": 0.11345140820686503,
+        "confusion_matrix": [
+          [
+            65,
+            7
+          ],
+          [
+            13,
+            43
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9027777777777778,
+        "log_loss": 0.3844354585799732,
+        "roc_auc": 0.9097222222222221,
+        "undefined": {}
+      },
+      "lasso_logistic": {
+        "balanced_accuracy": 0.8353174603174603,
+        "brier": 0.11407689769463736,
+        "confusion_matrix": [
+          [
+            65,
+            7
+          ],
+          [
+            13,
+            43
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9027777777777778,
+        "log_loss": 0.38641005588156496,
+        "roc_auc": 0.908234126984127,
+        "undefined": {}
+      },
+      "logistic": {
+        "balanced_accuracy": 0.8353174603174603,
+        "brier": 0.11405403917395669,
+        "confusion_matrix": [
+          [
+            65,
+            7
+          ],
+          [
+            13,
+            43
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9027777777777778,
+        "log_loss": 0.38625482685311074,
+        "roc_auc": 0.9077380952380952,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.7956349206349207,
+        "brier": 0.14415411060444464,
+        "confusion_matrix": [
+          [
+            67,
+            5
+          ],
+          [
+            19,
+            37
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9305555555555556,
+        "log_loss": 0.4420804653674417,
+        "roc_auc": 0.9057539682539683,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.7440476190476191,
+        "brier": 0.17252997940368414,
+        "confusion_matrix": [
+          [
+            66,
+            6
+          ],
+          [
+            24,
+            32
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9166666666666666,
+        "log_loss": 0.520345177919746,
+        "roc_auc": 0.886656746031746,
+        "undefined": {}
+      },
+      "tabicl_v2_fixed": {
+        "balanced_accuracy": 0.8432539682539683,
+        "brier": 0.0984842346585092,
+        "confusion_matrix": [
+          [
+            61,
+            11
+          ],
+          [
+            9,
+            47
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8472222222222222,
+        "log_loss": 0.3476327726971916,
+        "roc_auc": 0.9241071428571428,
+        "undefined": {}
+      },
+      "tabicl_v2_tuned": {
+        "balanced_accuracy": 0.8571428571428572,
+        "brier": 0.0982427555141702,
+        "confusion_matrix": [
+          [
+            63,
+            9
+          ],
+          [
+            9,
+            47
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.875,
+        "log_loss": 0.3477340771314993,
+        "roc_auc": 0.9280753968253967,
+        "undefined": {}
+      },
+      "xgboost": {
+        "balanced_accuracy": 0.8392857142857143,
+        "brier": 0.1018538706355247,
+        "confusion_matrix": [
+          [
+            63,
+            9
+          ],
+          [
+            11,
+            45
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.875,
+        "log_loss": 0.3483786292702139,
+        "roc_auc": 0.9260912698412698,
+        "undefined": {}
+      },
+      "xgboost_baseline": {
+        "balanced_accuracy": 0.7996031746031746,
+        "brier": 0.11151088749893445,
+        "confusion_matrix": [
+          [
+            65,
+            7
+          ],
+          [
+            17,
+            39
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9027777777777778,
+        "log_loss": 0.36512213848701564,
+        "roc_auc": 0.9250992063492064,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 72,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 56
+    }
+  },
+  "bowl": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.23150039672851563,
+        "confusion_matrix": [
+          [
+            86,
+            0
+          ],
+          [
+            42,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6559524029677052,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "l1_logistic_interactions": {
+        "balanced_accuracy": 0.7884828349944629,
+        "brier": 0.13317164172830973,
+        "confusion_matrix": [
+          [
+            66,
+            20
+          ],
+          [
+            8,
+            34
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.7674418604651163,
+        "log_loss": 0.38999184164947065,
+        "roc_auc": 0.8743078626799556,
+        "undefined": {}
+      },
+      "l1_logistic_main": {
+        "balanced_accuracy": 0.7264673311184939,
+        "brier": 0.140587149198714,
+        "confusion_matrix": [
+          [
+            84,
+            2
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9767441860465116,
+        "log_loss": 0.4299970722870997,
+        "roc_auc": 0.8898117386489479,
+        "undefined": {}
+      },
+      "lasso_logistic": {
+        "balanced_accuracy": 0.7148394241417497,
+        "brier": 0.1391515726945795,
+        "confusion_matrix": [
+          [
+            82,
+            4
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9534883720930233,
+        "log_loss": 0.42702583921018367,
+        "roc_auc": 0.8875968992248062,
+        "undefined": {}
+      },
+      "logistic": {
+        "balanced_accuracy": 0.7148394241417497,
+        "brier": 0.13916276120569826,
+        "confusion_matrix": [
+          [
+            82,
+            4
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9534883720930233,
+        "log_loss": 0.4267711711574985,
+        "roc_auc": 0.8881506090808415,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.7093023255813953,
+        "brier": 0.1360083040844376,
+        "confusion_matrix": [
+          [
+            79,
+            7
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9186046511627907,
+        "log_loss": 0.42084232821470213,
+        "roc_auc": 0.9042081949058693,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.5714285714285714,
+        "brier": 0.16629996300701247,
+        "confusion_matrix": [
+          [
+            86,
+            0
+          ],
+          [
+            36,
+            6
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.50502989116436,
+        "roc_auc": 0.9523809523809523,
+        "undefined": {}
+      },
+      "tabicl_v2_fixed": {
+        "balanced_accuracy": 0.7807308970099668,
+        "brier": 0.11802417709760171,
+        "confusion_matrix": [
+          [
+            79,
+            7
+          ],
+          [
+            15,
+            27
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9186046511627907,
+        "log_loss": 0.3696331957739649,
+        "roc_auc": 0.9130675526024363,
+        "undefined": {}
+      },
+      "tabicl_v2_tuned": {
+        "balanced_accuracy": 0.7807308970099668,
+        "brier": 0.11431799537829931,
+        "confusion_matrix": [
+          [
+            79,
+            7
+          ],
+          [
+            15,
+            27
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9186046511627907,
+        "log_loss": 0.3622807602690243,
+        "roc_auc": 0.9186046511627907,
+        "undefined": {}
+      },
+      "xgboost": {
+        "balanced_accuracy": 0.7574750830564785,
+        "brier": 0.1248082809253314,
+        "confusion_matrix": [
+          [
+            75,
+            11
+          ],
+          [
+            15,
+            27
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.872093023255814,
+        "log_loss": 0.38655354959030364,
+        "roc_auc": 0.8983942414174972,
+        "undefined": {}
+      },
+      "xgboost_baseline": {
+        "balanced_accuracy": 0.805094130675526,
+        "brier": 0.11684341759305089,
+        "confusion_matrix": [
+          [
+            75,
+            11
+          ],
+          [
+            11,
+            31
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.872093023255814,
+        "log_loss": 0.3672330546316467,
+        "roc_auc": 0.9138981173864894,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 86,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 42
+    }
+  },
+  "glass": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.21897598266601562,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6307529405739095,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "l1_logistic_interactions": {
+        "balanced_accuracy": 0.9462585034013605,
+        "brier": 0.052550137829113705,
+        "confusion_matrix": [
+          [
+            94,
+            4
+          ],
+          [
+            2,
+            28
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9591836734693877,
+        "log_loss": 0.1818684042264947,
+        "roc_auc": 0.9782312925170068,
+        "undefined": {}
+      },
+      "l1_logistic_main": {
+        "balanced_accuracy": 0.8462585034013606,
+        "brier": 0.07108503090387062,
+        "confusion_matrix": [
+          [
+            94,
+            4
+          ],
+          [
+            8,
+            22
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9591836734693877,
+        "log_loss": 0.2598268882824507,
+        "roc_auc": 0.980952380952381,
+        "undefined": {}
+      },
+      "lasso_logistic": {
+        "balanced_accuracy": 0.8462585034013606,
+        "brier": 0.0726975654964435,
+        "confusion_matrix": [
+          [
+            94,
+            4
+          ],
+          [
+            8,
+            22
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9591836734693877,
+        "log_loss": 0.26295403093401015,
+        "roc_auc": 0.9755102040816327,
+        "undefined": {}
+      },
+      "logistic": {
+        "balanced_accuracy": 0.8462585034013606,
+        "brier": 0.07254739121994669,
+        "confusion_matrix": [
+          [
+            94,
+            4
+          ],
+          [
+            8,
+            22
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.9591836734693877,
+        "log_loss": 0.26230895461548837,
+        "roc_auc": 0.9755102040816327,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.9333333333333333,
+        "brier": 0.06517496381158078,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            4,
+            26
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.2501337241214195,
+        "roc_auc": 0.9836734693877551,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.5666666666666667,
+        "brier": 0.1101229006254428,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            26,
+            4
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.36943123962230684,
+        "roc_auc": 0.9802721088435374,
+        "undefined": {}
+      },
+      "tabicl_v2_fixed": {
+        "balanced_accuracy": 0.9333333333333333,
+        "brier": 0.032813220335683194,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            4,
+            26
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.13005346096274967,
+        "roc_auc": 0.9904761904761905,
+        "undefined": {}
+      },
+      "tabicl_v2_tuned": {
+        "balanced_accuracy": 0.9666666666666667,
+        "brier": 0.0340334337035694,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            2,
+            28
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.13313957209034938,
+        "roc_auc": 0.9891156462585035,
+        "undefined": {}
+      },
+      "xgboost": {
+        "balanced_accuracy": 0.9333333333333333,
+        "brier": 0.03667963932582125,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            4,
+            26
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.1406904648900859,
+        "roc_auc": 0.9904761904761905,
+        "undefined": {}
+      },
+      "xgboost_baseline": {
+        "balanced_accuracy": 0.9333333333333333,
+        "brier": 0.04079299015862034,
+        "confusion_matrix": [
+          [
+            98,
+            0
+          ],
+          [
+            4,
+            26
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.1554302424284792,
+        "roc_auc": 0.9809523809523809,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 98,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 30
+    }
+  },
+  "pen": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.2701173400878906,
+        "confusion_matrix": [
+          [
+            49,
+            0
+          ],
+          [
+            79,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.7336507453485754,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "l1_logistic_interactions": {
+        "balanced_accuracy": 0.6260656161198657,
+        "brier": 0.23540529417818024,
+        "confusion_matrix": [
+          [
+            26,
+            23
+          ],
+          [
+            22,
+            57
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5306122448979592,
+        "log_loss": 0.6816036471452183,
+        "roc_auc": 0.634590545078791,
+        "undefined": {}
+      },
+      "l1_logistic_main": {
+        "balanced_accuracy": 0.5023249806251615,
+        "brier": 0.3069760000367608,
+        "confusion_matrix": [
+          [
+            30,
+            19
+          ],
+          [
+            48,
+            31
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.6122448979591837,
+        "log_loss": 0.8446588445816712,
+        "roc_auc": 0.5131748902092482,
+        "undefined": {}
+      },
+      "lasso_logistic": {
+        "balanced_accuracy": 0.5023249806251615,
+        "brier": 0.3083851586561273,
+        "confusion_matrix": [
+          [
+            30,
+            19
+          ],
+          [
+            48,
+            31
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.6122448979591837,
+        "log_loss": 0.8489566527451415,
+        "roc_auc": 0.5224748127098942,
+        "undefined": {}
+      },
+      "logistic": {
+        "balanced_accuracy": 0.4896667527770602,
+        "brier": 0.30872071839510346,
+        "confusion_matrix": [
+          [
+            30,
+            19
+          ],
+          [
+            50,
+            29
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.6122448979591837,
+        "log_loss": 0.8495391877542023,
+        "roc_auc": 0.5224748127098942,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.6816068199431671,
+        "brier": 0.18535728172757818,
+        "confusion_matrix": [
+          [
+            24,
+            25
+          ],
+          [
+            10,
+            69
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.4897959183673469,
+        "log_loss": 0.5524627625978622,
+        "roc_auc": 0.7833893050891242,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.44342547145440453,
+        "brier": 0.2760733085084523,
+        "confusion_matrix": [
+          [
+            5,
+            44
+          ],
+          [
+            17,
+            62
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.10204081632653061,
+        "log_loss": 0.7607893005308792,
+        "roc_auc": 0.3589511754068716,
+        "undefined": {}
+      },
+      "tabicl_v2_fixed": {
+        "balanced_accuracy": 0.6542237148023766,
+        "brier": 0.22863756627612908,
+        "confusion_matrix": [
+          [
+            30,
+            19
+          ],
+          [
+            24,
+            55
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.6122448979591837,
+        "log_loss": 0.6628683218701799,
+        "roc_auc": 0.6542237148023766,
+        "undefined": {}
+      },
+      "tabicl_v2_tuned": {
+        "balanced_accuracy": 0.6971066907775769,
+        "brier": 0.22683378669021334,
+        "confusion_matrix": [
+          [
+            28,
+            21
+          ],
+          [
+            14,
+            65
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5714285714285714,
+        "log_loss": 0.6621183788694578,
+        "roc_auc": 0.6552570395246706,
+        "undefined": {}
+      },
+      "xgboost": {
+        "balanced_accuracy": 0.689356755360372,
+        "brier": 0.21799861296680728,
+        "confusion_matrix": [
+          [
+            26,
+            23
+          ],
+          [
+            12,
+            67
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5306122448979592,
+        "log_loss": 0.6242815501627681,
+        "roc_auc": 0.6317489020924826,
+        "undefined": {}
+      },
+      "xgboost_baseline": {
+        "balanced_accuracy": 0.6932317230689744,
+        "brier": 0.21637670067318993,
+        "confusion_matrix": [
+          [
+            27,
+            22
+          ],
+          [
+            13,
+            66
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5510204081632653,
+        "log_loss": 0.6214047287775956,
+        "roc_auc": 0.6338155515370706,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 49,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 79
+    }
+  },
+  "spoon": {
+    "models": {
+      "constant_train_prior": {
+        "balanced_accuracy": 0.5,
+        "brier": 0.2252381896972656,
+        "confusion_matrix": [
+          [
+            92,
+            0
+          ],
+          [
+            36,
+            0
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 1.0,
+        "log_loss": 0.6433526717708073,
+        "roc_auc": 0.5,
+        "undefined": {}
+      },
+      "l1_logistic_interactions": {
+        "balanced_accuracy": 0.6932367149758454,
+        "brier": 0.16234682097459774,
+        "confusion_matrix": [
+          [
+            79,
+            13
+          ],
+          [
+            17,
+            19
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8586956521739131,
+        "log_loss": 0.49295917279076484,
+        "roc_auc": 0.8001207729468599,
+        "undefined": {}
+      },
+      "l1_logistic_main": {
+        "balanced_accuracy": 0.6714975845410628,
+        "brier": 0.18300412474399955,
+        "confusion_matrix": [
+          [
+            75,
+            17
+          ],
+          [
+            17,
+            19
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8152173913043478,
+        "log_loss": 0.5441287450332236,
+        "roc_auc": 0.734903381642512,
+        "undefined": {}
+      },
+      "lasso_logistic": {
+        "balanced_accuracy": 0.6714975845410628,
+        "brier": 0.18358049426432282,
+        "confusion_matrix": [
+          [
+            75,
+            17
+          ],
+          [
+            17,
+            19
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8152173913043478,
+        "log_loss": 0.5455435762114828,
+        "roc_auc": 0.7379227053140096,
+        "undefined": {}
+      },
+      "logistic": {
+        "balanced_accuracy": 0.6714975845410628,
+        "brier": 0.18342245723383027,
+        "confusion_matrix": [
+          [
+            75,
+            17
+          ],
+          [
+            17,
+            19
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8152173913043478,
+        "log_loss": 0.5451717766818764,
+        "roc_auc": 0.7391304347826086,
+        "undefined": {}
+      },
+      "random_forest": {
+        "balanced_accuracy": 0.7016908212560387,
+        "brier": 0.14829358854043645,
+        "confusion_matrix": [
+          [
+            78,
+            14
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8478260869565217,
+        "log_loss": 0.4520524707972331,
+        "roc_auc": 0.8405797101449276,
+        "undefined": {}
+      },
+      "rule_proxy": {
+        "balanced_accuracy": 0.6352657004830917,
+        "brier": 0.21985603038438042,
+        "confusion_matrix": [
+          [
+            53,
+            39
+          ],
+          [
+            11,
+            25
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.5760869565217391,
+        "log_loss": 0.6299403921765678,
+        "roc_auc": 0.7176932367149759,
+        "undefined": {}
+      },
+      "tabicl_v2_fixed": {
+        "balanced_accuracy": 0.7016908212560387,
+        "brier": 0.1617975692192949,
+        "confusion_matrix": [
+          [
+            78,
+            14
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8478260869565217,
+        "log_loss": 0.4878840143300833,
+        "roc_auc": 0.8351449275362319,
+        "undefined": {}
+      },
+      "tabicl_v2_tuned": {
+        "balanced_accuracy": 0.7016908212560387,
+        "brier": 0.1627732989468924,
+        "confusion_matrix": [
+          [
+            78,
+            14
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8478260869565217,
+        "log_loss": 0.4945737046931303,
+        "roc_auc": 0.8339371980676329,
+        "undefined": {}
+      },
+      "xgboost": {
+        "balanced_accuracy": 0.71256038647343,
+        "brier": 0.14148123133363605,
+        "confusion_matrix": [
+          [
+            80,
+            12
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8695652173913043,
+        "log_loss": 0.43508806644918163,
+        "roc_auc": 0.8475241545893719,
+        "undefined": {}
+      },
+      "xgboost_baseline": {
+        "balanced_accuracy": 0.71256038647343,
+        "brier": 0.14115446079476437,
+        "confusion_matrix": [
+          [
+            80,
+            12
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8695652173913043,
+        "log_loss": 0.43534725988665135,
+        "roc_auc": 0.84993961352657,
+        "undefined": {}
+      }
+    },
+    "support": {
+      "failures_0": 92,
+      "groups": 8,
+      "rows": 128,
+      "successes_1": 36
+    }
+  }
+}

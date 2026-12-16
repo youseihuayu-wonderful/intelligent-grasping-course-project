@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "repository": "youseihuayu-wonderful/intelligent-grasping-course-project",
+  "purpose": "development-only materialization; downloading does not authorize unpickling",
+  "files": [
+    {
+      "path": "random_forest/source/train_random_forest.py",
+      "repository_path": "train_random_forest.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 21262,
+      "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/train_random_forest.py"
+    },
+    {
+      "path": "random_forest/source/baseline.py",
+      "repository_path": "baseline.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 14374,
+      "sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/baseline.py"
+    },
+    {
+      "path": "random_forest/source/train_lasso.py",
+      "repository_path": "train_lasso.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 17150,
+      "sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/train_lasso.py"
+    },
+    {
+      "path": "random_forest/source/lasso_features.py",
+      "repository_path": "lasso_features.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 2346,
+      "sha256": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/lasso_features.py"
+    },
+    {
+      "path": "random_forest/source/evaluate_models.py",
+      "repository_path": "evaluate_models.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 14765,
+      "sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/evaluate_models.py"
+    },
+    {
+      "path": "random_forest/source/evaluation_submission.py",
+      "repository_path": "evaluation_submission.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 15361,
+      "sha256": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/evaluation_submission.py"
+    },
+    {
+      "path": "random_forest/source/evaluation_uncertainty.py",
+      "repository_path": "evaluation_uncertainty.py",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 10054,
+      "sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/evaluation_uncertainty.py"
+    },
+    {
+      "path": "random_forest/source/pyproject.toml",
+      "repository_path": "pyproject.toml",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 330,
+      "sha256": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/pyproject.toml"
+    },
+    {
+      "path": "random_forest/source/uv.lock",
+      "repository_path": "uv.lock",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 13316,
+      "sha256": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/uv.lock"
+    },
+    {
+      "path": "random_forest/source/protocols/model_training_v1.json",
+      "repository_path": "protocols/model_training_v1.json",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 7052,
+      "sha256": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/protocols/model_training_v1.json"
+    },
+    {
+      "path": "random_forest/source/protocols/sparse_rf_exploration_v2.json",
+      "repository_path": "protocols/sparse_rf_exploration_v2.json",
+      "revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+      "bytes": 7133,
+      "sha256": "3cc99c91cde7e355d19efdbab12f4cebc483084e6e1773eb0a0ef77d1b3cf627",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/68dd5cb237ee6642b6031bbe04ee28f7d59a43f7/protocols/sparse_rf_exploration_v2.json"
+    },
+    {
+      "path": "random_forest/provenance/report.json",
+      "repository_path": "results/random_forest_v1/models/random_forest/report.json",
+      "revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+      "bytes": 83816,
+      "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/results/random_forest_v1/models/random_forest/report.json"
+    },
+    {
+      "path": "random_forest/provenance/submission.json",
+      "repository_path": "submissions/random_forest.json",
+      "revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+      "bytes": 841,
+      "sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/submissions/random_forest.json"
+    },
+    {
+      "path": "random_forest/model.joblib",
+      "repository_path": "results/random_forest_v1/models/random_forest/model.joblib",
+      "revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+      "bytes": 22267618,
+      "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb/results/random_forest_v1/models/random_forest/model.joblib"
+    },
+    {
+      "path": "logistic_reference/source/baseline.py",
+      "repository_path": "baseline.py",
+      "revision": "22e31eed35a1640b03a0c0008633a81ef874165a",
+      "bytes": 14374,
+      "sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/22e31eed35a1640b03a0c0008633a81ef874165a/baseline.py"
+    },
+    {
+      "path": "logistic_reference/source/pyproject.toml",
+      "repository_path": "pyproject.toml",
+      "revision": "22e31eed35a1640b03a0c0008633a81ef874165a",
+      "bytes": 330,
+      "sha256": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/22e31eed35a1640b03a0c0008633a81ef874165a/pyproject.toml"
+    },
+    {
+      "path": "logistic_reference/source/uv.lock",
+      "repository_path": "uv.lock",
+      "revision": "22e31eed35a1640b03a0c0008633a81ef874165a",
+      "bytes": 13316,
+      "sha256": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/22e31eed35a1640b03a0c0008633a81ef874165a/uv.lock"
+    },
+    {
+      "path": "logistic_reference/provenance/report.json",
+      "repository_path": "results/logistic_baseline_v1/report.json",
+      "revision": "e416abde4014cf7da0c367d18fd1fa578455cc71",
+      "bytes": 3797,
+      "sha256": "9aa53e61eb9541d1d24d7c1872221938c5f815a3cf96321f4d2aff8707c0d245",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/e416abde4014cf7da0c367d18fd1fa578455cc71/results/logistic_baseline_v1/report.json"
+    },
+    {
+      "path": "logistic_reference/provenance/submission.json",
+      "repository_path": "submissions/logistic_baseline_v1.json",
+      "revision": "e416abde4014cf7da0c367d18fd1fa578455cc71",
+      "bytes": 774,
+      "sha256": "79128cf315218883c1945614cca6763f0adf08e4b32a1d43e959c42441e3ba2e",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/e416abde4014cf7da0c367d18fd1fa578455cc71/submissions/logistic_baseline_v1.json"
+    },
+    {
+      "path": "logistic_reference/model.joblib",
+      "repository_path": "results/logistic_baseline_v1/model.joblib",
+      "revision": "e416abde4014cf7da0c367d18fd1fa578455cc71",
+      "bytes": 2257,
+      "sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "url": "https://raw.githubusercontent.com/youseihuayu-wonderful/intelligent-grasping-course-project/e416abde4014cf7da0c367d18fd1fa578455cc71/results/logistic_baseline_v1/model.joblib"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "model_artifact": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/l1_logistic_interactions/model.joblib",
+      "sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae"
+    },
+    "predictions": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/l1_logistic_interactions/evidence/interactions_validation_predictions.csv",
+      "sha256": "2f529489e7585a5b5cb2f56fe89bb6e2413b33efe21c3cf074de14e11585fe35"
+    },
+    "run_report": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/l1_logistic_interactions/evidence/interactions_report.json",
+      "sha256": "ffee4349416c1a1ca1689e23fcb84e88c9b877e8fc3ce90c04fa308f2c621f98"
+    },
+    "training_code": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/sources/l1_logistic_interactions/training/MM_interactions_compare.py",
+      "sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+    }
+  },
+  "model_id": "l1_logistic_interactions",
+  "probability_class": 1,
+  "schema_version": 1
+}

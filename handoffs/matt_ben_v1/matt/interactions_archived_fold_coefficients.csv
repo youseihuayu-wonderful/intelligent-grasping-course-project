@@ -1,0 +1,2197 @@
+fold,candidate_index,C_archived_6dp,archived_column,feature,coefficient_archived_6dp,retention_at_1e_8
+0,0,0.000100,Intercept,Intercept,-0.238327,not_applicable
+0,0,0.000100,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,0,0.000100,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,Intercept,Intercept,-0.238323,not_applicable
+0,1,0.000300,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,1,0.000300,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,Intercept,Intercept,-0.292655,not_applicable
+0,2,0.001000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,2,0.001000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,Intercept,Intercept,-0.265969,not_applicable
+0,3,0.003000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β35,sliding_friction * opening_m,0.079214,retained
+0,3,0.003000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,3,0.003000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,Intercept,Intercept,-0.288592,not_applicable
+0,4,0.010000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β6,close_trigger_m,-0.156254,retained
+0,4,0.010000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β31,sliding_friction * close_trigger_m,-0.119964,retained
+0,4,0.010000,β32,sliding_friction * closing_force_n,0.146950,retained
+0,4,0.010000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β35,sliding_friction * opening_m,0.492331,retained
+0,4,0.010000,β36,sliding_friction * scale,0.165106,retained
+0,4,0.010000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β47,y_m * mass_kg,0.214424,retained
+0,4,0.010000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,4,0.010000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,Intercept,Intercept,-0.310738,not_applicable
+0,5,0.030000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β2,target=bowl,0.087499,retained
+0,5,0.030000,β3,target=glass,0.130201,retained
+0,5,0.030000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β5,target=spoon,-0.257236,retained
+0,5,0.030000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β16,closing_force_n * close_trigger_m,-0.104715,retained
+0,5,0.030000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β27,scale * closing_force_n,0.143285,retained
+0,5,0.030000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β29,scale * mass_kg,-0.074049,retained
+0,5,0.030000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β31,sliding_friction * close_trigger_m,-0.502846,retained
+0,5,0.030000,β32,sliding_friction * closing_force_n,0.081295,retained
+0,5,0.030000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β34,sliding_friction * mass_kg,0.053270,retained
+0,5,0.030000,β35,sliding_friction * opening_m,0.767119,retained
+0,5,0.030000,β36,sliding_friction * scale,0.089350,retained
+0,5,0.030000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β42,x_m * scale,0.026406,retained
+0,5,0.030000,β43,x_m * sliding_friction,0.233614,retained
+0,5,0.030000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β47,y_m * mass_kg,0.636325,retained
+0,5,0.030000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β49,y_m * scale,-0.072083,retained
+0,5,0.030000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,5,0.030000,β59,yaw_rad * x_m,-0.170862,retained
+0,5,0.030000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,Intercept,Intercept,-0.474708,not_applicable
+0,6,0.100000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β2,target=bowl,0.321761,retained
+0,6,0.100000,β3,target=glass,0.331526,retained
+0,6,0.100000,β4,target=pen,-0.104995,retained
+0,6,0.100000,β5,target=spoon,-0.455923,retained
+0,6,0.100000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β9,mass_kg,-0.296372,retained
+0,6,0.100000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β13,x_m,0.051285,retained
+0,6,0.100000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β16,closing_force_n * close_trigger_m,-0.206806,retained
+0,6,0.100000,β17,descent_speed_m_s * close_trigger_m,0.031776,retained
+0,6,0.100000,β18,descent_speed_m_s * closing_force_n,0.068887,retained
+0,6,0.100000,β19,mass_kg * close_trigger_m,0.069263,retained
+0,6,0.100000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β21,mass_kg * descent_speed_m_s,-0.091570,retained
+0,6,0.100000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β23,opening_m * closing_force_n,0.141580,retained
+0,6,0.100000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β27,scale * closing_force_n,0.094192,retained
+0,6,0.100000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β29,scale * mass_kg,-0.638934,retained
+0,6,0.100000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β31,sliding_friction * close_trigger_m,-0.642084,retained
+0,6,0.100000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β33,sliding_friction * descent_speed_m_s,0.036665,retained
+0,6,0.100000,β34,sliding_friction * mass_kg,1.257763,retained
+0,6,0.100000,β35,sliding_friction * opening_m,0.821873,retained
+0,6,0.100000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β42,x_m * scale,0.091646,retained
+0,6,0.100000,β43,x_m * sliding_friction,0.180659,retained
+0,6,0.100000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β47,y_m * mass_kg,1.268553,retained
+0,6,0.100000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β49,y_m * scale,-0.243579,retained
+0,6,0.100000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β52,yaw_rad * close_trigger_m,0.017271,retained
+0,6,0.100000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β56,yaw_rad * opening_m,-0.124218,retained
+0,6,0.100000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,6,0.100000,β59,yaw_rad * x_m,-0.172642,retained
+0,6,0.100000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,Intercept,Intercept,-0.602838,not_applicable
+0,7,0.300000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β2,target=bowl,0.382439,retained
+0,7,0.300000,β3,target=glass,0.359183,retained
+0,7,0.300000,β4,target=pen,-0.248536,retained
+0,7,0.300000,β5,target=spoon,-0.636661,retained
+0,7,0.300000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β9,mass_kg,-1.098968,retained
+0,7,0.300000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β13,x_m,0.135173,retained
+0,7,0.300000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β15,yaw_rad,-0.132007,retained
+0,7,0.300000,β16,closing_force_n * close_trigger_m,-0.405685,retained
+0,7,0.300000,β17,descent_speed_m_s * close_trigger_m,0.276096,retained
+0,7,0.300000,β18,descent_speed_m_s * closing_force_n,0.034838,retained
+0,7,0.300000,β19,mass_kg * close_trigger_m,0.202964,retained
+0,7,0.300000,β20,mass_kg * closing_force_n,0.229010,retained
+0,7,0.300000,β21,mass_kg * descent_speed_m_s,-0.133614,retained
+0,7,0.300000,β22,opening_m * close_trigger_m,0.629898,retained
+0,7,0.300000,β23,opening_m * closing_force_n,0.378366,retained
+0,7,0.300000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β25,opening_m * mass_kg,0.066893,retained
+0,7,0.300000,β26,scale * close_trigger_m,-0.497462,retained
+0,7,0.300000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β29,scale * mass_kg,-0.871084,retained
+0,7,0.300000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β31,sliding_friction * close_trigger_m,-0.974094,retained
+0,7,0.300000,β32,sliding_friction * closing_force_n,-0.015508,retained
+0,7,0.300000,β33,sliding_friction * descent_speed_m_s,0.061775,retained
+0,7,0.300000,β34,sliding_friction * mass_kg,1.912462,retained
+0,7,0.300000,β35,sliding_friction * opening_m,1.033082,retained
+0,7,0.300000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β45,y_m * closing_force_n,0.060046,retained
+0,7,0.300000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β47,y_m * mass_kg,1.404739,retained
+0,7,0.300000,β48,y_m * opening_m,0.314153,retained
+0,7,0.300000,β49,y_m * scale,-0.566808,retained
+0,7,0.300000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β52,yaw_rad * close_trigger_m,0.094738,retained
+0,7,0.300000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β55,yaw_rad * mass_kg,0.060476,retained
+0,7,0.300000,β56,yaw_rad * opening_m,-0.246569,retained
+0,7,0.300000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,7,0.300000,β59,yaw_rad * x_m,-0.054495,retained
+0,7,0.300000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,Intercept,Intercept,-0.754434,not_applicable
+0,8,1.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β2,target=bowl,0.430248,retained
+0,8,1.000000,β3,target=glass,0.368622,retained
+0,8,1.000000,β4,target=pen,-0.293212,retained
+0,8,1.000000,β5,target=spoon,-0.732702,retained
+0,8,1.000000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β9,mass_kg,-3.094358,retained
+0,8,1.000000,β10,opening_m,-0.319171,retained
+0,8,1.000000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β12,sliding_friction,0.184143,retained
+0,8,1.000000,β13,x_m,0.372895,retained
+0,8,1.000000,β14,y_m,0.248186,retained
+0,8,1.000000,β15,yaw_rad,-0.677818,retained
+0,8,1.000000,β16,closing_force_n * close_trigger_m,-0.461232,retained
+0,8,1.000000,β17,descent_speed_m_s * close_trigger_m,0.393075,retained
+0,8,1.000000,β18,descent_speed_m_s * closing_force_n,0.225148,retained
+0,8,1.000000,β19,mass_kg * close_trigger_m,0.227232,retained
+0,8,1.000000,β20,mass_kg * closing_force_n,0.573669,retained
+0,8,1.000000,β21,mass_kg * descent_speed_m_s,-0.134571,retained
+0,8,1.000000,β22,opening_m * close_trigger_m,1.071432,retained
+0,8,1.000000,β23,opening_m * closing_force_n,0.733405,retained
+0,8,1.000000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β25,opening_m * mass_kg,0.961152,retained
+0,8,1.000000,β26,scale * close_trigger_m,-0.958504,retained
+0,8,1.000000,β27,scale * closing_force_n,0.089483,retained
+0,8,1.000000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β29,scale * mass_kg,-1.089154,retained
+0,8,1.000000,β30,scale * opening_m,0.414837,retained
+0,8,1.000000,β31,sliding_friction * close_trigger_m,-1.182685,retained
+0,8,1.000000,β32,sliding_friction * closing_force_n,-0.361344,retained
+0,8,1.000000,β33,sliding_friction * descent_speed_m_s,0.141620,retained
+0,8,1.000000,β34,sliding_friction * mass_kg,2.544497,retained
+0,8,1.000000,β35,sliding_friction * opening_m,1.031946,retained
+0,8,1.000000,β36,sliding_friction * scale,0.223131,retained
+0,8,1.000000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β42,x_m * scale,-1.034608,retained
+0,8,1.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β44,y_m * close_trigger_m,-0.088957,retained
+0,8,1.000000,β45,y_m * closing_force_n,0.488831,retained
+0,8,1.000000,β46,y_m * descent_speed_m_s,0.198379,retained
+0,8,1.000000,β47,y_m * mass_kg,1.102243,retained
+0,8,1.000000,β48,y_m * opening_m,0.722454,retained
+0,8,1.000000,β49,y_m * scale,-1.613851,retained
+0,8,1.000000,β50,y_m * sliding_friction,0.246639,retained
+0,8,1.000000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β52,yaw_rad * close_trigger_m,0.141146,retained
+0,8,1.000000,β53,yaw_rad * closing_force_n,0.091413,retained
+0,8,1.000000,β54,yaw_rad * descent_speed_m_s,0.003768,retained
+0,8,1.000000,β55,yaw_rad * mass_kg,0.099502,retained
+0,8,1.000000,β56,yaw_rad * opening_m,-0.244697,retained
+0,8,1.000000,β57,yaw_rad * scale,0.355010,retained
+0,8,1.000000,β58,yaw_rad * sliding_friction,0.071330,retained
+0,8,1.000000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,8,1.000000,β60,yaw_rad * y_m,0.082223,retained
+0,9,3.000000,Intercept,Intercept,-0.818326,not_applicable
+0,9,3.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β2,target=bowl,0.434631,retained
+0,9,3.000000,β3,target=glass,0.341964,retained
+0,9,3.000000,β4,target=pen,-0.307624,retained
+0,9,3.000000,β5,target=spoon,-0.803394,retained
+0,9,3.000000,β6,close_trigger_m,-0.068419,retained
+0,9,3.000000,β7,closing_force_n,-0.151597,retained
+0,9,3.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β9,mass_kg,-4.283407,retained
+0,9,3.000000,β10,opening_m,-3.728500,retained
+0,9,3.000000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β12,sliding_friction,0.265797,retained
+0,9,3.000000,β13,x_m,0.375414,retained
+0,9,3.000000,β14,y_m,0.524157,retained
+0,9,3.000000,β15,yaw_rad,-1.021317,retained
+0,9,3.000000,β16,closing_force_n * close_trigger_m,-0.506332,retained
+0,9,3.000000,β17,descent_speed_m_s * close_trigger_m,0.420002,retained
+0,9,3.000000,β18,descent_speed_m_s * closing_force_n,0.305783,retained
+0,9,3.000000,β19,mass_kg * close_trigger_m,0.228168,retained
+0,9,3.000000,β20,mass_kg * closing_force_n,0.707995,retained
+0,9,3.000000,β21,mass_kg * descent_speed_m_s,-0.140130,retained
+0,9,3.000000,β22,opening_m * close_trigger_m,1.229063,retained
+0,9,3.000000,β23,opening_m * closing_force_n,0.851605,retained
+0,9,3.000000,β24,opening_m * descent_speed_m_s,-0.042311,retained
+0,9,3.000000,β25,opening_m * mass_kg,1.416811,retained
+0,9,3.000000,β26,scale * close_trigger_m,-1.178859,retained
+0,9,3.000000,β27,scale * closing_force_n,0.279940,retained
+0,9,3.000000,β28,scale * descent_speed_m_s,-0.008612,retained
+0,9,3.000000,β29,scale * mass_kg,-1.191157,retained
+0,9,3.000000,β30,scale * opening_m,1.152269,retained
+0,9,3.000000,β31,sliding_friction * close_trigger_m,-1.295508,retained
+0,9,3.000000,β32,sliding_friction * closing_force_n,-0.504407,retained
+0,9,3.000000,β33,sliding_friction * descent_speed_m_s,0.171347,retained
+0,9,3.000000,β34,sliding_friction * mass_kg,2.895802,retained
+0,9,3.000000,β35,sliding_friction * opening_m,1.138675,retained
+0,9,3.000000,β36,sliding_friction * scale,0.514654,retained
+0,9,3.000000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β41,x_m * opening_m,2.707236,retained
+0,9,3.000000,β42,x_m * scale,-2.402048,retained
+0,9,3.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β44,y_m * close_trigger_m,-0.301428,retained
+0,9,3.000000,β45,y_m * closing_force_n,0.614388,retained
+0,9,3.000000,β46,y_m * descent_speed_m_s,0.223885,retained
+0,9,3.000000,β47,y_m * mass_kg,0.755085,retained
+0,9,3.000000,β48,y_m * opening_m,0.748379,retained
+0,9,3.000000,β49,y_m * scale,-2.683015,retained
+0,9,3.000000,β50,y_m * sliding_friction,0.657156,retained
+0,9,3.000000,β51,y_m * x_m,0.306890,retained
+0,9,3.000000,β52,yaw_rad * close_trigger_m,0.178220,retained
+0,9,3.000000,β53,yaw_rad * closing_force_n,0.164843,retained
+0,9,3.000000,β54,yaw_rad * descent_speed_m_s,0.033995,retained
+0,9,3.000000,β55,yaw_rad * mass_kg,0.129819,retained
+0,9,3.000000,β56,yaw_rad * opening_m,-0.262961,retained
+0,9,3.000000,β57,yaw_rad * scale,0.673224,retained
+0,9,3.000000,β58,yaw_rad * sliding_friction,0.089498,retained
+0,9,3.000000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+0,9,3.000000,β60,yaw_rad * y_m,0.200565,retained
+0,10,10.000000,Intercept,Intercept,-0.849930,not_applicable
+0,10,10.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,10,10.000000,β2,target=bowl,0.444991,retained
+0,10,10.000000,β3,target=glass,0.332517,retained
+0,10,10.000000,β4,target=pen,-0.316684,retained
+0,10,10.000000,β5,target=spoon,-0.834434,retained
+0,10,10.000000,β6,close_trigger_m,-0.165896,retained
+0,10,10.000000,β7,closing_force_n,-0.410502,retained
+0,10,10.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+0,10,10.000000,β9,mass_kg,-4.806211,retained
+0,10,10.000000,β10,opening_m,-6.899414,retained
+0,10,10.000000,β11,scale,0.654771,retained
+0,10,10.000000,β12,sliding_friction,0.375111,retained
+0,10,10.000000,β13,x_m,0.262968,retained
+0,10,10.000000,β14,y_m,0.449847,retained
+0,10,10.000000,β15,yaw_rad,-1.430997,retained
+0,10,10.000000,β16,closing_force_n * close_trigger_m,-0.513130,retained
+0,10,10.000000,β17,descent_speed_m_s * close_trigger_m,0.439469,retained
+0,10,10.000000,β18,descent_speed_m_s * closing_force_n,0.353649,retained
+0,10,10.000000,β19,mass_kg * close_trigger_m,0.232657,retained
+0,10,10.000000,β20,mass_kg * closing_force_n,0.766936,retained
+0,10,10.000000,β21,mass_kg * descent_speed_m_s,-0.148317,retained
+0,10,10.000000,β22,opening_m * close_trigger_m,1.379487,retained
+0,10,10.000000,β23,opening_m * closing_force_n,0.943230,retained
+0,10,10.000000,β24,opening_m * descent_speed_m_s,-0.105878,retained
+0,10,10.000000,β25,opening_m * mass_kg,1.606846,retained
+0,10,10.000000,β26,scale * close_trigger_m,-1.207808,retained
+0,10,10.000000,β27,scale * closing_force_n,0.400974,retained
+0,10,10.000000,β28,scale * descent_speed_m_s,-0.035806,retained
+0,10,10.000000,β29,scale * mass_kg,-1.224777,retained
+0,10,10.000000,β30,scale * opening_m,1.377145,retained
+0,10,10.000000,β31,sliding_friction * close_trigger_m,-1.332125,retained
+0,10,10.000000,β32,sliding_friction * closing_force_n,-0.532973,retained
+0,10,10.000000,β33,sliding_friction * descent_speed_m_s,0.176018,retained
+0,10,10.000000,β34,sliding_friction * mass_kg,3.060715,retained
+0,10,10.000000,β35,sliding_friction * opening_m,1.160160,retained
+0,10,10.000000,β36,sliding_friction * scale,0.578920,retained
+0,10,10.000000,β37,x_m * close_trigger_m,-0.197811,retained
+0,10,10.000000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+0,10,10.000000,β39,x_m * descent_speed_m_s,0.075882,retained
+0,10,10.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+0,10,10.000000,β41,x_m * opening_m,5.665868,retained
+0,10,10.000000,β42,x_m * scale,-3.512820,retained
+0,10,10.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+0,10,10.000000,β44,y_m * close_trigger_m,-0.468826,retained
+0,10,10.000000,β45,y_m * closing_force_n,0.571719,retained
+0,10,10.000000,β46,y_m * descent_speed_m_s,0.247372,retained
+0,10,10.000000,β47,y_m * mass_kg,0.613107,retained
+0,10,10.000000,β48,y_m * opening_m,0.754101,retained
+0,10,10.000000,β49,y_m * scale,-3.024744,retained
+0,10,10.000000,β50,y_m * sliding_friction,0.844885,retained
+0,10,10.000000,β51,y_m * x_m,0.595839,retained
+0,10,10.000000,β52,yaw_rad * close_trigger_m,0.198312,retained
+0,10,10.000000,β53,yaw_rad * closing_force_n,0.183819,retained
+0,10,10.000000,β54,yaw_rad * descent_speed_m_s,0.048941,retained
+0,10,10.000000,β55,yaw_rad * mass_kg,0.151480,retained
+0,10,10.000000,β56,yaw_rad * opening_m,-0.297522,retained
+0,10,10.000000,β57,yaw_rad * scale,0.820733,retained
+0,10,10.000000,β58,yaw_rad * sliding_friction,0.084501,retained
+0,10,10.000000,β59,yaw_rad * x_m,0.285327,retained
+0,10,10.000000,β60,yaw_rad * y_m,0.246927,retained
+0,11,30.000000,Intercept,Intercept,-0.864233,not_applicable
+0,11,30.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+0,11,30.000000,β2,target=bowl,0.455243,retained
+0,11,30.000000,β3,target=glass,0.332582,retained
+0,11,30.000000,β4,target=pen,-0.319200,retained
+0,11,30.000000,β5,target=spoon,-0.840791,retained
+0,11,30.000000,β6,close_trigger_m,-0.236911,retained
+0,11,30.000000,β7,closing_force_n,-1.225253,retained
+0,11,30.000000,β8,descent_speed_m_s,-0.340143,retained
+0,11,30.000000,β9,mass_kg,-5.181123,retained
+0,11,30.000000,β10,opening_m,-7.803016,retained
+0,11,30.000000,β11,scale,1.718085,retained
+0,11,30.000000,β12,sliding_friction,0.586407,retained
+0,11,30.000000,β13,x_m,0.280958,retained
+0,11,30.000000,β14,y_m,0.426431,retained
+0,11,30.000000,β15,yaw_rad,-2.401675,retained
+0,11,30.000000,β16,closing_force_n * close_trigger_m,-0.515642,retained
+0,11,30.000000,β17,descent_speed_m_s * close_trigger_m,0.449100,retained
+0,11,30.000000,β18,descent_speed_m_s * closing_force_n,0.362164,retained
+0,11,30.000000,β19,mass_kg * close_trigger_m,0.233049,retained
+0,11,30.000000,β20,mass_kg * closing_force_n,0.789642,retained
+0,11,30.000000,β21,mass_kg * descent_speed_m_s,-0.147735,retained
+0,11,30.000000,β22,opening_m * close_trigger_m,1.442981,retained
+0,11,30.000000,β23,opening_m * closing_force_n,0.971505,retained
+0,11,30.000000,β24,opening_m * descent_speed_m_s,-0.118234,retained
+0,11,30.000000,β25,opening_m * mass_kg,1.658182,retained
+0,11,30.000000,β26,scale * close_trigger_m,-1.210604,retained
+0,11,30.000000,β27,scale * closing_force_n,0.435194,retained
+0,11,30.000000,β28,scale * descent_speed_m_s,-0.057891,retained
+0,11,30.000000,β29,scale * mass_kg,-1.276415,retained
+0,11,30.000000,β30,scale * opening_m,1.388340,retained
+0,11,30.000000,β31,sliding_friction * close_trigger_m,-1.340296,retained
+0,11,30.000000,β32,sliding_friction * closing_force_n,-0.545290,retained
+0,11,30.000000,β33,sliding_friction * descent_speed_m_s,0.167523,retained
+0,11,30.000000,β34,sliding_friction * mass_kg,3.129822,retained
+0,11,30.000000,β35,sliding_friction * opening_m,1.154040,retained
+0,11,30.000000,β36,sliding_friction * scale,0.580683,retained
+0,11,30.000000,β37,x_m * close_trigger_m,-0.245549,retained
+0,11,30.000000,β38,x_m * closing_force_n,0.756047,retained
+0,11,30.000000,β39,x_m * descent_speed_m_s,0.467965,retained
+0,11,30.000000,β40,x_m * mass_kg,0.194727,retained
+0,11,30.000000,β41,x_m * opening_m,6.563690,retained
+0,11,30.000000,β42,x_m * scale,-4.645384,retained
+0,11,30.000000,β43,x_m * sliding_friction,-0.098850,retained
+0,11,30.000000,β44,y_m * close_trigger_m,-0.520129,retained
+0,11,30.000000,β45,y_m * closing_force_n,0.569744,retained
+0,11,30.000000,β46,y_m * descent_speed_m_s,0.268312,retained
+0,11,30.000000,β47,y_m * mass_kg,0.522573,retained
+0,11,30.000000,β48,y_m * opening_m,0.768175,retained
+0,11,30.000000,β49,y_m * scale,-3.078954,retained
+0,11,30.000000,β50,y_m * sliding_friction,0.942672,retained
+0,11,30.000000,β51,y_m * x_m,0.638183,retained
+0,11,30.000000,β52,yaw_rad * close_trigger_m,0.202470,retained
+0,11,30.000000,β53,yaw_rad * closing_force_n,0.176049,retained
+0,11,30.000000,β54,yaw_rad * descent_speed_m_s,0.047316,retained
+0,11,30.000000,β55,yaw_rad * mass_kg,0.168391,retained
+0,11,30.000000,β56,yaw_rad * opening_m,-0.310079,retained
+0,11,30.000000,β57,yaw_rad * scale,0.903438,retained
+0,11,30.000000,β58,yaw_rad * sliding_friction,0.085926,retained
+0,11,30.000000,β59,yaw_rad * x_m,1.214375,retained
+0,11,30.000000,β60,yaw_rad * y_m,0.279263,retained
+1,0,0.000100,Intercept,Intercept,-0.343556,not_applicable
+1,0,0.000100,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,0,0.000100,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,Intercept,Intercept,-0.343555,not_applicable
+1,1,0.000300,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,1,0.000300,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,Intercept,Intercept,-0.279240,not_applicable
+1,2,0.001000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,2,0.001000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,Intercept,Intercept,-0.277886,not_applicable
+1,3,0.003000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β35,sliding_friction * opening_m,0.080353,retained
+1,3,0.003000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,3,0.003000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,Intercept,Intercept,-0.311888,not_applicable
+1,4,0.010000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β6,close_trigger_m,-0.084242,retained
+1,4,0.010000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β9,mass_kg,-0.340626,retained
+1,4,0.010000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β32,sliding_friction * closing_force_n,0.032878,retained
+1,4,0.010000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β35,sliding_friction * opening_m,0.485903,retained
+1,4,0.010000,β36,sliding_friction * scale,0.021276,retained
+1,4,0.010000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β50,y_m * sliding_friction,-0.177013,retained
+1,4,0.010000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,4,0.010000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,Intercept,Intercept,-0.350867,not_applicable
+1,5,0.030000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β5,target=spoon,-0.263867,retained
+1,5,0.030000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β9,mass_kg,-0.578116,retained
+1,5,0.030000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β16,closing_force_n * close_trigger_m,-0.176810,retained
+1,5,0.030000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β29,scale * mass_kg,-0.171044,retained
+1,5,0.030000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β31,sliding_friction * close_trigger_m,-0.211290,retained
+1,5,0.030000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β34,sliding_friction * mass_kg,0.021432,retained
+1,5,0.030000,β35,sliding_friction * opening_m,0.661150,retained
+1,5,0.030000,β36,sliding_friction * scale,0.398882,retained
+1,5,0.030000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β45,y_m * closing_force_n,-0.152523,retained
+1,5,0.030000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β51,y_m * x_m,-0.054886,retained
+1,5,0.030000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,5,0.030000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,Intercept,Intercept,-0.551748,not_applicable
+1,6,0.100000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β2,target=bowl,0.052657,retained
+1,6,0.100000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β4,target=pen,-0.200434,retained
+1,6,0.100000,β5,target=spoon,-0.531410,retained
+1,6,0.100000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β9,mass_kg,-1.063599,retained
+1,6,0.100000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β13,x_m,0.017240,retained
+1,6,0.100000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β16,closing_force_n * close_trigger_m,-0.302365,retained
+1,6,0.100000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β18,descent_speed_m_s * closing_force_n,0.085586,retained
+1,6,0.100000,β19,mass_kg * close_trigger_m,0.201897,retained
+1,6,0.100000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β21,mass_kg * descent_speed_m_s,-0.035904,retained
+1,6,0.100000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β27,scale * closing_force_n,0.206559,retained
+1,6,0.100000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β29,scale * mass_kg,-1.241621,retained
+1,6,0.100000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β31,sliding_friction * close_trigger_m,-0.331780,retained
+1,6,0.100000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β34,sliding_friction * mass_kg,1.120789,retained
+1,6,0.100000,β35,sliding_friction * opening_m,0.640822,retained
+1,6,0.100000,β36,sliding_friction * scale,0.221206,retained
+1,6,0.100000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β42,x_m * scale,0.171509,retained
+1,6,0.100000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β47,y_m * mass_kg,0.009481,retained
+1,6,0.100000,β48,y_m * opening_m,-0.051407,retained
+1,6,0.100000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β51,y_m * x_m,-0.073755,retained
+1,6,0.100000,β52,yaw_rad * close_trigger_m,-0.030484,retained
+1,6,0.100000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β55,yaw_rad * mass_kg,-0.003130,retained
+1,6,0.100000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,6,0.100000,β60,yaw_rad * y_m,0.056424,retained
+1,7,0.300000,Intercept,Intercept,-0.723641,not_applicable
+1,7,0.300000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β2,target=bowl,0.068309,retained
+1,7,0.300000,β3,target=glass,0.009530,retained
+1,7,0.300000,β4,target=pen,-0.352341,retained
+1,7,0.300000,β5,target=spoon,-0.685051,retained
+1,7,0.300000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β9,mass_kg,-1.677291,retained
+1,7,0.300000,β10,opening_m,-0.398291,retained
+1,7,0.300000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β13,x_m,0.078590,retained
+1,7,0.300000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β16,closing_force_n * close_trigger_m,-0.419177,retained
+1,7,0.300000,β17,descent_speed_m_s * close_trigger_m,0.010812,retained
+1,7,0.300000,β18,descent_speed_m_s * closing_force_n,0.229716,retained
+1,7,0.300000,β19,mass_kg * close_trigger_m,0.351384,retained
+1,7,0.300000,β20,mass_kg * closing_force_n,0.501502,retained
+1,7,0.300000,β21,mass_kg * descent_speed_m_s,-0.069890,retained
+1,7,0.300000,β22,opening_m * close_trigger_m,0.154093,retained
+1,7,0.300000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β24,opening_m * descent_speed_m_s,-0.098939,retained
+1,7,0.300000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β27,scale * closing_force_n,0.117963,retained
+1,7,0.300000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β29,scale * mass_kg,-1.739235,retained
+1,7,0.300000,β30,scale * opening_m,0.311175,retained
+1,7,0.300000,β31,sliding_friction * close_trigger_m,-0.525250,retained
+1,7,0.300000,β32,sliding_friction * closing_force_n,-0.152407,retained
+1,7,0.300000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β34,sliding_friction * mass_kg,1.753255,retained
+1,7,0.300000,β35,sliding_friction * opening_m,0.686329,retained
+1,7,0.300000,β36,sliding_friction * scale,0.249077,retained
+1,7,0.300000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β42,x_m * scale,0.079511,retained
+1,7,0.300000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β47,y_m * mass_kg,0.312348,retained
+1,7,0.300000,β48,y_m * opening_m,-0.254487,retained
+1,7,0.300000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β52,yaw_rad * close_trigger_m,-0.037271,retained
+1,7,0.300000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β55,yaw_rad * mass_kg,-0.037857,retained
+1,7,0.300000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β58,yaw_rad * sliding_friction,0.032172,retained
+1,7,0.300000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,7,0.300000,β60,yaw_rad * y_m,0.112154,retained
+1,8,1.000000,Intercept,Intercept,-0.833450,not_applicable
+1,8,1.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β2,target=bowl,0.080390,retained
+1,8,1.000000,β3,target=glass,0.031025,retained
+1,8,1.000000,β4,target=pen,-0.413403,retained
+1,8,1.000000,β5,target=spoon,-0.761380,retained
+1,8,1.000000,β6,close_trigger_m,0.084739,retained
+1,8,1.000000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β9,mass_kg,-2.062900,retained
+1,8,1.000000,β10,opening_m,-1.986014,retained
+1,8,1.000000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β12,sliding_friction,-0.928198,retained
+1,8,1.000000,β13,x_m,0.077591,retained
+1,8,1.000000,β14,y_m,1.024752,retained
+1,8,1.000000,β15,yaw_rad,0.129702,retained
+1,8,1.000000,β16,closing_force_n * close_trigger_m,-0.538903,retained
+1,8,1.000000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β18,descent_speed_m_s * closing_force_n,0.295762,retained
+1,8,1.000000,β19,mass_kg * close_trigger_m,0.415491,retained
+1,8,1.000000,β20,mass_kg * closing_force_n,0.842034,retained
+1,8,1.000000,β21,mass_kg * descent_speed_m_s,-0.114463,retained
+1,8,1.000000,β22,opening_m * close_trigger_m,0.358903,retained
+1,8,1.000000,β23,opening_m * closing_force_n,0.013126,retained
+1,8,1.000000,β24,opening_m * descent_speed_m_s,-0.293490,retained
+1,8,1.000000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β26,scale * close_trigger_m,-0.317847,retained
+1,8,1.000000,β27,scale * closing_force_n,0.106721,retained
+1,8,1.000000,β28,scale * descent_speed_m_s,0.140646,retained
+1,8,1.000000,β29,scale * mass_kg,-2.203968,retained
+1,8,1.000000,β30,scale * opening_m,0.484077,retained
+1,8,1.000000,β31,sliding_friction * close_trigger_m,-0.665620,retained
+1,8,1.000000,β32,sliding_friction * closing_force_n,-0.315760,retained
+1,8,1.000000,β33,sliding_friction * descent_speed_m_s,0.023661,retained
+1,8,1.000000,β34,sliding_friction * mass_kg,2.173535,retained
+1,8,1.000000,β35,sliding_friction * opening_m,1.070766,retained
+1,8,1.000000,β36,sliding_friction * scale,0.939746,retained
+1,8,1.000000,β37,x_m * close_trigger_m,0.200724,retained
+1,8,1.000000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β42,x_m * scale,-0.134155,retained
+1,8,1.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β47,y_m * mass_kg,0.354954,retained
+1,8,1.000000,β48,y_m * opening_m,-1.842398,retained
+1,8,1.000000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β50,y_m * sliding_friction,-0.008636,retained
+1,8,1.000000,β51,y_m * x_m,-0.121836,retained
+1,8,1.000000,β52,yaw_rad * close_trigger_m,-0.058664,retained
+1,8,1.000000,β53,yaw_rad * closing_force_n,0.023374,retained
+1,8,1.000000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β55,yaw_rad * mass_kg,-0.065678,retained
+1,8,1.000000,β56,yaw_rad * opening_m,-0.002618,retained
+1,8,1.000000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β58,yaw_rad * sliding_friction,0.173386,retained
+1,8,1.000000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,8,1.000000,β60,yaw_rad * y_m,0.369812,retained
+1,9,3.000000,Intercept,Intercept,-0.861271,not_applicable
+1,9,3.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β2,target=bowl,0.096351,retained
+1,9,3.000000,β3,target=glass,0.000054,retained
+1,9,3.000000,β4,target=pen,-0.428684,retained
+1,9,3.000000,β5,target=spoon,-0.778855,retained
+1,9,3.000000,β6,close_trigger_m,0.391274,retained
+1,9,3.000000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β9,mass_kg,-1.712420,retained
+1,9,3.000000,β10,opening_m,-2.982377,retained
+1,9,3.000000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β12,sliding_friction,-2.440858,retained
+1,9,3.000000,β13,x_m,-0.999464,retained
+1,9,3.000000,β14,y_m,7.523533,retained
+1,9,3.000000,β15,yaw_rad,0.450089,retained
+1,9,3.000000,β16,closing_force_n * close_trigger_m,-0.599565,retained
+1,9,3.000000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β18,descent_speed_m_s * closing_force_n,0.370443,retained
+1,9,3.000000,β19,mass_kg * close_trigger_m,0.445703,retained
+1,9,3.000000,β20,mass_kg * closing_force_n,0.907286,retained
+1,9,3.000000,β21,mass_kg * descent_speed_m_s,-0.170392,retained
+1,9,3.000000,β22,opening_m * close_trigger_m,0.466953,retained
+1,9,3.000000,β23,opening_m * closing_force_n,0.116312,retained
+1,9,3.000000,β24,opening_m * descent_speed_m_s,-0.375021,retained
+1,9,3.000000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β26,scale * close_trigger_m,-0.650810,retained
+1,9,3.000000,β27,scale * closing_force_n,0.287893,retained
+1,9,3.000000,β28,scale * descent_speed_m_s,0.315011,retained
+1,9,3.000000,β29,scale * mass_kg,-2.457071,retained
+1,9,3.000000,β30,scale * opening_m,1.011858,retained
+1,9,3.000000,β31,sliding_friction * close_trigger_m,-0.721770,retained
+1,9,3.000000,β32,sliding_friction * closing_force_n,-0.305402,retained
+1,9,3.000000,β33,sliding_friction * descent_speed_m_s,0.075308,retained
+1,9,3.000000,β34,sliding_friction * mass_kg,2.350376,retained
+1,9,3.000000,β35,sliding_friction * opening_m,1.198786,retained
+1,9,3.000000,β36,sliding_friction * scale,1.903342,retained
+1,9,3.000000,β37,x_m * close_trigger_m,0.168282,retained
+1,9,3.000000,β38,x_m * closing_force_n,-0.388118,retained
+1,9,3.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β42,x_m * scale,-0.914410,retained
+1,9,3.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β45,y_m * closing_force_n,-0.084704,retained
+1,9,3.000000,β46,y_m * descent_speed_m_s,0.151640,retained
+1,9,3.000000,β47,y_m * mass_kg,0.721880,retained
+1,9,3.000000,β48,y_m * opening_m,-2.454769,retained
+1,9,3.000000,β49,y_m * scale,-0.214552,retained
+1,9,3.000000,β50,y_m * sliding_friction,-0.511824,retained
+1,9,3.000000,β51,y_m * x_m,-6.012081,retained
+1,9,3.000000,β52,yaw_rad * close_trigger_m,-0.053568,retained
+1,9,3.000000,β53,yaw_rad * closing_force_n,0.046514,retained
+1,9,3.000000,β54,yaw_rad * descent_speed_m_s,-0.023481,retained
+1,9,3.000000,β55,yaw_rad * mass_kg,-0.027319,retained
+1,9,3.000000,β56,yaw_rad * opening_m,-0.180073,retained
+1,9,3.000000,β57,yaw_rad * scale,-0.002227,retained
+1,9,3.000000,β58,yaw_rad * sliding_friction,0.222755,retained
+1,9,3.000000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+1,9,3.000000,β60,yaw_rad * y_m,0.600041,retained
+1,10,10.000000,Intercept,Intercept,-0.878680,not_applicable
+1,10,10.000000,β1,target=bottle,0.026805,retained
+1,10,10.000000,β2,target=bowl,0.125950,retained
+1,10,10.000000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,10,10.000000,β4,target=pen,-0.408315,retained
+1,10,10.000000,β5,target=spoon,-0.759214,retained
+1,10,10.000000,β6,close_trigger_m,0.339653,retained
+1,10,10.000000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+1,10,10.000000,β8,descent_speed_m_s,0.042150,retained
+1,10,10.000000,β9,mass_kg,-4.120779,retained
+1,10,10.000000,β10,opening_m,-5.786255,retained
+1,10,10.000000,β11,scale,1.837589,retained
+1,10,10.000000,β12,sliding_friction,-3.092590,retained
+1,10,10.000000,β13,x_m,-1.759047,retained
+1,10,10.000000,β14,y_m,11.689861,retained
+1,10,10.000000,β15,yaw_rad,1.075379,retained
+1,10,10.000000,β16,closing_force_n * close_trigger_m,-0.633962,retained
+1,10,10.000000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,10,10.000000,β18,descent_speed_m_s * closing_force_n,0.430717,retained
+1,10,10.000000,β19,mass_kg * close_trigger_m,0.454390,retained
+1,10,10.000000,β20,mass_kg * closing_force_n,0.920069,retained
+1,10,10.000000,β21,mass_kg * descent_speed_m_s,-0.193228,retained
+1,10,10.000000,β22,opening_m * close_trigger_m,0.555137,retained
+1,10,10.000000,β23,opening_m * closing_force_n,0.148965,retained
+1,10,10.000000,β24,opening_m * descent_speed_m_s,-0.418944,retained
+1,10,10.000000,β25,opening_m * mass_kg,0.016119,retained
+1,10,10.000000,β26,scale * close_trigger_m,-0.755464,retained
+1,10,10.000000,β27,scale * closing_force_n,0.346797,retained
+1,10,10.000000,β28,scale * descent_speed_m_s,0.353115,retained
+1,10,10.000000,β29,scale * mass_kg,-2.832560,retained
+1,10,10.000000,β30,scale * opening_m,1.165737,retained
+1,10,10.000000,β31,sliding_friction * close_trigger_m,-0.741966,retained
+1,10,10.000000,β32,sliding_friction * closing_force_n,-0.299730,retained
+1,10,10.000000,β33,sliding_friction * descent_speed_m_s,0.081063,retained
+1,10,10.000000,β34,sliding_friction * mass_kg,2.442153,retained
+1,10,10.000000,β35,sliding_friction * opening_m,1.278722,retained
+1,10,10.000000,β36,sliding_friction * scale,2.467607,retained
+1,10,10.000000,β37,x_m * close_trigger_m,0.257172,retained
+1,10,10.000000,β38,x_m * closing_force_n,-0.649298,retained
+1,10,10.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+1,10,10.000000,β40,x_m * mass_kg,2.636271,retained
+1,10,10.000000,β41,x_m * opening_m,2.329510,retained
+1,10,10.000000,β42,x_m * scale,-3.136312,retained
+1,10,10.000000,β43,x_m * sliding_friction,0.012641,retained
+1,10,10.000000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,10,10.000000,β45,y_m * closing_force_n,-0.243602,retained
+1,10,10.000000,β46,y_m * descent_speed_m_s,0.227636,retained
+1,10,10.000000,β47,y_m * mass_kg,0.702765,retained
+1,10,10.000000,β48,y_m * opening_m,-2.851665,retained
+1,10,10.000000,β49,y_m * scale,-0.385313,retained
+1,10,10.000000,β50,y_m * sliding_friction,-0.556888,retained
+1,10,10.000000,β51,y_m * x_m,-9.757944,retained
+1,10,10.000000,β52,yaw_rad * close_trigger_m,-0.044765,retained
+1,10,10.000000,β53,yaw_rad * closing_force_n,0.046476,retained
+1,10,10.000000,β54,yaw_rad * descent_speed_m_s,-0.024946,retained
+1,10,10.000000,β55,yaw_rad * mass_kg,0.002485,retained
+1,10,10.000000,β56,yaw_rad * opening_m,-0.232253,retained
+1,10,10.000000,β57,yaw_rad * scale,-0.213975,retained
+1,10,10.000000,β58,yaw_rad * sliding_friction,0.272995,retained
+1,10,10.000000,β59,yaw_rad * x_m,-0.370477,retained
+1,10,10.000000,β60,yaw_rad * y_m,0.663049,retained
+1,11,30.000000,Intercept,Intercept,-0.887291,not_applicable
+1,11,30.000000,β1,target=bottle,0.036780,retained
+1,11,30.000000,β2,target=bowl,0.136317,retained
+1,11,30.000000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+1,11,30.000000,β4,target=pen,-0.399211,retained
+1,11,30.000000,β5,target=spoon,-0.748526,retained
+1,11,30.000000,β6,close_trigger_m,0.351827,retained
+1,11,30.000000,β7,closing_force_n,0.002437,retained
+1,11,30.000000,β8,descent_speed_m_s,0.695643,retained
+1,11,30.000000,β9,mass_kg,-4.989842,retained
+1,11,30.000000,β10,opening_m,-6.751950,retained
+1,11,30.000000,β11,scale,2.845312,retained
+1,11,30.000000,β12,sliding_friction,-3.801816,retained
+1,11,30.000000,β13,x_m,-1.981433,retained
+1,11,30.000000,β14,y_m,13.256073,retained
+1,11,30.000000,β15,yaw_rad,1.742279,retained
+1,11,30.000000,β16,closing_force_n * close_trigger_m,-0.646037,retained
+1,11,30.000000,β17,descent_speed_m_s * close_trigger_m,0.002875,retained
+1,11,30.000000,β18,descent_speed_m_s * closing_force_n,0.450858,retained
+1,11,30.000000,β19,mass_kg * close_trigger_m,0.456460,retained
+1,11,30.000000,β20,mass_kg * closing_force_n,0.925548,retained
+1,11,30.000000,β21,mass_kg * descent_speed_m_s,-0.199430,retained
+1,11,30.000000,β22,opening_m * close_trigger_m,0.589016,retained
+1,11,30.000000,β23,opening_m * closing_force_n,0.154241,retained
+1,11,30.000000,β24,opening_m * descent_speed_m_s,-0.437722,retained
+1,11,30.000000,β25,opening_m * mass_kg,0.039058,retained
+1,11,30.000000,β26,scale * close_trigger_m,-0.774405,retained
+1,11,30.000000,β27,scale * closing_force_n,0.368681,retained
+1,11,30.000000,β28,scale * descent_speed_m_s,0.362354,retained
+1,11,30.000000,β29,scale * mass_kg,-2.958554,retained
+1,11,30.000000,β30,scale * opening_m,1.202623,retained
+1,11,30.000000,β31,sliding_friction * close_trigger_m,-0.748378,retained
+1,11,30.000000,β32,sliding_friction * closing_force_n,-0.297935,retained
+1,11,30.000000,β33,sliding_friction * descent_speed_m_s,0.077948,retained
+1,11,30.000000,β34,sliding_friction * mass_kg,2.477871,retained
+1,11,30.000000,β35,sliding_friction * opening_m,1.297044,retained
+1,11,30.000000,β36,sliding_friction * scale,2.676676,retained
+1,11,30.000000,β37,x_m * close_trigger_m,0.236385,retained
+1,11,30.000000,β38,x_m * closing_force_n,-0.726524,retained
+1,11,30.000000,β39,x_m * descent_speed_m_s,-0.603540,retained
+1,11,30.000000,β40,x_m * mass_kg,3.543036,retained
+1,11,30.000000,β41,x_m * opening_m,3.156851,retained
+1,11,30.000000,β42,x_m * scale,-4.277609,retained
+1,11,30.000000,β43,x_m * sliding_friction,0.524462,retained
+1,11,30.000000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+1,11,30.000000,β45,y_m * closing_force_n,-0.287981,retained
+1,11,30.000000,β46,y_m * descent_speed_m_s,0.282297,retained
+1,11,30.000000,β47,y_m * mass_kg,0.678448,retained
+1,11,30.000000,β48,y_m * opening_m,-2.978970,retained
+1,11,30.000000,β49,y_m * scale,-0.435537,retained
+1,11,30.000000,β50,y_m * sliding_friction,-0.548865,retained
+1,11,30.000000,β51,y_m * x_m,-11.204247,retained
+1,11,30.000000,β52,yaw_rad * close_trigger_m,-0.040586,retained
+1,11,30.000000,β53,yaw_rad * closing_force_n,0.047479,retained
+1,11,30.000000,β54,yaw_rad * descent_speed_m_s,-0.021588,retained
+1,11,30.000000,β55,yaw_rad * mass_kg,0.016521,retained
+1,11,30.000000,β56,yaw_rad * opening_m,-0.252018,retained
+1,11,30.000000,β57,yaw_rad * scale,-0.290687,retained
+1,11,30.000000,β58,yaw_rad * sliding_friction,0.289241,retained
+1,11,30.000000,β59,yaw_rad * x_m,-0.935693,retained
+1,11,30.000000,β60,yaw_rad * y_m,0.695623,retained
+2,0,0.000100,Intercept,Intercept,-0.284004,not_applicable
+2,0,0.000100,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,0,0.000100,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,Intercept,Intercept,-0.284019,not_applicable
+2,1,0.000300,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,1,0.000300,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,Intercept,Intercept,-0.285638,not_applicable
+2,2,0.001000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β35,sliding_friction * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,2,0.001000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,Intercept,Intercept,-0.263576,not_applicable
+2,3,0.003000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β26,scale * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β29,scale * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β35,sliding_friction * opening_m,0.064945,retained
+2,3,0.003000,β36,sliding_friction * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,3,0.003000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,Intercept,Intercept,-0.291407,not_applicable
+2,4,0.010000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β3,target=glass,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β5,target=spoon,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β6,close_trigger_m,-0.119392,retained
+2,4,0.010000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β16,closing_force_n * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β26,scale * close_trigger_m,-0.001281,retained
+2,4,0.010000,β27,scale * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β29,scale * mass_kg,-0.316045,retained
+2,4,0.010000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β31,sliding_friction * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β32,sliding_friction * closing_force_n,0.251839,retained
+2,4,0.010000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β34,sliding_friction * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β35,sliding_friction * opening_m,0.408390,retained
+2,4,0.010000,β36,sliding_friction * scale,0.092155,retained
+2,4,0.010000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,4,0.010000,β60,yaw_rad * y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,Intercept,Intercept,-0.330534,not_applicable
+2,5,0.030000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β2,target=bowl,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β3,target=glass,0.036536,retained
+2,5,0.030000,β4,target=pen,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β5,target=spoon,-0.225314,retained
+2,5,0.030000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β9,mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β13,x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β14,y_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β16,closing_force_n * close_trigger_m,-0.107402,retained
+2,5,0.030000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β18,descent_speed_m_s * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β19,mass_kg * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β20,mass_kg * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β21,mass_kg * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β26,scale * close_trigger_m,-0.155802,retained
+2,5,0.030000,β27,scale * closing_force_n,0.090799,retained
+2,5,0.030000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β29,scale * mass_kg,-0.721202,retained
+2,5,0.030000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β31,sliding_friction * close_trigger_m,-0.091332,retained
+2,5,0.030000,β32,sliding_friction * closing_force_n,0.259860,retained
+2,5,0.030000,β33,sliding_friction * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β34,sliding_friction * mass_kg,0.032349,retained
+2,5,0.030000,β35,sliding_friction * opening_m,0.493257,retained
+2,5,0.030000,β36,sliding_friction * scale,0.327003,retained
+2,5,0.030000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β44,y_m * close_trigger_m,0.053950,retained
+2,5,0.030000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β55,yaw_rad * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,5,0.030000,β60,yaw_rad * y_m,0.042028,retained
+2,6,0.100000,Intercept,Intercept,-0.491602,not_applicable
+2,6,0.100000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β2,target=bowl,0.094924,retained
+2,6,0.100000,β3,target=glass,0.125146,retained
+2,6,0.100000,β4,target=pen,-0.255768,retained
+2,6,0.100000,β5,target=spoon,-0.483432,retained
+2,6,0.100000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β9,mass_kg,-0.130423,retained
+2,6,0.100000,β10,opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β13,x_m,0.014103,retained
+2,6,0.100000,β14,y_m,0.029925,retained
+2,6,0.100000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β16,closing_force_n * close_trigger_m,-0.299535,retained
+2,6,0.100000,β17,descent_speed_m_s * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β18,descent_speed_m_s * closing_force_n,0.016508,retained
+2,6,0.100000,β19,mass_kg * close_trigger_m,0.048784,retained
+2,6,0.100000,β20,mass_kg * closing_force_n,0.202137,retained
+2,6,0.100000,β21,mass_kg * descent_speed_m_s,-0.047469,retained
+2,6,0.100000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β26,scale * close_trigger_m,-0.080726,retained
+2,6,0.100000,β27,scale * closing_force_n,0.269361,retained
+2,6,0.100000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β29,scale * mass_kg,-2.079885,retained
+2,6,0.100000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β31,sliding_friction * close_trigger_m,-0.208689,retained
+2,6,0.100000,β32,sliding_friction * closing_force_n,0.045236,retained
+2,6,0.100000,β33,sliding_friction * descent_speed_m_s,0.038428,retained
+2,6,0.100000,β34,sliding_friction * mass_kg,0.902775,retained
+2,6,0.100000,β35,sliding_friction * opening_m,0.627197,retained
+2,6,0.100000,β36,sliding_friction * scale,0.209228,retained
+2,6,0.100000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β42,x_m * scale,0.202147,retained
+2,6,0.100000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β52,yaw_rad * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β53,yaw_rad * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β54,yaw_rad * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β55,yaw_rad * mass_kg,0.003817,retained
+2,6,0.100000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,6,0.100000,β60,yaw_rad * y_m,0.153611,retained
+2,7,0.300000,Intercept,Intercept,-0.640800,not_applicable
+2,7,0.300000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β2,target=bowl,0.152897,retained
+2,7,0.300000,β3,target=glass,0.155563,retained
+2,7,0.300000,β4,target=pen,-0.389674,retained
+2,7,0.300000,β5,target=spoon,-0.614330,retained
+2,7,0.300000,β6,close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β9,mass_kg,-1.134689,retained
+2,7,0.300000,β10,opening_m,-0.017124,retained
+2,7,0.300000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β12,sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β13,x_m,0.028131,retained
+2,7,0.300000,β14,y_m,0.085363,retained
+2,7,0.300000,β15,yaw_rad,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β16,closing_force_n * close_trigger_m,-0.386418,retained
+2,7,0.300000,β17,descent_speed_m_s * close_trigger_m,0.148065,retained
+2,7,0.300000,β18,descent_speed_m_s * closing_force_n,0.013003,retained
+2,7,0.300000,β19,mass_kg * close_trigger_m,0.226650,retained
+2,7,0.300000,β20,mass_kg * closing_force_n,0.886583,retained
+2,7,0.300000,β21,mass_kg * descent_speed_m_s,-0.201992,retained
+2,7,0.300000,β22,opening_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β23,opening_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β25,opening_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β26,scale * close_trigger_m,-0.133117,retained
+2,7,0.300000,β27,scale * closing_force_n,0.173718,retained
+2,7,0.300000,β28,scale * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β29,scale * mass_kg,-2.482992,retained
+2,7,0.300000,β30,scale * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β31,sliding_friction * close_trigger_m,-0.350908,retained
+2,7,0.300000,β32,sliding_friction * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β33,sliding_friction * descent_speed_m_s,0.081639,retained
+2,7,0.300000,β34,sliding_friction * mass_kg,1.488353,retained
+2,7,0.300000,β35,sliding_friction * opening_m,0.752896,retained
+2,7,0.300000,β36,sliding_friction * scale,0.048645,retained
+2,7,0.300000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β38,x_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β39,x_m * descent_speed_m_s,0.013156,retained
+2,7,0.300000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β42,x_m * scale,0.371853,retained
+2,7,0.300000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β46,y_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β48,y_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β49,y_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β50,y_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β52,yaw_rad * close_trigger_m,0.025859,retained
+2,7,0.300000,β53,yaw_rad * closing_force_n,0.144207,retained
+2,7,0.300000,β54,yaw_rad * descent_speed_m_s,-0.008595,retained
+2,7,0.300000,β55,yaw_rad * mass_kg,0.103019,retained
+2,7,0.300000,β56,yaw_rad * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β57,yaw_rad * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β58,yaw_rad * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,7,0.300000,β60,yaw_rad * y_m,0.375922,retained
+2,8,1.000000,Intercept,Intercept,-0.753884,not_applicable
+2,8,1.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β2,target=bowl,0.182174,retained
+2,8,1.000000,β3,target=glass,0.169767,retained
+2,8,1.000000,β4,target=pen,-0.510277,retained
+2,8,1.000000,β5,target=spoon,-0.690739,retained
+2,8,1.000000,β6,close_trigger_m,0.401470,retained
+2,8,1.000000,β7,closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β9,mass_kg,-2.362271,retained
+2,8,1.000000,β10,opening_m,-0.792372,retained
+2,8,1.000000,β11,scale,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β12,sliding_friction,-1.325278,retained
+2,8,1.000000,β13,x_m,0.117290,retained
+2,8,1.000000,β14,y_m,0.708067,retained
+2,8,1.000000,β15,yaw_rad,0.006173,retained
+2,8,1.000000,β16,closing_force_n * close_trigger_m,-0.497205,retained
+2,8,1.000000,β17,descent_speed_m_s * close_trigger_m,0.169713,retained
+2,8,1.000000,β18,descent_speed_m_s * closing_force_n,0.031470,retained
+2,8,1.000000,β19,mass_kg * close_trigger_m,0.300529,retained
+2,8,1.000000,β20,mass_kg * closing_force_n,1.292416,retained
+2,8,1.000000,β21,mass_kg * descent_speed_m_s,-0.309871,retained
+2,8,1.000000,β22,opening_m * close_trigger_m,0.153279,retained
+2,8,1.000000,β23,opening_m * closing_force_n,-0.153577,retained
+2,8,1.000000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β25,opening_m * mass_kg,0.730847,retained
+2,8,1.000000,β26,scale * close_trigger_m,-0.552580,retained
+2,8,1.000000,β27,scale * closing_force_n,0.294491,retained
+2,8,1.000000,β28,scale * descent_speed_m_s,-0.088778,retained
+2,8,1.000000,β29,scale * mass_kg,-2.931668,retained
+2,8,1.000000,β30,scale * opening_m,0.262849,retained
+2,8,1.000000,β31,sliding_friction * close_trigger_m,-0.497014,retained
+2,8,1.000000,β32,sliding_friction * closing_force_n,-0.060585,retained
+2,8,1.000000,β33,sliding_friction * descent_speed_m_s,0.154951,retained
+2,8,1.000000,β34,sliding_friction * mass_kg,1.952572,retained
+2,8,1.000000,β35,sliding_friction * opening_m,0.966248,retained
+2,8,1.000000,β36,sliding_friction * scale,0.617227,retained
+2,8,1.000000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β38,x_m * closing_force_n,-0.009192,retained
+2,8,1.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β41,x_m * opening_m,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β42,x_m * scale,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β44,y_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β45,y_m * closing_force_n,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β46,y_m * descent_speed_m_s,-0.081172,retained
+2,8,1.000000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β48,y_m * opening_m,-0.533733,retained
+2,8,1.000000,β49,y_m * scale,-0.204882,retained
+2,8,1.000000,β50,y_m * sliding_friction,-0.567594,retained
+2,8,1.000000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β52,yaw_rad * close_trigger_m,0.032589,retained
+2,8,1.000000,β53,yaw_rad * closing_force_n,0.261760,retained
+2,8,1.000000,β54,yaw_rad * descent_speed_m_s,-0.052136,retained
+2,8,1.000000,β55,yaw_rad * mass_kg,0.108740,retained
+2,8,1.000000,β56,yaw_rad * opening_m,0.252857,retained
+2,8,1.000000,β57,yaw_rad * scale,-0.125999,retained
+2,8,1.000000,β58,yaw_rad * sliding_friction,0.117441,retained
+2,8,1.000000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,8,1.000000,β60,yaw_rad * y_m,0.676796,retained
+2,9,3.000000,Intercept,Intercept,-0.792407,not_applicable
+2,9,3.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β2,target=bowl,0.199155,retained
+2,9,3.000000,β3,target=glass,0.175739,retained
+2,9,3.000000,β4,target=pen,-0.591439,retained
+2,9,3.000000,β5,target=spoon,-0.734304,retained
+2,9,3.000000,β6,close_trigger_m,1.099548,retained
+2,9,3.000000,β7,closing_force_n,-0.014084,retained
+2,9,3.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β9,mass_kg,-2.955036,retained
+2,9,3.000000,β10,opening_m,-1.463340,retained
+2,9,3.000000,β11,scale,-0.136141,retained
+2,9,3.000000,β12,sliding_friction,-2.521532,retained
+2,9,3.000000,β13,x_m,0.222963,retained
+2,9,3.000000,β14,y_m,1.507394,retained
+2,9,3.000000,β15,yaw_rad,0.365628,retained
+2,9,3.000000,β16,closing_force_n * close_trigger_m,-0.572270,retained
+2,9,3.000000,β17,descent_speed_m_s * close_trigger_m,0.147797,retained
+2,9,3.000000,β18,descent_speed_m_s * closing_force_n,0.091099,retained
+2,9,3.000000,β19,mass_kg * close_trigger_m,0.315698,retained
+2,9,3.000000,β20,mass_kg * closing_force_n,1.467209,retained
+2,9,3.000000,β21,mass_kg * descent_speed_m_s,-0.342444,retained
+2,9,3.000000,β22,opening_m * close_trigger_m,0.195894,retained
+2,9,3.000000,β23,opening_m * closing_force_n,-0.152629,retained
+2,9,3.000000,β24,opening_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β25,opening_m * mass_kg,1.038041,retained
+2,9,3.000000,β26,scale * close_trigger_m,-0.908964,retained
+2,9,3.000000,β27,scale * closing_force_n,0.491177,retained
+2,9,3.000000,β28,scale * descent_speed_m_s,-0.324548,retained
+2,9,3.000000,β29,scale * mass_kg,-3.085489,retained
+2,9,3.000000,β30,scale * opening_m,0.503667,retained
+2,9,3.000000,β31,sliding_friction * close_trigger_m,-0.599044,retained
+2,9,3.000000,β32,sliding_friction * closing_force_n,-0.054049,retained
+2,9,3.000000,β33,sliding_friction * descent_speed_m_s,0.207454,retained
+2,9,3.000000,β34,sliding_friction * mass_kg,2.152759,retained
+2,9,3.000000,β35,sliding_friction * opening_m,1.141823,retained
+2,9,3.000000,β36,sliding_friction * scale,1.023242,retained
+2,9,3.000000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β38,x_m * closing_force_n,-0.499445,retained
+2,9,3.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β40,x_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β41,x_m * opening_m,-0.029890,retained
+2,9,3.000000,β42,x_m * scale,-0.331767,retained
+2,9,3.000000,β43,x_m * sliding_friction,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β44,y_m * close_trigger_m,0.250622,retained
+2,9,3.000000,β45,y_m * closing_force_n,-0.276428,retained
+2,9,3.000000,β46,y_m * descent_speed_m_s,-0.253341,retained
+2,9,3.000000,β47,y_m * mass_kg,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β48,y_m * opening_m,-1.029819,retained
+2,9,3.000000,β49,y_m * scale,-0.578168,retained
+2,9,3.000000,β50,y_m * sliding_friction,-1.205278,retained
+2,9,3.000000,β51,y_m * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β52,yaw_rad * close_trigger_m,0.029033,retained
+2,9,3.000000,β53,yaw_rad * closing_force_n,0.294928,retained
+2,9,3.000000,β54,yaw_rad * descent_speed_m_s,-0.090823,retained
+2,9,3.000000,β55,yaw_rad * mass_kg,0.091978,retained
+2,9,3.000000,β56,yaw_rad * opening_m,0.340547,retained
+2,9,3.000000,β57,yaw_rad * scale,-0.327827,retained
+2,9,3.000000,β58,yaw_rad * sliding_friction,0.181762,retained
+2,9,3.000000,β59,yaw_rad * x_m,0.000000,unknown_due_to_6_decimal_rounding
+2,9,3.000000,β60,yaw_rad * y_m,0.959794,retained
+2,10,10.000000,Intercept,Intercept,-0.816774,not_applicable
+2,10,10.000000,β1,target=bottle,0.000000,unknown_due_to_6_decimal_rounding
+2,10,10.000000,β2,target=bowl,0.212979,retained
+2,10,10.000000,β3,target=glass,0.179499,retained
+2,10,10.000000,β4,target=pen,-0.624200,retained
+2,10,10.000000,β5,target=spoon,-0.753609,retained
+2,10,10.000000,β6,close_trigger_m,1.410231,retained
+2,10,10.000000,β7,closing_force_n,-0.028337,retained
+2,10,10.000000,β8,descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,10,10.000000,β9,mass_kg,-3.915687,retained
+2,10,10.000000,β10,opening_m,-1.795856,retained
+2,10,10.000000,β11,scale,-0.052048,retained
+2,10,10.000000,β12,sliding_friction,-3.575686,retained
+2,10,10.000000,β13,x_m,-0.063821,retained
+2,10,10.000000,β14,y_m,3.692872,retained
+2,10,10.000000,β15,yaw_rad,2.327950,retained
+2,10,10.000000,β16,closing_force_n * close_trigger_m,-0.591333,retained
+2,10,10.000000,β17,descent_speed_m_s * close_trigger_m,0.142899,retained
+2,10,10.000000,β18,descent_speed_m_s * closing_force_n,0.109784,retained
+2,10,10.000000,β19,mass_kg * close_trigger_m,0.309963,retained
+2,10,10.000000,β20,mass_kg * closing_force_n,1.544647,retained
+2,10,10.000000,β21,mass_kg * descent_speed_m_s,-0.357497,retained
+2,10,10.000000,β22,opening_m * close_trigger_m,0.221209,retained
+2,10,10.000000,β23,opening_m * closing_force_n,-0.141602,retained
+2,10,10.000000,β24,opening_m * descent_speed_m_s,-0.034978,retained
+2,10,10.000000,β25,opening_m * mass_kg,1.150669,retained
+2,10,10.000000,β26,scale * close_trigger_m,-1.022327,retained
+2,10,10.000000,β27,scale * closing_force_n,0.631876,retained
+2,10,10.000000,β28,scale * descent_speed_m_s,-0.389036,retained
+2,10,10.000000,β29,scale * mass_kg,-3.241914,retained
+2,10,10.000000,β30,scale * opening_m,0.710139,retained
+2,10,10.000000,β31,sliding_friction * close_trigger_m,-0.638072,retained
+2,10,10.000000,β32,sliding_friction * closing_force_n,-0.042956,retained
+2,10,10.000000,β33,sliding_friction * descent_speed_m_s,0.217784,retained
+2,10,10.000000,β34,sliding_friction * mass_kg,2.281181,retained
+2,10,10.000000,β35,sliding_friction * opening_m,1.232823,retained
+2,10,10.000000,β36,sliding_friction * scale,1.339656,retained
+2,10,10.000000,β37,x_m * close_trigger_m,0.000000,unknown_due_to_6_decimal_rounding
+2,10,10.000000,β38,x_m * closing_force_n,-0.742663,retained
+2,10,10.000000,β39,x_m * descent_speed_m_s,0.000000,unknown_due_to_6_decimal_rounding
+2,10,10.000000,β40,x_m * mass_kg,0.772071,retained
+2,10,10.000000,β41,x_m * opening_m,-0.038012,retained
+2,10,10.000000,β42,x_m * scale,-0.852760,retained
+2,10,10.000000,β43,x_m * sliding_friction,0.380136,retained
+2,10,10.000000,β44,y_m * close_trigger_m,0.434201,retained
+2,10,10.000000,β45,y_m * closing_force_n,-0.375808,retained
+2,10,10.000000,β46,y_m * descent_speed_m_s,-0.337145,retained
+2,10,10.000000,β47,y_m * mass_kg,0.001206,retained
+2,10,10.000000,β48,y_m * opening_m,-1.199653,retained
+2,10,10.000000,β49,y_m * scale,-0.884830,retained
+2,10,10.000000,β50,y_m * sliding_friction,-1.466906,retained
+2,10,10.000000,β51,y_m * x_m,-1.815523,retained
+2,10,10.000000,β52,yaw_rad * close_trigger_m,0.029290,retained
+2,10,10.000000,β53,yaw_rad * closing_force_n,0.310559,retained
+2,10,10.000000,β54,yaw_rad * descent_speed_m_s,-0.104509,retained
+2,10,10.000000,β55,yaw_rad * mass_kg,0.091317,retained
+2,10,10.000000,β56,yaw_rad * opening_m,0.388335,retained
+2,10,10.000000,β57,yaw_rad * scale,-0.421599,retained
+2,10,10.000000,β58,yaw_rad * sliding_friction,0.232310,retained
+2,10,10.000000,β59,yaw_rad * x_m,-1.788717,retained
+2,10,10.000000,β60,yaw_rad * y_m,1.126185,retained
+2,11,30.000000,Intercept,Intercept,-0.827733,not_applicable
+2,11,30.000000,β1,target=bottle,0.027924,retained
+2,11,30.000000,β2,target=bowl,0.246598,retained
+2,11,30.000000,β3,target=glass,0.211297,retained
+2,11,30.000000,β4,target=pen,-0.605637,retained
+2,11,30.000000,β5,target=spoon,-0.735771,retained
+2,11,30.000000,β6,close_trigger_m,2.022440,retained
+2,11,30.000000,β7,closing_force_n,-0.038662,retained
+2,11,30.000000,β8,descent_speed_m_s,-0.441720,retained
+2,11,30.000000,β9,mass_kg,-4.813254,retained
+2,11,30.000000,β10,opening_m,-1.907108,retained
+2,11,30.000000,β11,scale,-0.026722,retained
+2,11,30.000000,β12,sliding_friction,-4.598883,retained
+2,11,30.000000,β13,x_m,-0.296740,retained
+2,11,30.000000,β14,y_m,4.773129,retained
+2,11,30.000000,β15,yaw_rad,3.348497,retained
+2,11,30.000000,β16,closing_force_n * close_trigger_m,-0.589352,retained
+2,11,30.000000,β17,descent_speed_m_s * close_trigger_m,0.144162,retained
+2,11,30.000000,β18,descent_speed_m_s * closing_force_n,0.109384,retained
+2,11,30.000000,β19,mass_kg * close_trigger_m,0.311031,retained
+2,11,30.000000,β20,mass_kg * closing_force_n,1.580902,retained
+2,11,30.000000,β21,mass_kg * descent_speed_m_s,-0.370942,retained
+2,11,30.000000,β22,opening_m * close_trigger_m,0.232301,retained
+2,11,30.000000,β23,opening_m * closing_force_n,-0.141077,retained
+2,11,30.000000,β24,opening_m * descent_speed_m_s,-0.044394,retained
+2,11,30.000000,β25,opening_m * mass_kg,1.182525,retained
+2,11,30.000000,β26,scale * close_trigger_m,-1.045321,retained
+2,11,30.000000,β27,scale * closing_force_n,0.685165,retained
+2,11,30.000000,β28,scale * descent_speed_m_s,-0.396208,retained
+2,11,30.000000,β29,scale * mass_kg,-3.352827,retained
+2,11,30.000000,β30,scale * opening_m,0.778335,retained
+2,11,30.000000,β31,sliding_friction * close_trigger_m,-0.642396,retained
+2,11,30.000000,β32,sliding_friction * closing_force_n,-0.044847,retained
+2,11,30.000000,β33,sliding_friction * descent_speed_m_s,0.218321,retained
+2,11,30.000000,β34,sliding_friction * mass_kg,2.325774,retained
+2,11,30.000000,β35,sliding_friction * opening_m,1.264154,retained
+2,11,30.000000,β36,sliding_friction * scale,1.453601,retained
+2,11,30.000000,β37,x_m * close_trigger_m,-0.549353,retained
+2,11,30.000000,β38,x_m * closing_force_n,-0.792778,retained
+2,11,30.000000,β39,x_m * descent_speed_m_s,0.427263,retained
+2,11,30.000000,β40,x_m * mass_kg,1.674526,retained
+2,11,30.000000,β41,x_m * opening_m,-0.022046,retained
+2,11,30.000000,β42,x_m * scale,-1.042115,retained
+2,11,30.000000,β43,x_m * sliding_friction,1.170675,retained
+2,11,30.000000,β44,y_m * close_trigger_m,0.492106,retained
+2,11,30.000000,β45,y_m * closing_force_n,-0.383698,retained
+2,11,30.000000,β46,y_m * descent_speed_m_s,-0.373732,retained
+2,11,30.000000,β47,y_m * mass_kg,0.016349,retained
+2,11,30.000000,β48,y_m * opening_m,-1.235625,retained
+2,11,30.000000,β49,y_m * scale,-1.001474,retained
+2,11,30.000000,β50,y_m * sliding_friction,-1.559341,retained
+2,11,30.000000,β51,y_m * x_m,-2.782199,retained
+2,11,30.000000,β52,yaw_rad * close_trigger_m,0.030362,retained
+2,11,30.000000,β53,yaw_rad * closing_force_n,0.312945,retained
+2,11,30.000000,β54,yaw_rad * descent_speed_m_s,-0.110442,retained
+2,11,30.000000,β55,yaw_rad * mass_kg,0.091969,retained
+2,11,30.000000,β56,yaw_rad * opening_m,0.398912,retained
+2,11,30.000000,β57,yaw_rad * scale,-0.463618,retained
+2,11,30.000000,β58,yaw_rad * sliding_friction,0.247793,retained
+2,11,30.000000,β59,yaw_rad * x_m,-2.710441,retained
+2,11,30.000000,β60,yaw_rad * y_m,1.198412,retained

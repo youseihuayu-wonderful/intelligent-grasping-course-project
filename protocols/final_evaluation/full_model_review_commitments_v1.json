@@ -1,0 +1,24 @@
+{
+  "development_review_sha256": "e500d365c1ee1f1ea0f80fa843b61fdef5052f282a3c374374575a3d8a745410",
+  "final_inputs_opened": false,
+  "final_plan_sha256": "8862c4d40fbfa71d5bcf7e22ef84c574d29a53232783357cf5419ec404b8919c",
+  "independent_final_review_sha256": "f8ece260da6ebaae8ddc7f3d3a8474562e1d7901944a08e38e6ceeb17bf8de6a",
+  "model_ids": [
+    "logistic",
+    "lasso_logistic",
+    "random_forest",
+    "rule_proxy",
+    "l1_logistic_main",
+    "l1_logistic_interactions",
+    "xgboost_baseline",
+    "xgboost",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned"
+  ],
+  "new_fits": 0,
+  "original_policy_sha256": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+  "reviewed_by": "Maintainer source and artifact review requested by Shihua Yu",
+  "roster_amendment_sha256": "3806f2fce1ca2b90ef35847c7a0161b29dedb96363839594882ebe1b81363b8a",
+  "status": "reviewed_runtime_and_submission_preflight_passed_not_final_results",
+  "validation_submission_directory": "/Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/checks/freeze_attempt_02.validation-submissions"
+}

@@ -1,0 +1,12 @@
+# Maintainer handoff-repair method environment: CPython 3.12.12.
+# Keep separate from root uv.lock and the XGBoost method environment.
+# No plotting is performed; Matplotlib is intentionally not a dependency.
+# uv venv --python 3.12.12 .venv-l1-handoff
+# uv pip sync --python .venv-l1-handoff/bin/python MM_requirements.txt
+numpy==2.5.0
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+narwhals==2.29.0
+cloudpickle==3.1.3

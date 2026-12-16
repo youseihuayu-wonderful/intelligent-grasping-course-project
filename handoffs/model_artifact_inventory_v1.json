@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "status": "inventory_for_review_not_approved_registry",
+  "path_bases": {
+    "artifact_path": "external model_cache root",
+    "source_files": "external model_cache root",
+    "import_paths": "external model_cache root",
+    "validation_submission": "integration root",
+    "producer_evidence": "external model_cache root",
+    "history_evidence": "external model_cache root",
+    "replay_evidence": "integration root for provenance/ entries; external model_cache root otherwise"
+  },
+  "limitations": [
+    "Hashes bind bytes, not source approval or original producer authorship.",
+    "Matt original CV full precision, timings and producer logs were not supplied.",
+    "Ben original producer environment is unknown; selected artifacts are exact maintainer repair outputs.",
+    "Reference snapshots preserve materialized current-main source files; LASSO's recorded packaging helper bytes are recovered from the RF source inventory with the same recorded hash. Primary training-code manifest hashes are not rewritten.",
+    "Rule proxy accepts raw11 records but uses its original three-input physical feature; classifier dimension is one."
+  ],
+  "models": [
+    {
+      "model_id": "logistic",
+      "output_kind": "probability",
+      "artifact_path": "logistic/model.joblib",
+      "artifact_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "source_files": {
+        "sources/logistic/training/audit_coverage.py": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8",
+        "sources/logistic/training/audit_data_quality.py": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62",
+        "sources/logistic/training/audit_development_pilot.py": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932",
+        "sources/logistic/training/audit_rf_reproduction.py": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874",
+        "sources/logistic/training/audit_trace.py": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16",
+        "sources/logistic/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/logistic/training/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+        "sources/logistic/training/data_quickstart.py": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a",
+        "sources/logistic/training/design_independent_test.py": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327",
+        "sources/logistic/training/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "sources/logistic/training/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+        "sources/logistic/training/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+        "sources/logistic/training/freeze_dataset.py": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231",
+        "sources/logistic/training/lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+        "sources/logistic/training/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sources/logistic/training/models/rule_proxy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sources/logistic/training/models/rule_proxy/disagreements.py": "4a3c711a031434528ab6455cfdb138649f5fcb98e3ebfd574b93df683cbe6a3d",
+        "sources/logistic/training/models/rule_proxy/features.py": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4",
+        "sources/logistic/training/models/rule_proxy/train.py": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a",
+        "sources/logistic/training/package_data.py": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467",
+        "sources/logistic/training/pilot_evidence_audit.py": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce",
+        "sources/logistic/training/pilot_physics.py": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a",
+        "sources/logistic/training/rf_audit_cv.py": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908",
+        "sources/logistic/training/rf_audit_replay.py": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571",
+        "sources/logistic/training/run_development_pilot.py": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235",
+        "sources/logistic/training/run_sparse_comparison.py": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+        "sources/logistic/training/sparse_features.py": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16",
+        "sources/logistic/training/train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+        "sources/logistic/training/verify_pilot_export.py": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b",
+        "sources/logistic/training/verify_reference_predictions.py": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+      },
+      "environment": {
+        "python": "3.12",
+        "numpy": "2.5.0",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "joblib": "1.6.0"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+      "import_paths": [
+        "sources/logistic/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/logistic.json",
+      "classifier_input_dimensions": 15,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/logistic/training/baseline.py",
+      "inference_helper_imports": [],
+      "requirements_snapshots": {
+        "sources/logistic/training/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+        "sources/logistic/training/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+      },
+      "producer_evidence": "logistic/evidence/report.json",
+      "history_evidence": "logistic/evidence",
+      "replay_evidence": "logistic/evidence/report.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "lasso_logistic",
+      "output_kind": "probability",
+      "artifact_path": "lasso_logistic/model.joblib",
+      "artifact_sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a",
+      "source_files": {
+        "sources/lasso_logistic/training/audit_coverage.py": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8",
+        "sources/lasso_logistic/training/audit_data_quality.py": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62",
+        "sources/lasso_logistic/training/audit_development_pilot.py": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932",
+        "sources/lasso_logistic/training/audit_rf_reproduction.py": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874",
+        "sources/lasso_logistic/training/audit_trace.py": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16",
+        "sources/lasso_logistic/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/lasso_logistic/training/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+        "sources/lasso_logistic/training/data_quickstart.py": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a",
+        "sources/lasso_logistic/training/design_independent_test.py": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327",
+        "sources/lasso_logistic/training/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "sources/lasso_logistic/training/evaluation_submission.py": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+        "sources/lasso_logistic/training/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+        "sources/lasso_logistic/training/freeze_dataset.py": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231",
+        "sources/lasso_logistic/training/lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+        "sources/lasso_logistic/training/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sources/lasso_logistic/training/models/rule_proxy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sources/lasso_logistic/training/models/rule_proxy/disagreements.py": "4a3c711a031434528ab6455cfdb138649f5fcb98e3ebfd574b93df683cbe6a3d",
+        "sources/lasso_logistic/training/models/rule_proxy/features.py": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4",
+        "sources/lasso_logistic/training/models/rule_proxy/train.py": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a",
+        "sources/lasso_logistic/training/package_data.py": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467",
+        "sources/lasso_logistic/training/pilot_evidence_audit.py": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce",
+        "sources/lasso_logistic/training/pilot_physics.py": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a",
+        "sources/lasso_logistic/training/rf_audit_cv.py": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908",
+        "sources/lasso_logistic/training/rf_audit_replay.py": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571",
+        "sources/lasso_logistic/training/run_development_pilot.py": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235",
+        "sources/lasso_logistic/training/run_sparse_comparison.py": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+        "sources/lasso_logistic/training/sparse_features.py": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16",
+        "sources/lasso_logistic/training/train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+        "sources/lasso_logistic/training/verify_pilot_export.py": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b",
+        "sources/lasso_logistic/training/verify_reference_predictions.py": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+      },
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+      "import_paths": [
+        "sources/lasso_logistic/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/lasso_logistic.json",
+      "classifier_input_dimensions": 14,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/lasso_logistic/training/train_lasso.py",
+      "inference_helper_imports": [
+        "sources/lasso_logistic/training/lasso_features.py"
+      ],
+      "requirements_snapshots": {
+        "sources/lasso_logistic/training/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+        "sources/lasso_logistic/training/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+      },
+      "producer_evidence": "lasso_logistic/evidence/report.json",
+      "history_evidence": "lasso_logistic/evidence",
+      "replay_evidence": "lasso_logistic/evidence/report.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "rule_proxy",
+      "output_kind": "probability",
+      "artifact_path": "rule_proxy/model.joblib",
+      "artifact_sha256": "dd1fbb6ee25dc0e032021b48605553930accb032fb038ec4e8deac6408a9c370",
+      "source_files": {
+        "sources/rule_proxy/training/audit_coverage.py": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8",
+        "sources/rule_proxy/training/audit_data_quality.py": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62",
+        "sources/rule_proxy/training/audit_development_pilot.py": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932",
+        "sources/rule_proxy/training/audit_rf_reproduction.py": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874",
+        "sources/rule_proxy/training/audit_trace.py": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16",
+        "sources/rule_proxy/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/rule_proxy/training/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+        "sources/rule_proxy/training/data_quickstart.py": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a",
+        "sources/rule_proxy/training/design_independent_test.py": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327",
+        "sources/rule_proxy/training/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "sources/rule_proxy/training/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+        "sources/rule_proxy/training/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+        "sources/rule_proxy/training/freeze_dataset.py": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231",
+        "sources/rule_proxy/training/lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+        "sources/rule_proxy/training/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sources/rule_proxy/training/models/rule_proxy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sources/rule_proxy/training/models/rule_proxy/disagreements.py": "4a3c711a031434528ab6455cfdb138649f5fcb98e3ebfd574b93df683cbe6a3d",
+        "sources/rule_proxy/training/models/rule_proxy/features.py": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4",
+        "sources/rule_proxy/training/models/rule_proxy/train.py": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a",
+        "sources/rule_proxy/training/package_data.py": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467",
+        "sources/rule_proxy/training/pilot_evidence_audit.py": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce",
+        "sources/rule_proxy/training/pilot_physics.py": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a",
+        "sources/rule_proxy/training/rf_audit_cv.py": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908",
+        "sources/rule_proxy/training/rf_audit_replay.py": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571",
+        "sources/rule_proxy/training/run_development_pilot.py": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235",
+        "sources/rule_proxy/training/run_sparse_comparison.py": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+        "sources/rule_proxy/training/sparse_features.py": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16",
+        "sources/rule_proxy/training/train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+        "sources/rule_proxy/training/verify_pilot_export.py": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b",
+        "sources/rule_proxy/training/verify_reference_predictions.py": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+      },
+      "environment": {
+        "python": "3.12",
+        "numpy": "2.5.0",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0"
+      },
+      "original_python_version": "3.12.3",
+      "python_executable": "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+      "import_paths": [
+        "sources/rule_proxy/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/rule_proxy.json",
+      "classifier_input_dimensions": 1,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/rule_proxy/training/models/rule_proxy/train.py",
+      "inference_helper_imports": [
+        "sources/rule_proxy/training/models/__init__.py",
+        "sources/rule_proxy/training/models/rule_proxy/__init__.py",
+        "sources/rule_proxy/training/models/rule_proxy/features.py"
+      ],
+      "requirements_snapshots": {
+        "sources/rule_proxy/training/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+        "sources/rule_proxy/training/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+      },
+      "producer_evidence": "rule_proxy/evidence/report.json",
+      "history_evidence": "rule_proxy/evidence",
+      "replay_evidence": "rule_proxy/evidence/report.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "random_forest",
+      "output_kind": "probability",
+      "artifact_path": "random_forest/model.joblib",
+      "artifact_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "source_files": {
+        "sources/random_forest/training/audit_coverage.py": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8",
+        "sources/random_forest/training/audit_data_quality.py": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62",
+        "sources/random_forest/training/audit_development_pilot.py": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932",
+        "sources/random_forest/training/audit_rf_reproduction.py": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874",
+        "sources/random_forest/training/audit_trace.py": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16",
+        "sources/random_forest/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/random_forest/training/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+        "sources/random_forest/training/data_quickstart.py": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a",
+        "sources/random_forest/training/design_independent_test.py": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327",
+        "sources/random_forest/training/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "sources/random_forest/training/evaluation_submission.py": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+        "sources/random_forest/training/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+        "sources/random_forest/training/freeze_dataset.py": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231",
+        "sources/random_forest/training/lasso_features.py": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9",
+        "sources/random_forest/training/package_data.py": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467",
+        "sources/random_forest/training/pilot_evidence_audit.py": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce",
+        "sources/random_forest/training/pilot_physics.py": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a",
+        "sources/random_forest/training/rf_audit_cv.py": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908",
+        "sources/random_forest/training/rf_audit_replay.py": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571",
+        "sources/random_forest/training/run_development_pilot.py": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235",
+        "sources/random_forest/training/run_sparse_comparison.py": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095",
+        "sources/random_forest/training/sparse_features.py": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16",
+        "sources/random_forest/training/train_lasso.py": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c",
+        "sources/random_forest/training/train_random_forest.py": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+        "sources/random_forest/training/verify_pilot_export.py": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b",
+        "sources/random_forest/training/verify_reference_predictions.py": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+      },
+      "environment": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+      "import_paths": [
+        "sources/random_forest/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/random_forest.json",
+      "classifier_input_dimensions": 15,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/random_forest/training/train_random_forest.py",
+      "inference_helper_imports": [],
+      "requirements_snapshots": {
+        "sources/random_forest/training/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+        "sources/random_forest/training/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+      },
+      "producer_evidence": "random_forest/evidence/results/random_forest_v1/models/random_forest/report.json",
+      "history_evidence": "random_forest/evidence",
+      "replay_evidence": "random_forest/evidence/results/random_forest_v1/models/random_forest/report.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "l1_logistic_main",
+      "output_kind": "probability",
+      "artifact_path": "l1_logistic_main/model.joblib",
+      "artifact_sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb",
+      "source_files": {
+        "sources/l1_logistic_main/training/MM_interactions_compare.py": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c",
+        "sources/l1_logistic_main/training/MM_lift.py": "6ca63f68f3b42968f333451393dd61a2d1046e99e251eb187fdb17eb47236d68",
+        "sources/l1_logistic_main/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/l1_logistic_main/training/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+        "sources/l1_logistic_main/training/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "sources/l1_logistic_main/training/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+        "sources/l1_logistic_main/training/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+      },
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+      "import_paths": [
+        "sources/l1_logistic_main/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/l1_logistic_main.json",
+      "classifier_input_dimensions": 15,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/l1_logistic_main/training/MM_interactions_compare.py",
+      "inference_helper_imports": [
+        "sources/l1_logistic_main/training/MM_lift.py"
+      ],
+      "requirements_snapshots": {
+        "sources/l1_logistic_main/training/MM_requirements.txt": "feadbab8d62d050e9fdb7e58b39cb08318ea4bc0dd71ffde8e25d6d4c2be3a83",
+        "sources/l1_logistic_main/training/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+        "sources/l1_logistic_main/training/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+      },
+      "producer_evidence": "l1_logistic_main/evidence/baseline_report.json",
+      "history_evidence": "l1_logistic_main/evidence",
+      "replay_evidence": "provenance/handoff_repair_v1/repair_conclusion.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "l1_logistic_interactions",
+      "output_kind": "probability",
+      "artifact_path": "l1_logistic_interactions/model.joblib",
+      "artifact_sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae",
+      "source_files": {
+        "sources/l1_logistic_interactions/training/MM_interactions_compare.py": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c",
+        "sources/l1_logistic_interactions/training/MM_lift.py": "6ca63f68f3b42968f333451393dd61a2d1046e99e251eb187fdb17eb47236d68",
+        "sources/l1_logistic_interactions/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/l1_logistic_interactions/training/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+        "sources/l1_logistic_interactions/training/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+        "sources/l1_logistic_interactions/training/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+        "sources/l1_logistic_interactions/training/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+      },
+      "environment": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.0",
+        "python": "3.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/matt-pr5-review.uTRjC2/integration-source/.venv/bin/python",
+      "import_paths": [
+        "sources/l1_logistic_interactions/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/l1_logistic_interactions.json",
+      "classifier_input_dimensions": 60,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/l1_logistic_interactions/training/MM_interactions_compare.py",
+      "inference_helper_imports": [
+        "sources/l1_logistic_interactions/training/MM_lift.py"
+      ],
+      "requirements_snapshots": {
+        "sources/l1_logistic_interactions/training/MM_requirements.txt": "feadbab8d62d050e9fdb7e58b39cb08318ea4bc0dd71ffde8e25d6d4c2be3a83",
+        "sources/l1_logistic_interactions/training/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+        "sources/l1_logistic_interactions/training/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+      },
+      "producer_evidence": "l1_logistic_interactions/evidence/interactions_report.json",
+      "history_evidence": "l1_logistic_interactions/evidence",
+      "replay_evidence": "provenance/handoff_repair_v1/repair_conclusion.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "xgboost_baseline",
+      "output_kind": "probability",
+      "artifact_path": "xgboost_baseline/model.joblib",
+      "artifact_sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc",
+      "source_files": {
+        "sources/xgboost_baseline/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/xgboost_baseline/training/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+        "sources/xgboost_baseline/training/run_xgboost.py": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+      },
+      "archived_source_files": {
+        "sources/xgboost_baseline/training/provenance/ben_pr3_8471464/run_xgboost.py": "48ec30c473599e7358f6a68c3e86a8365d230cf9edc0da2933f9b747f90c45e6"
+      },
+      "environment": {
+        "python": "3.12",
+        "numpy": "2.5.0",
+        "pandas": "3.0.0",
+        "scikit-learn": "1.9.1",
+        "xgboost": "3.2.0",
+        "joblib": "1.6.0",
+        "scipy": "1.18.1",
+        "cloudpickle": "3.1.3",
+        "narwhals": "2.31.0",
+        "python-dateutil": "4.0.0",
+        "threadpoolctl": "3.8.0",
+        "tzdata": "2026.6"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/ben-pr3-review.Oammfo/xgb-review-env/bin/python",
+      "import_paths": [
+        "sources/xgboost_baseline/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/xgboost_baseline.json",
+      "classifier_input_dimensions": 15,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/xgboost_baseline/training/run_xgboost.py",
+      "inference_helper_imports": [],
+      "requirements_snapshots": {
+        "sources/xgboost_baseline/training/requirements-xgboost-handoff.txt": "5a278eed07e4d48bfcfe5ec43e7a84aef22103b6352d0b40c11cb4710391078a"
+      },
+      "producer_evidence": "xgboost_baseline/evidence/report_xgb_baseline.json",
+      "history_evidence": "xgboost_baseline/evidence",
+      "replay_evidence": "provenance/handoff_repair_v1/repair_conclusion.json",
+      "source_history_limits": {}
+    },
+    {
+      "model_id": "xgboost",
+      "output_kind": "probability",
+      "artifact_path": "xgboost/model.joblib",
+      "artifact_sha256": "197c2c99e1342370d11a312763584db0e805b102d7e593ce6b1def7fa4f39632",
+      "source_files": {
+        "sources/xgboost/training/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+        "sources/xgboost/training/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+        "sources/xgboost/training/run_xgboost.py": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+      },
+      "archived_source_files": {
+        "sources/xgboost/training/provenance/ben_pr3_8471464/run_xgboost.py": "48ec30c473599e7358f6a68c3e86a8365d230cf9edc0da2933f9b747f90c45e6"
+      },
+      "environment": {
+        "python": "3.12",
+        "numpy": "2.5.0",
+        "pandas": "3.0.0",
+        "scikit-learn": "1.9.1",
+        "xgboost": "3.2.0",
+        "joblib": "1.6.0",
+        "scipy": "1.18.1",
+        "cloudpickle": "3.1.3",
+        "narwhals": "2.31.0",
+        "python-dateutil": "4.0.0",
+        "threadpoolctl": "3.8.0",
+        "tzdata": "2026.6"
+      },
+      "original_python_version": "3.12.12",
+      "python_executable": "/tmp/ben-pr3-review.Oammfo/xgb-review-env/bin/python",
+      "import_paths": [
+        "sources/xgboost/training"
+      ],
+      "validation_submission": "submissions/freeze_acceptance/xgboost.json",
+      "classifier_input_dimensions": 15,
+      "raw_input_count": 11,
+      "training_code_archive": "sources/xgboost/training/run_xgboost.py",
+      "inference_helper_imports": [],
+      "requirements_snapshots": {
+        "sources/xgboost/training/requirements-xgboost-handoff.txt": "5a278eed07e4d48bfcfe5ec43e7a84aef22103b6352d0b40c11cb4710391078a"
+      },
+      "producer_evidence": "xgboost/evidence/report_xgb_selected.json",
+      "history_evidence": "xgboost/evidence",
+      "replay_evidence": "provenance/handoff_repair_v1/repair_conclusion.json",
+      "source_history_limits": {}
+    }
+  ]
+}

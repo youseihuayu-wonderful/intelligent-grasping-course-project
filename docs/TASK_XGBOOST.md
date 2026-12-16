@@ -2,6 +2,52 @@
 
 Ben, the goal is to get an XGBoost result we can reproduce and compare fairly with the other classifiers. You only need the CSV data, not MuJoCo.
 
+## Current corrected handoff
+
+`run_xgboost.py` is the maintained entrypoint. It accepts `--output` for a fresh
+directory and resolves `data/v1` relative to the repository. Its fixed 12-candidate
+TRAIN-CV search and two separate TRAIN refits save `xgb_baseline.joblib` and
+`xgb_selected.joblib`: both complete pipelines accept approved-feature dictionaries
+and include their fitted `DictVectorizer`. Even if selection matches the baseline,
+the corrected handoff retains separate fitted artifacts.
+
+Predictions use exactly
+`row_index,trial_id,group_id,split,success,p_success,predicted_success`, with original
+validation identities and unrounded probabilities. Existing directories, immutable
+provenance, frozen inputs and prior result subtrees are refused as output locations.
+Reports preserve source, environment, CV records, timings and failures.
+
+Use the separate reviewed CPython 3.12.12 method environment; do not modify the
+root `uv.lock` or combine its pins with `MM_requirements.txt` (L1 uses a different
+`narwhals` version). Setup from the repository root:
+
+```sh
+uv venv --python 3.12.12 .venv-xgboost-handoff
+uv pip sync --python .venv-xgboost-handoff/bin/python requirements-xgboost-handoff.txt
+```
+
+The script checks every reviewed package version and all five thread limits before
+fitting. Only for an explicitly authorized new training run, with unused output
+and log names:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+set -C
+.venv-xgboost-handoff/bin/python -u run_xgboost.py --output results/xgboost_handoff_new > xgboost_handoff_new.log 2>&1
+```
+
+This command retrains; it is not an integration check. Preserve
+`results/xgboost_validation_comparison/` as the original PR3 result tree. Original
+source identity is retained under
+`provenance/handoff_repair_v1/ben/provenance/ben_pr3_8471464/`; existing repaired
+records under `provenance/handoff_repair_v1/ben/` are immutable too. They describe
+historical producer or maintainer runs, not a new run of today's integrated source.
+
+The following is the original study brief; integration does not authorize another
+search, new candidates or validation-informed changes.
+
+
 ## What to do
 
 - Set up a pinned XGBoost environment compatible with our shared core dependencies; leave the root lock unchanged.

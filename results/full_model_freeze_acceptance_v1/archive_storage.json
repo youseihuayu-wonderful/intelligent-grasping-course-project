@@ -1,0 +1,17 @@
+{
+  "active_model_cache_unchanged": true,
+  "external_retention_root": "/Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/archival_overcopies",
+  "moved_own_copies": [
+    "handoffs/matt_ben_v1/matt/provenance",
+    "provenance/handoff_repair_v1/matt/provenance/matt_pr5_e8cc93f/source/results",
+    "provenance/handoff_repair_v1/matt/records",
+    "provenance/handoff_repair_v1/ben/records",
+    "provenance/handoff_repair_v1/verification/unified_validation",
+    "handoffs/matt_ben_v1/matt/baseline_pipeline.joblib",
+    "handoffs/matt_ben_v1/matt/interactions_pipeline.joblib",
+    "handoffs/matt_ben_v1/ben/xgb_selected.joblib",
+    "handoffs/matt_ben_v1/ben/xgb_baseline.joblib"
+  ],
+  "original_repair_root_untouched": "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq",
+  "status": "duplicate_historical_copies_retained_outside_git"
+}

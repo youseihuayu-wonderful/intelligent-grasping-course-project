@@ -44,7 +44,8 @@ def candidates(plan: dict) -> list[dict]:
 
 def source_files() -> list[str]:
     helpers = ["models/__init__.py", "baseline.py", "data_access.py", "evaluate_models.py",
-               "evaluation_submission.py", "evaluation_uncertainty.py", "pyproject.toml", "uv.lock",
+               "evaluation_statistics.py", "evaluation_submission.py", "evaluation_uncertainty.py",
+               "pyproject.toml", "uv.lock",
                "protocols/tabicl_v2_comparison_v1.json", "environments/tabicl_v2/pyproject.toml",
                "environments/tabicl_v2/uv.lock"]
     return helpers + [path.relative_to(ROOT).as_posix()
@@ -68,6 +69,15 @@ def checkpoint_fingerprint(path: Path) -> dict:
             "device": stat.st_dev, "inode": stat.st_ino}
 
 
+def _validate_torch_build(version: str, requirement: str, system: str) -> None:
+    """Require the exact platform wheel build without inspecting the host."""
+    expected = requirement.removeprefix("==")
+    if system in ("Linux", "Windows"):
+        expected += "+cpu"
+    if version != expected:
+        raise ValueError(f"PyTorch build differs from the locked platform requirement: {expected}")
+
+
 def preflight(plan: dict) -> tuple[dict, dict]:
     """Verify environment/checkpoint/data identities without fitting or predicting."""
     configure_environment(plan)
@@ -82,11 +92,7 @@ def preflight(plan: dict) -> tuple[dict, dict]:
             raise ValueError(f"Shared package version differs: {name}")
     if versions["tabicl"] != plan["foundation_model"]["package_version"]:
         raise ValueError("TabICL version differs from the protocol")
-    expected_torch = plan["environment"]["torch_requirement"].removeprefix("==")
-    if platform.system() in ("Linux", "Windows"):
-        expected_torch += "+cpu"
-    if versions["torch"] != expected_torch:
-        raise ValueError(f"PyTorch build differs from the locked platform requirement: {expected_torch}")
+    _validate_torch_build(versions["torch"], plan["environment"]["torch_requirement"], platform.system())
     origin = json.loads(metadata.distribution("tabicl").read_text("direct_url.json") or "{}")
     if origin.get("vcs_info", {}).get("commit_id") != plan["foundation_model"]["source_revision"]:
         raise ValueError("TabICL must come from the pinned upstream source revision")

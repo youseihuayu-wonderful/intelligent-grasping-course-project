@@ -39,8 +39,9 @@ analysis_data = np.genfromtxt(filename,
 fig, ax = plt.subplots()
 ax.axvline(x=C_opt, color='red', linestyle='--', label="C = "+str(C_opt))
 ax.semilogx(Eval_out[:,0], Eval_out[:,1], '-o', label="intercept", linewidth='1')
-for i in range(2,len(Eval_out[0])-3):
-    ax.semilogx(Eval_out[:,0], Eval_out[:,i], '-o', label='β'+str(i-1))
+for i, name in enumerate(analysis_data.dtype.names):
+    if name.startswith("β"):
+        ax.semilogx(Eval_out[:,0], Eval_out[:,i], '-o', label=name)
 ax.set_xlabel("C, Inverse of β L1 Norm Penalty")
 ax.set_ylabel("Parameter Values")
 ax.set_title("Interactions, Fold 0, Parameter Values vs. L1 Norm Penalty")

@@ -1,0 +1,14 @@
+{
+  "record_kind": "preserved_upstream_source_before_maintainer_repair",
+  "upstream_pull_request": 3,
+  "upstream_revision": "8471464",
+  "shared_main_revision": "c79050c",
+  "original_entry_source": "run_xgboost.py",
+  "preserved_source": "provenance/ben_pr3_8471464/run_xgboost.py",
+  "original_source_sha256": "48ec30c473599e7358f6a68c3e86a8365d230cf9edc0da2933f9b747f90c45e6",
+  "source_origin": "Original PR3 entry source supplied in this isolated workspace; copied byte-for-byte before replacement.",
+  "original_producer_environment": null,
+  "original_producer_environment_note": "Not supplied. Reviewed repair-runtime versions must not be attributed to Ben's original run.",
+  "original_records": "All pre-existing workspace records and results are retained unchanged. Fresh repair outputs are new maintainer runs, not recreated producer history.",
+  "repair_scope": "Convert feature-only pandas DataFrames to raw dictionaries before GridSearchCV; persist importable DictVectorizer and XGBClassifier pipelines; repair delivery schemas and record actual new execution evidence. No algorithm, feature, grid, fold, threshold or selection-rule changes."
+}
