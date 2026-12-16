@@ -1,0 +1,339 @@
+{
+  "accepted_model_ids": [
+    "logistic",
+    "lasso_logistic",
+    "random_forest",
+    "rule_proxy",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned",
+    "constant_train_prior"
+  ],
+  "artifact_delivery_notes": [
+    "The RF primary package and source snapshot are byte-preserving imports, not a retraining or branch merge.",
+    "The first binary download through gh api failed with a short-source-buffer transform error; the partial file was discarded. A raw download then matched the original frozen SHA-256 before any trusted replay.",
+    "TabICL bundles remain the Step 5 release assets; no duplicate large model weights are added to Git.",
+    "Step 6 evidence has scoped -text attributes; published blob identity is checked after delivery. This does not certify Linux/Windows runtime compatibility."
+  ],
+  "artifact_files": {
+    "records/tabicl_v2_step6_inputs_v1.json": {
+      "sha256": "6078f53b9487d5e29399146991687f47a7396bb32bcd808d4967c78bb3b0d069",
+      "size_bytes": 7948
+    },
+    "records/tabicl_v2_step6_roster_v1.json": {
+      "sha256": "3806f38c6384ac54ddacc1be6f15436b6007b7bd7ad98e596a235b4d0ed98400",
+      "size_bytes": 10837
+    },
+    "records/tabicl_v2_step6_run_v1.log": {
+      "sha256": "29f9f7551d4fc47e4e033c27ffba2c531fa1877b45875747fa125639de7ba308",
+      "size_bytes": 1832
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/evaluation_submission.py": {
+      "sha256": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+      "size_bytes": 15361
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/records/random_forest_run.log": {
+      "sha256": "21be3e291e654d4a5e501f15f12aeb31096bbd35d4b042695ea944d72ff976a6",
+      "size_bytes": 4342
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/records/sparse_rf_delivery_check.log": {
+      "sha256": "7d63910f065f32d44a64ad6805347d7b1916122e11455f31f359a35cd9df11eb",
+      "size_bytes": 481
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/records/sparse_rf_submission_create.log": {
+      "sha256": "eaa4e2acb80e1f3a81486c308a5ea20a1dd53f5f8c946d4ad424ede90266c81e",
+      "size_bytes": 516
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/artifact_hashes.json": {
+      "sha256": "394c673e461406b33ab1df2d6441cd9c1d3e7dd351708697f5496f400a4e3da2",
+      "size_bytes": 1419
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/cv_folds.json": {
+      "sha256": "28e84958299eb551860d90b9606574b863a17304d42f75526518edfff84ec30a",
+      "size_bytes": 675885
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/cv_progress.jsonl": {
+      "sha256": "ea2545aa5db00717100d41901919eb05a264930dc83c5a5900e789e75790b1dc",
+      "size_bytes": 73470
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/cv_results.csv": {
+      "sha256": "c96d29b9e9b07309e558625389618ee1b3b335770d3be758c800b5c4774c0009",
+      "size_bytes": 2139
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/cv_results.json": {
+      "sha256": "b8b1a41c0a0a1e980452bc869748bccdfbe7a494883974077e31231a72f1fb35",
+      "size_bytes": 59310
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/models/random_forest/model.joblib": {
+      "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "size_bytes": 22267618
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/models/random_forest/report.json": {
+      "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d",
+      "size_bytes": 83816
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/models/random_forest/validation_predictions.csv": {
+      "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+      "size_bytes": 103077
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/refit_progress.jsonl": {
+      "sha256": "f0150fe515aa5f2dcc7de81d0b3c8c8addd2df0929c58615da5c508a34871f27",
+      "size_bytes": 236
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/report.json": {
+      "sha256": "8db894c8e706df26822cf811d2acfa8416a43c39a72ae4c160e9bb9a6e3bc7ea",
+      "size_bytes": 2158
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/run_config.json": {
+      "sha256": "6acc8b9fa57d6c7a229c96cbdc1b002493c2ed218578004fbd6030646e0cf479",
+      "size_bytes": 3993
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/selected_candidates.json": {
+      "sha256": "dded274a454f1d26a9af33b8515c8d39996172c3dac56b7d4e85904ea450292e",
+      "size_bytes": 9928
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json": {
+      "sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
+      "size_bytes": 841
+    },
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/train_random_forest.py": {
+      "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+      "size_bytes": 21262
+    },
+    "results/tabicl_v2_comparison_v1/analysis.md": {
+      "sha256": "ee5c96110599453efb912fbc147b1bd7d395e8372980f6361be65c0638cc88db",
+      "size_bytes": 14197
+    },
+    "results/tabicl_v2_comparison_v1/bootstrap_group_weights.csv": {
+      "sha256": "2e03357db8a59d3e121dd53464bb2687dbb8118f612329d61591db37ebfcb6d1",
+      "size_bytes": 173740
+    },
+    "results/tabicl_v2_comparison_v1/calibration_bins.json": {
+      "sha256": "a527f7719e2c2041449e96f7ff6f12392b7041874e0d13a576a00167d618e5b8",
+      "size_bytes": 14883
+    },
+    "results/tabicl_v2_comparison_v1/comparison.csv": {
+      "sha256": "310dbc21d75101c5f1696a8d0ff5900f0602606f2e59e0bd32473e90066c2966",
+      "size_bytes": 936
+    },
+    "results/tabicl_v2_comparison_v1/comparison_context.csv": {
+      "sha256": "d8d20c446b5253b7aad70b30e0b6601ac64069abe912d007f61e9c57f25283bb",
+      "size_bytes": 5379
+    },
+    "results/tabicl_v2_comparison_v1/comparison_context.json": {
+      "sha256": "8d52bb663a2b6b2c6b63bcbd5108a22579c68668ec94a0565716af3d5caf05e3",
+      "size_bytes": 16103
+    },
+    "results/tabicl_v2_comparison_v1/confusion_matrices.json": {
+      "sha256": "33a8ad2d33d20ae1a8e4cebe8abc78ebd144ebdfefb0b378a0d57920dd1e08af",
+      "size_bytes": 1653
+    },
+    "results/tabicl_v2_comparison_v1/error_summary.json": {
+      "sha256": "47c5267f7ea2be1bdc827e832609da1bc0a95f1f10e2f68eec521399d2756976",
+      "size_bytes": 79707
+    },
+    "results/tabicl_v2_comparison_v1/errors/constant_train_prior.csv": {
+      "sha256": "72606673f8767422851af6f94717dee641ac904130f6932872524bb72b7cdc82",
+      "size_bytes": 140356
+    },
+    "results/tabicl_v2_comparison_v1/errors/lasso_logistic.csv": {
+      "sha256": "b79747398b70bf33a9acb373fc11570f95ae1983de9e7613f71339a1f42164c1",
+      "size_bytes": 93088
+    },
+    "results/tabicl_v2_comparison_v1/errors/logistic.csv": {
+      "sha256": "37ba83ca0defc1e8851dd5e046a8825d61317373d5437c090c3a0a2f891c0daa",
+      "size_bytes": 94262
+    },
+    "results/tabicl_v2_comparison_v1/errors/random_forest.csv": {
+      "sha256": "6d8fbaedb0067b92a65cbfcddd8c69b93a4bda7912268d1efe82de321111373c",
+      "size_bytes": 70895
+    },
+    "results/tabicl_v2_comparison_v1/errors/rule_proxy.csv": {
+      "sha256": "24a2064008433fa812bbd0516decb303813ce30e191de01019cc8ccb866203ae",
+      "size_bytes": 118942
+    },
+    "results/tabicl_v2_comparison_v1/errors/tabicl_v2_fixed.csv": {
+      "sha256": "4774ed6dd8ab09654cd007f002f6c3551df5b9709f4fc20070d6af98ddd5223d",
+      "size_bytes": 69794
+    },
+    "results/tabicl_v2_comparison_v1/errors/tabicl_v2_tuned.csv": {
+      "sha256": "9388c775544f063579c3eb941afb1f144d8ee4f9789b3c3b08d7ea36e9a0f313",
+      "size_bytes": 62780
+    },
+    "results/tabicl_v2_comparison_v1/family_metrics.json": {
+      "sha256": "c7faf22a980eba8346e3823968b95674a359a76609d7c5b6ee13d17442ce8ec0",
+      "size_bytes": 17735
+    },
+    "results/tabicl_v2_comparison_v1/predictions/constant_train_prior.csv": {
+      "sha256": "dc1459682553b82261f71e13da9a4490a0a2d17c4a36ec5475d29f51d128e109",
+      "size_bytes": 98839
+    },
+    "results/tabicl_v2_comparison_v1/predictions/lasso_logistic.csv": {
+      "sha256": "b88fdfb47330ef4cfaa6a39f7b9a1c96d5a0c9c675d2df8cf7cd59d63b014566",
+      "size_bytes": 103595
+    },
+    "results/tabicl_v2_comparison_v1/predictions/logistic.csv": {
+      "sha256": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f",
+      "size_bytes": 103617
+    },
+    "results/tabicl_v2_comparison_v1/predictions/random_forest.csv": {
+      "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+      "size_bytes": 103077
+    },
+    "results/tabicl_v2_comparison_v1/predictions/rule_proxy.csv": {
+      "sha256": "2868a994950d7c2dc42447dc4f4fcfee509a168c53ad797fc7c94c89d60cf572",
+      "size_bytes": 103553
+    },
+    "results/tabicl_v2_comparison_v1/predictions/tabicl_v2_fixed.csv": {
+      "sha256": "eb0400f749671e9c0c223a51c6f8aa9b4524da8b5481a417d1cd94d798907868",
+      "size_bytes": 103755
+    },
+    "results/tabicl_v2_comparison_v1/predictions/tabicl_v2_tuned.csv": {
+      "sha256": "834e28e2c5ac7f80ce3c1746f6b37ddb88f7c5527d9fc14fa96a48150e223e87",
+      "size_bytes": 103747
+    },
+    "results/tabicl_v2_comparison_v1/report.json": {
+      "sha256": "8614e3bbabde77e093b2a45c15b0ed712f5b3f5bebbb8f011434b1cca3de1441",
+      "size_bytes": 28358
+    },
+    "results/tabicl_v2_comparison_v1/secondary_contrasts.json": {
+      "sha256": "00f97cb664dacd1d6d07319f44c73099ebb6250c9b7f5dda5d908d8e58ad2665",
+      "size_bytes": 2935
+    },
+    "results/tabicl_v2_comparison_v1/summary.md": {
+      "sha256": "0df9dfdfec6374f6e333aac2029ab15f4eab89adc843810814a043cd0376b64c",
+      "size_bytes": 1445
+    },
+    "results/tabicl_v2_comparison_v1/uncertainty.json": {
+      "sha256": "8281fd1964becd4623e3e2ea2df26492854114aa3759e53b7636ad7cbe3851b3",
+      "size_bytes": 24744
+    }
+  },
+  "audit_reproduction": {
+    "command": "uv run --offline --locked --project environments/tabicl_v2 python -",
+    "stdin_python": "import csv, hashlib, json\nfrom pathlib import Path\nimport numpy as np\nfrom baseline import load_dataset, validation_metrics\nfrom evaluate_models import FIELDS, calibration_bins, error_cases, support\nfrom evaluation_submission import load_submission\n\nroot = Path.cwd()\nout = root/'results/tabicl_v2_comparison_v1'\nroster = json.loads((root/'records/tabicl_v2_step6_roster_v1.json').read_text())\nreport = json.loads((out/'report.json').read_text())\nuncertainty = json.loads((out/'uncertainty.json').read_text())\npackage = load_dataset(root/'data/v1')\nrows = [row for row in package['rows'] if row['split']=='validation']\ntrain = [row for row in package['rows'] if row['split']=='train']\ndef sha(path):\n    with path.open('rb') as stream:\n        return hashlib.file_digest(stream,'sha256').hexdigest()\ndef csv_rows(path):\n    with path.open(newline='') as stream:\n        reader = csv.DictReader(stream)\n        return reader.fieldnames, list(reader)\nfor relative, expected in report['artifacts_sha256'].items():\n    assert sha(out/relative)==expected, relative\nfor relative, expected in report['implementation_sha256'].items():\n    assert sha(root/relative)==expected, relative\nassert report['protocol']['reference']=='logistic'\nassert report['protocol']['bootstrap_resamples']==2000 and report['protocol']['bootstrap_seed']==5644\nassert report['protocol']['models_trained']==0 and not report['protocol']['model_artifacts_deserialized']\nassert report['protocol']['historical_test_rows_scored']==report['protocol']['pilot_rows_scored']==0\nassert not report['protocol']['sealed_final_plan_opened']\np = {}\nfor relative in roster['submission_paths']:\n    submitted = load_submission(root/relative,rows,package['audit'])\n    p[submitted['model_id']] = np.asarray(submitted['probabilities'],dtype=np.float64)\nprior = sum(int(row['success']) for row in train)/len(train)\np['constant_train_prior'] = np.full(len(rows),prior)\nassert report['constant_train_prior']['p_success']==prior\nassert sorted(p)==roster['eligible_model_ids']\npoints = {name:validation_metrics(rows,values) for name,values in p.items()}\nerror_summary = json.loads((out/'error_summary.json').read_text())\ncalibration = json.loads((out/'calibration_bins.json').read_text())\nfamilies = json.loads((out/'family_metrics.json').read_text())\nmatrices = json.loads((out/'confusion_matrices.json').read_text())\nerrors_checked = 0\nfor name, values in p.items():\n    expected = report['constant_train_prior']['metrics'] if name=='constant_train_prior' else report['models'][name]['metrics']\n    assert points[name]==expected\n    fields, predicted = csv_rows(out/'predictions'/f'{name}.csv')\n    assert fields==list(FIELDS) and len(predicted)==640\n    for record,row,value in zip(predicted,rows,values,strict=True):\n        assert all(record[field]==str(row[field]) for field in FIELDS[:5])\n        assert float(record['p_success'])==value and int(record['predicted_success'])==int(value>=.5)\n    expected_errors = error_cases(rows,values,package['manifest']['source'])\n    fields, actual_errors = csv_rows(out/'errors'/f'{name}.csv')\n    assert actual_errors==[{field:str(item[field]) for field in fields} for item in expected_errors]\n    assert error_summary[name]['misclassified_rows']==len(actual_errors)\n    assert error_summary[name]['highest_log_loss_errors']==sorted(expected_errors,key=lambda item:(-item['log_loss_contribution'],int(item['row_index'])))[:10]\n    errors_checked += len(actual_errors)\n    assert calibration[name]==calibration_bins(rows,values) and len(calibration[name])==10\n    assert sum(item['count'] for item in calibration[name])==640\n    assert matrices[name]=={'matrix':points[name]['confusion_matrix'],'true_row_labels':[0,1],'predicted_column_labels':[0,1]}\nfor family,item in families.items():\n    ids = [index for index,row in enumerate(rows) if row['target']==family]\n    subset = [rows[index] for index in ids]\n    assert item['support']==support(subset)\n    for name,values in p.items():\n        assert item['models'][name]==validation_metrics(subset,values[ids])\nfields, draws = csv_rows(out/'bootstrap_group_weights.csv')\ngroups = fields[1:]\nassert fields[0]=='resample' and len(groups)==40 and len(draws)==2000\nassert [int(row['resample']) for row in draws]==list(range(2000))\nweights = np.asarray([[int(row[group]) for group in groups] for row in draws],dtype=np.int64)\nassert (weights>=0).all()\ngroup_ids = [[i for i,row in enumerate(rows) if row['group_id']==group] for group in groups]\ncounts = np.asarray([len(ids) for ids in group_ids])\nassert np.array_equal(weights@counts,np.full(2000,640))\nfor family in sorted(families):\n    indices = [i for i,ids in enumerate(group_ids) if rows[ids[0]]['target']==family]\n    assert len(indices)==8 and np.array_equal(weights[:,indices].sum(axis=1),np.full(2000,8))\nsuccesses = np.asarray([sum(int(rows[i]['success']) for i in ids) for ids in group_ids])\nassert (weights@successes>0).all() and (weights@(counts-successes)>0).all()\n# Reference regression uses preserved real outputs, not another 2,000-draw evaluation.\nold_fields, old_draws = csv_rows(root/'results/unified_validation_v1/bootstrap_group_weights.csv')\nassert fields==old_fields and draws==old_draws\nold_uncertainty = json.loads((root/'results/unified_validation_v1/uncertainty.json').read_text())\nfor name in ('logistic','constant_train_prior'):\n    assert uncertainty['models'][name]==old_uncertainty['models'][name]\nassert uncertainty['differences']['constant_train_prior']==old_uncertainty['differences']['constant_train_prior']\n# Log loss and Brier are additive row means. Reuse the shared metric on each group;\n# pool those sums using the saved whole-group multiplicities (no second metric formula).\nadditive = ('log_loss','brier')\nreplicates = {name:{} for name in p}\nfor name,values in p.items():\n    per_group = [validation_metrics([rows[i] for i in ids],values[ids]) for ids in group_ids]\n    for metric in additive:\n        group_sums = np.asarray([item[metric] for item in per_group])*counts\n        replicates[name][metric] = (weights@group_sums)/(weights@counts)\n        bounds = np.quantile(replicates[name][metric],[.025,.975],method='linear')\n        expected = uncertainty['models'][name][metric]\n        np.testing.assert_allclose(bounds,[expected['lower'],expected['upper']],rtol=0,atol=1e-12)\n        assert expected['valid_resamples']==2000 and expected['undefined_resamples']==0\n        if name!='logistic':\n            paired = replicates[name][metric]-replicates['logistic'][metric]\n            expected = uncertainty['differences'][name][metric]\n            np.testing.assert_allclose(np.quantile(paired,[.025,.975],method='linear'),[expected['lower'],expected['upper']],rtol=0,atol=1e-12)\nsecondary = {}\nfor reference in ('random_forest','lasso_logistic','rule_proxy','tabicl_v2_fixed','constant_train_prior'):\n    secondary[reference] = {}\n    for metric in additive:\n        values = replicates['tabicl_v2_tuned'][metric]-replicates[reference][metric]\n        lower,upper = np.quantile(values,[.025,.975],method='linear')\n        secondary[reference][metric] = {'estimate':points['tabicl_v2_tuned'][metric]-points[reference][metric],'lower':float(lower),'upper':float(upper),'valid_resamples':2000,'undefined_resamples':0}\nprotected = json.loads((root/'records/tabicl_v2_step2_v1.json').read_text())['protected_inputs_sha256']\nfor relative,expected in protected.items():\n    assert sha(root/relative)==expected\nprint(json.dumps({'status':'passed','model_rows_checked':len(p)*len(rows),'error_rows_checked':errors_checked,'family_model_checks':len(families)*len(p),'calibration_bins_checked':10*len(p),'bound_output_hashes_checked':len(report['artifacts_sha256']),'shared_implementation_hashes_checked':len(report['implementation_sha256']),'protected_inputs_checked':len(protected),'paired_group_draws_checked':2000,'families':5,'groups_per_family':8,'reference_draws_and_all_five_metric_intervals_reproduced':True,'additive_model_intervals_checked':2*len(p),'additive_reference_contrast_intervals_checked':2*(len(p)-1),'interval_audit_absolute_tolerance':1e-12,'new_models_fitted':0,'new_predictions_computed':0,'historical_test_rows_scored':0,'private_final_accessed':False,'secondary_contrasts':{'status':'secondary_descriptive_development_only','candidate':'tabicl_v2_tuned','difference':'candidate minus each named reference; negative favours candidate','metrics':list(additive),'metric_implementation':'baseline.validation_metrics','computation':'Shared per-group metric means multiplied by group row counts and pooled with the exact saved group draws.','draw_file_sha256':sha(out/'bootstrap_group_weights.csv'),'interval':'95% percentile, numpy linear quantile; no multiplicity adjustment','resamples':2000,'seed':5644,'comparisons':secondary}},indent=2,allow_nan=False))\n",
+    "stdin_sha256": "401c04ecd66a0cf8ad93f78dab12d4854e1b65165dca9be7d4a163c34b6b52f3"
+  },
+  "command": [
+    "evaluate_models.py",
+    "--submission",
+    "submissions/logistic_baseline_v1.json",
+    "--submission",
+    "submissions/lasso_logistic_v1.json",
+    "--submission",
+    "submissions/rule_proxy_v1.json",
+    "--submission",
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json",
+    "--submission",
+    "submissions/tabicl_v2_fixed_v1.json",
+    "--submission",
+    "submissions/tabicl_v2_tuned_v1.json",
+    "--reference",
+    "logistic",
+    "--output",
+    "results/tabicl_v2_comparison_v1"
+  ],
+  "documentation_sha256": {
+    ".gitattributes": "b6988f23b2d7e27adc505756b8ab26ca302403c5c30c63f84ad8d8df2b1714fa",
+    "docs/TABICL_V2_COMPARISON_PLAN.md": "4ff1692d29d97a2adf8bb16e119126ccf62dbc55006ccc0f753d5a4f5df5fbdb",
+    "environments/tabicl_v2/README.md": "0da9ce1e61bb58c16f36412788c2c4234abf89dfb16314061cff4d324904e840"
+  },
+  "evaluation_environment": {
+    "command_prefix": "uv run --offline --locked --project environments/tabicl_v2 python",
+    "method_lock_sha256": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+    "shared_core_versions": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.0",
+      "python": "3.12.12",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "evaluator_source_revision": "61a58ccfd5920de76387bb0ac762aac4a65c7f06",
+  "evaluator_wall_seconds": 19.93976991600357,
+  "input_audit_record": "records/tabicl_v2_step6_inputs_v1.json",
+  "limitations": [
+    "Descriptive repeated development validation, not independent final-test or robot-control evidence.",
+    "The primary TabICL role was not changed after inspecting validation.",
+    "The secondary Random-Forest contrast crosses zero; no reliable superiority or equivalence is established.",
+    "Missing L1/XGBoost outputs are excluded explicitly, not fabricated or replaced by producer-reported summary scores.",
+    "Historical resource timings are not a controlled common-hardware comparison. Registered smoke timings have only 320 context rows and eight estimators.",
+    "The generic evaluator never deserializes models. A separate hash-restricted RF replay checked a reviewed original artifact; historical training was not independently rerun.",
+    "Existing LR/LASSO/RF references and this TabICL extension disclose assistant-produced implementation/execution; follow course attribution rules."
+  ],
+  "method_protocol": {
+    "changed": false,
+    "path": "protocols/tabicl_v2_comparison_v1.json",
+    "sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4"
+  },
+  "output_audit": {
+    "additive_model_intervals_checked": 14,
+    "additive_reference_contrast_intervals_checked": 12,
+    "bound_output_hashes_checked": 22,
+    "calibration_bins_checked": 70,
+    "error_rows_checked": 1113,
+    "families": 5,
+    "family_model_checks": 35,
+    "groups_per_family": 8,
+    "historical_test_rows_scored": 0,
+    "interval_audit_absolute_tolerance": 1e-12,
+    "model_rows_checked": 4480,
+    "new_models_fitted": 0,
+    "new_predictions_computed": 0,
+    "paired_group_draws_checked": 2000,
+    "private_final_accessed": false,
+    "protected_inputs_checked": 10,
+    "reference_draws_and_all_five_metric_intervals_reproduced": true,
+    "shared_implementation_hashes_checked": 5,
+    "status": "passed"
+  },
+  "output_directory": "results/tabicl_v2_comparison_v1",
+  "primary_log_loss_contrast": {
+    "estimate": -0.09403988480174308,
+    "estimate_undefined_reason": null,
+    "interval_condition": "all_resamples_defined",
+    "lower": -0.13668843256928817,
+    "undefined_reasons": {},
+    "undefined_resamples": 0,
+    "upper": -0.05382144153619804,
+    "valid_resamples": 2000
+  },
+  "primary_reference": "logistic",
+  "primary_tabicl_route": "tabicl_v2_tuned",
+  "recorded_at_utc": "2026-12-12T23:49:55.858198+00:00",
+  "remaining_gate": {
+    "blocked_pull_requests": [
+      {
+        "head_revision": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+        "missing": "Correct separate complete L1 pipelines, canonical full-precision predictions, actual provenance and fresh-process replay.",
+        "number": 5
+      },
+      {
+        "head_revision": "8471464396e1953bf7c34ee98164e6cb8667ca24",
+        "missing": "Published complete XGBoost pipelines, portable canonical exports, actual provenance and fresh-process replay.",
+        "number": 3
+      }
+    ],
+    "full_roster_accepted": false,
+    "next_action": "Obtain accepted producer handoffs, preserve this subset analysis, and run a new complete-roster comparison before joint model freeze.",
+    "step_7_started": false
+  },
+  "roster_record": "records/tabicl_v2_step6_roster_v1.json",
+  "run_log": "records/tabicl_v2_step6_run_v1.log",
+  "schema_version": 1,
+  "secondary_tuned_minus_random_forest_log_loss": {
+    "estimate": -0.02354505160903947,
+    "lower": -0.05818731139359254,
+    "undefined_resamples": 0,
+    "upper": 0.014569474816600328,
+    "valid_resamples": 2000
+  },
+  "status": "available_routes_completed_and_audited_full_team_incomplete",
+  "step": 6
+}

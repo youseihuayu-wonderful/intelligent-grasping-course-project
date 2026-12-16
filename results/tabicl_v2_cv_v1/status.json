@@ -1,0 +1,163 @@
+{
+  "completed_jobs": [
+    "smoke",
+    "cv/candidate_00/fold_0",
+    "cv/candidate_00/fold_1",
+    "cv/candidate_00/fold_2",
+    "cv/candidate_01/fold_0",
+    "cv/candidate_01/fold_1",
+    "cv/candidate_01/fold_2",
+    "cv/candidate_02/fold_0",
+    "cv/candidate_02/fold_1",
+    "cv/candidate_02/fold_2",
+    "cv/candidate_03/fold_0",
+    "cv/candidate_03/fold_1",
+    "cv/candidate_03/fold_2",
+    "cv/candidate_04/fold_0",
+    "cv/candidate_04/fold_1",
+    "cv/candidate_04/fold_2",
+    "cv/candidate_05/fold_0",
+    "cv/candidate_05/fold_1",
+    "cv/candidate_05/fold_2",
+    "cv/candidate_06/fold_0",
+    "cv/candidate_06/fold_1",
+    "cv/candidate_06/fold_2",
+    "cv/candidate_07/fold_0",
+    "cv/candidate_07/fold_1",
+    "cv/candidate_07/fold_2",
+    "cv/candidate_08/fold_0",
+    "cv/candidate_08/fold_1",
+    "cv/candidate_08/fold_2",
+    "cv/candidate_09/fold_0",
+    "cv/candidate_09/fold_1",
+    "cv/candidate_09/fold_2",
+    "cv/candidate_10/fold_0",
+    "cv/candidate_10/fold_1",
+    "cv/candidate_10/fold_2",
+    "cv/candidate_11/fold_0",
+    "cv/candidate_11/fold_1",
+    "cv/candidate_11/fold_2"
+  ],
+  "cv_evidence_sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+  "cv_source": {
+    "cv_evidence_sha256": "bca353bd5b472d7ae721e1cdeaaf6820df949e0ed25506635e776a2b96b7b483",
+    "cv_results_sha256": "7d3b6b6cbf7caf50316b6eceff73cd07f60d3c5fada03c96967a8bf4d0965ed1",
+    "directory": "results/tabicl_v2_cv_v1",
+    "source_revision": "85525606ecfbc02a1509b7605d96e9445e95a8e9"
+  },
+  "cv_wall_time_seconds": 4757.4129175829585,
+  "elapsed_seconds": 4775.383621375018,
+  "fixed_candidate_index": 1,
+  "full_train_adaptations": 0,
+  "mode": "cv_only",
+  "models": [],
+  "new_fold_adaptations": 36,
+  "reused_fold_adaptations": 0,
+  "scope": "TRAIN-only CV; no full-TRAIN adaptation or validation scoring",
+  "selected_candidate_index": 9,
+  "smoke_result": {
+    "candidate_index": 1,
+    "elapsed_seconds": 17.157460874994285,
+    "fit": {
+      "checkpoint_load_seconds": 0.2639033329905942,
+      "classes": [
+        0,
+        1
+      ],
+      "context_rows": 320,
+      "encoded_feature_names": [
+        "close_trigger_m",
+        "closing_force_n",
+        "descent_speed_m_s",
+        "mass_kg",
+        "opening_m",
+        "scale",
+        "sliding_friction",
+        "target=bottle",
+        "target=bowl",
+        "target=glass",
+        "target=pen",
+        "target=spoon",
+        "x_m",
+        "y_m",
+        "yaw_rad"
+      ],
+      "fit_seconds": 0.2983402500394732
+    },
+    "kind": "smoke",
+    "parameters": {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    "peak_rss_bytes": 845070336,
+    "prediction_file": "predictions.csv",
+    "prediction_seconds": 1.3307190419873223,
+    "query_equivalence": {
+      "reordered_max_absolute_difference": 8.642673492431641e-07,
+      "singleton_max_absolute_difference": 9.238719940185547e-07,
+      "tolerance": {
+        "absolute": 1e-06,
+        "relative": 1e-05
+      }
+    },
+    "query_rows": 5,
+    "query_split": "train",
+    "resolved_parameters": {
+      "allow_auto_download": false,
+      "average_logits": true,
+      "batch_size": 8,
+      "checkpoint_version": "tabicl-classifier-v2-20260212.ckpt",
+      "class_shuffle_method": "shift",
+      "device": "cpu",
+      "disk_offload_dir": null,
+      "feat_shuffle_method": "latin",
+      "inference_config": null,
+      "kv_cache": false,
+      "model_path": "/private/tmp/intelligent-grasping-tabicl-v2-plan/environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+      "n_estimators": 8,
+      "n_jobs": 1,
+      "norm_methods": [
+        "none",
+        "power"
+      ],
+      "offload_mode": "cpu",
+      "outlier_threshold": 4.0,
+      "random_state": 5644,
+      "softmax_temperature": 0.9,
+      "support_many_classes": true,
+      "use_amp": false,
+      "use_fa3": false,
+      "verbose": false
+    },
+    "scope": "TRAIN-only compatibility/resource smoke; no score, selection or validation claim",
+    "status": "completed",
+    "timing_repeats": {
+      "singleton_seconds": {
+        "maximum": 1.2168196249986067,
+        "median": 1.2163541250047274,
+        "minimum": 1.2148250000318512,
+        "seconds": [
+          1.2148250000318512,
+          1.2163541250047274,
+          1.2168196249986067
+        ]
+      },
+      "warm_batch_seconds": {
+        "maximum": 1.2379672499955632,
+        "median": 1.2318001660169102,
+        "minimum": 1.2300236250157468,
+        "seconds": [
+          1.2379672499955632,
+          1.2318001660169102,
+          1.2300236250157468
+        ]
+      }
+    },
+    "torch_interop_threads": 1,
+    "torch_threads": 1
+  },
+  "smoke_reused": false,
+  "status": "completed",
+  "unique_fold_adaptations": 36,
+  "validation_inspections": []
+}

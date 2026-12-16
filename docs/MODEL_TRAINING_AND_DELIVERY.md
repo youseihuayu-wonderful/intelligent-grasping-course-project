@@ -105,7 +105,7 @@ uv run --locked python evaluation_submission.py create \
   --model-id logistic_reference \
   --predictions results/logistic_baseline_v1/validation_predictions.csv \
   --run-report results/logistic_baseline_v1/report.json \
-  --training-code baseline.py \
+  --training-code handoffs/reference_v1/source/baseline.py \
   --model-artifact results/logistic_baseline_v1/model.joblib \
   --output submissions/logistic_training_guide_local.json
 

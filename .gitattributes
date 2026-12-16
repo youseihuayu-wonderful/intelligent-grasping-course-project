@@ -1,10 +1,18 @@
-# Preserve frozen dataset files byte-for-byte for SHA-256 validation.
+# Preserve frozen data and hash-bound experiment evidence, including producer line endings.
 data/v1/** -text
+results/** -text
+records/** -text
+protocols/** -text
+submissions/** -text
 
-# Preserve the derived split CSVs and their hash manifest on Windows too.
-results/data_access_v1/** -text
-# Preserve reviewed identities and locked development evidence byte-for-byte.
-protocols/final_evaluation/** -text
-results/final_evaluation_development_v1/** -text
-results/lr_rf_development_v1/** -text
-records/lr_rf_development_v1_commitment.json -text
+# Source and dependency bytes are part of the recorded experiment identity too.
+*.py -text
+pyproject.toml -text
+uv.lock -text
+
+# Preserve the reviewed handoff snapshots and method requirement bytes.
+handoffs/** -text
+provenance/** -text
+MM_requirements.txt -text
+requirements-xgboost-handoff.txt -text
+environments/tabicl_v2/TABICL_LICENSE.txt -text

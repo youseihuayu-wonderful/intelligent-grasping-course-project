@@ -1,0 +1,123 @@
+{
+  "batch_summary": {
+    "family_groups": {
+      "bottle": 4,
+      "bowl": 4,
+      "glass": 4,
+      "pen": 4,
+      "spoon": 4
+    },
+    "groups": 20,
+    "rows": 320
+  },
+  "created_at_utc": "2026-12-13T02:09:56.919288+00:00",
+  "decision_threshold": 0.5,
+  "files": {
+    "batch.json": "787036f982f548adb3a0e115fbd5152c1c9a213712679f07ba63dc18a80a8354",
+    "inputs.csv": "8445474ea535a31722a1ff736e28dd5231fac483d5fb71055954a975e490476d",
+    "predictions_000.csv": "b608319510da6fc9c712947607eca9fbc61443dbfa6e73d16bfffdb2f8049162",
+    "predictions_001.csv": "07aab7651c920690c226929fd1ea9f9c59299507b7b5efc7a91b07b40b42b9e3",
+    "predictions_002.csv": "77eb3dcacf7413acdedd3867aba2f60e27e690ffff180d5aeba3ab778a209acf",
+    "predictions_003.csv": "dc325a8032663b652a3f8c026bc069a463d134f5b7f063bf1739ab6dd6bcd09c",
+    "predictions_004.csv": "a5598946a40e74418b77c66777e1d2666d96bff99c5c89fd1ad835a36afc8861",
+    "predictions_005.csv": "66051ed9463e67104365a1be28eaef0d4aef9e9cf05f91ea75161de3730e11f7",
+    "predictions_006.csv": "4de36c4741fd440305a752821c5a512240de71ce5132d1b7345aaa2a2fded4cf",
+    "predictions_007.csv": "dc8547ff355dced80865efbcffa635029c2c11795ebe7fd0bc0007ed5158145f",
+    "predictions_008.csv": "792558aa11e32f4d0445187ec2d3ac7299d74022f79049017e2e81fc12973741",
+    "predictions_009.csv": "0a525d78dfd725607044f0a42081b1bfc7c34492059f111f7976960822c1be7f",
+    "review.json": "e500d365c1ee1f1ea0f80fa843b61fdef5052f282a3c374374575a3d8a745410"
+  },
+  "implementation_sha256": {
+    "baseline.py": "0ae60ebf364abebdd0ca22e2f6c82c7de97a315716add431bde635fd5aad6b4a",
+    "evaluation_statistics.py": "99fc4c3a5eee7329bfe842cb50029ee259c75ec4d7f73e0abfa0c1378b60c620",
+    "final_evaluation.py": "4e0b412d2e040a423a317e243ad5b92c7b04d606f2160df83d9e7019c911742a",
+    "final_model_review.py": "494ab7395567726fee0d094b716545b4f4e5f90b9304046a3822a66abd017035",
+    "final_model_worker.py": "5f9f199222db1daf85523c4d2983bb3fb5d3b02f9ed0631e07441e8bfc2e668f"
+  },
+  "metric_runtime": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "python": "3.12",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "models": [
+    {
+      "artifact_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d",
+      "file": "predictions_000.csv",
+      "model_id": "logistic",
+      "output_kind": "probability",
+      "sha256": "b608319510da6fc9c712947607eca9fbc61443dbfa6e73d16bfffdb2f8049162"
+    },
+    {
+      "artifact_sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a",
+      "file": "predictions_001.csv",
+      "model_id": "lasso_logistic",
+      "output_kind": "probability",
+      "sha256": "07aab7651c920690c226929fd1ea9f9c59299507b7b5efc7a91b07b40b42b9e3"
+    },
+    {
+      "artifact_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+      "file": "predictions_002.csv",
+      "model_id": "random_forest",
+      "output_kind": "probability",
+      "sha256": "77eb3dcacf7413acdedd3867aba2f60e27e690ffff180d5aeba3ab778a209acf"
+    },
+    {
+      "artifact_sha256": "dd1fbb6ee25dc0e032021b48605553930accb032fb038ec4e8deac6408a9c370",
+      "file": "predictions_003.csv",
+      "model_id": "rule_proxy",
+      "output_kind": "probability",
+      "sha256": "dc325a8032663b652a3f8c026bc069a463d134f5b7f063bf1739ab6dd6bcd09c"
+    },
+    {
+      "artifact_sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb",
+      "file": "predictions_004.csv",
+      "model_id": "l1_logistic_main",
+      "output_kind": "probability",
+      "sha256": "a5598946a40e74418b77c66777e1d2666d96bff99c5c89fd1ad835a36afc8861"
+    },
+    {
+      "artifact_sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae",
+      "file": "predictions_005.csv",
+      "model_id": "l1_logistic_interactions",
+      "output_kind": "probability",
+      "sha256": "66051ed9463e67104365a1be28eaef0d4aef9e9cf05f91ea75161de3730e11f7"
+    },
+    {
+      "artifact_sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc",
+      "file": "predictions_006.csv",
+      "model_id": "xgboost_baseline",
+      "output_kind": "probability",
+      "sha256": "4de36c4741fd440305a752821c5a512240de71ce5132d1b7345aaa2a2fded4cf"
+    },
+    {
+      "artifact_sha256": "197c2c99e1342370d11a312763584db0e805b102d7e593ce6b1def7fa4f39632",
+      "file": "predictions_007.csv",
+      "model_id": "xgboost",
+      "output_kind": "probability",
+      "sha256": "dc8547ff355dced80865efbcffa635029c2c11795ebe7fd0bc0007ed5158145f"
+    },
+    {
+      "artifact_sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+      "file": "predictions_008.csv",
+      "model_id": "tabicl_v2_fixed",
+      "output_kind": "probability",
+      "sha256": "792558aa11e32f4d0445187ec2d3ac7299d74022f79049017e2e81fc12973741"
+    },
+    {
+      "artifact_sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+      "file": "predictions_009.csv",
+      "model_id": "tabicl_v2_tuned",
+      "output_kind": "probability",
+      "sha256": "0a525d78dfd725607044f0a42081b1bfc7c34492059f111f7976960822c1be7f"
+    }
+  ],
+  "probability_class": 1,
+  "purpose": "development",
+  "reference": "logistic",
+  "review_sha256": "e500d365c1ee1f1ea0f80fa843b61fdef5052f282a3c374374575a3d8a745410",
+  "schema_version": 1,
+  "train_dataset_sha256": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+  "train_prior": 0.433203125
+}

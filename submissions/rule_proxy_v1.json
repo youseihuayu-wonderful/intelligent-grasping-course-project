@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "rule_proxy",
+  "probability_class": 1,
+  "files": {
+    "predictions": {
+      "path": "../results/rule_proxy_v1/validation_predictions.csv",
+      "sha256": "bfea9ad66e03252f7741d6d3fc6949987c9dce850f2511187d886d6cd16a0bfe"
+    },
+    "run_report": {
+      "path": "../results/rule_proxy_v1/report.json",
+      "sha256": "177bb94b513c788fd132d72522394f23c95d5cfb07685b1ba264c6ba39b0f5e6"
+    },
+    "training_code": {
+      "path": "../models/rule_proxy/train.py",
+      "sha256": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a"
+    },
+    "model_artifact": {
+      "path": "../results/rule_proxy_v1/model.joblib",
+      "sha256": "dd1fbb6ee25dc0e032021b48605553930accb032fb038ec4e8deac6408a9c370"
+    }
+  }
+}

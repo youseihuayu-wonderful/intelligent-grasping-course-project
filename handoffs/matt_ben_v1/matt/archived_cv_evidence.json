@@ -1,0 +1,680 @@
+{
+  "baseline": {
+    "candidate_order": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ],
+    "candidate_summaries": [
+      {
+        "C": 0.0001,
+        "candidate_index": 0,
+        "mean_log_loss_from_archived_6dp_only": 0.68615
+      },
+      {
+        "C": 0.0003,
+        "candidate_index": 1,
+        "mean_log_loss_from_archived_6dp_only": 0.68615
+      },
+      {
+        "C": 0.001,
+        "candidate_index": 2,
+        "mean_log_loss_from_archived_6dp_only": 0.6842959999999999
+      },
+      {
+        "C": 0.003,
+        "candidate_index": 3,
+        "mean_log_loss_from_archived_6dp_only": 0.6784123333333333
+      },
+      {
+        "C": 0.01,
+        "candidate_index": 4,
+        "mean_log_loss_from_archived_6dp_only": 0.5706223333333332
+      },
+      {
+        "C": 0.03,
+        "candidate_index": 5,
+        "mean_log_loss_from_archived_6dp_only": 0.522982
+      },
+      {
+        "C": 0.1,
+        "candidate_index": 6,
+        "mean_log_loss_from_archived_6dp_only": 0.5139613333333333
+      },
+      {
+        "C": 0.3,
+        "candidate_index": 7,
+        "mean_log_loss_from_archived_6dp_only": 0.5152513333333334
+      },
+      {
+        "C": 1.0,
+        "candidate_index": 8,
+        "mean_log_loss_from_archived_6dp_only": 0.5166719999999999
+      },
+      {
+        "C": 3.0,
+        "candidate_index": 9,
+        "mean_log_loss_from_archived_6dp_only": 0.517186
+      },
+      {
+        "C": 10.0,
+        "candidate_index": 10,
+        "mean_log_loss_from_archived_6dp_only": 0.5173719999999999
+      },
+      {
+        "C": 30.0,
+        "candidate_index": 11,
+        "mean_log_loss_from_archived_6dp_only": 0.5174283333333334
+      }
+    ],
+    "coefficient_mapping": "baseline_archived_fold_coefficients.csv",
+    "fold_records": [
+      {
+        "C_archived_6dp": "0.000100",
+        "candidate_index": 0,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.689401"
+      },
+      {
+        "C_archived_6dp": "0.000300",
+        "candidate_index": 1,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.689401"
+      },
+      {
+        "C_archived_6dp": "0.001000",
+        "candidate_index": 2,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683782"
+      },
+      {
+        "C_archived_6dp": "0.003000",
+        "candidate_index": 3,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.679658"
+      },
+      {
+        "C_archived_6dp": "0.010000",
+        "candidate_index": 4,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.566298"
+      },
+      {
+        "C_archived_6dp": "0.030000",
+        "candidate_index": 5,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.535465"
+      },
+      {
+        "C_archived_6dp": "0.100000",
+        "candidate_index": 6,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.545126"
+      },
+      {
+        "C_archived_6dp": "0.300000",
+        "candidate_index": 7,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.553369"
+      },
+      {
+        "C_archived_6dp": "1.000000",
+        "candidate_index": 8,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.557667"
+      },
+      {
+        "C_archived_6dp": "3.000000",
+        "candidate_index": 9,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.559051"
+      },
+      {
+        "C_archived_6dp": "10.000000",
+        "candidate_index": 10,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.559551"
+      },
+      {
+        "C_archived_6dp": "30.000000",
+        "candidate_index": 11,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.559698"
+      },
+      {
+        "C_archived_6dp": "0.000100",
+        "candidate_index": 0,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.685378"
+      },
+      {
+        "C_archived_6dp": "0.000300",
+        "candidate_index": 1,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.685378"
+      },
+      {
+        "C_archived_6dp": "0.001000",
+        "candidate_index": 2,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.685461"
+      },
+      {
+        "C_archived_6dp": "0.003000",
+        "candidate_index": 3,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.679483"
+      },
+      {
+        "C_archived_6dp": "0.010000",
+        "candidate_index": 4,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.576144"
+      },
+      {
+        "C_archived_6dp": "0.030000",
+        "candidate_index": 5,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.519387"
+      },
+      {
+        "C_archived_6dp": "0.100000",
+        "candidate_index": 6,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.505767"
+      },
+      {
+        "C_archived_6dp": "0.300000",
+        "candidate_index": 7,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.502520"
+      },
+      {
+        "C_archived_6dp": "1.000000",
+        "candidate_index": 8,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.501773"
+      },
+      {
+        "C_archived_6dp": "3.000000",
+        "candidate_index": 9,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.501609"
+      },
+      {
+        "C_archived_6dp": "10.000000",
+        "candidate_index": 10,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.501544"
+      },
+      {
+        "C_archived_6dp": "30.000000",
+        "candidate_index": 11,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.501530"
+      },
+      {
+        "C_archived_6dp": "0.000100",
+        "candidate_index": 0,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683671"
+      },
+      {
+        "C_archived_6dp": "0.000300",
+        "candidate_index": 1,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683671"
+      },
+      {
+        "C_archived_6dp": "0.001000",
+        "candidate_index": 2,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683645"
+      },
+      {
+        "C_archived_6dp": "0.003000",
+        "candidate_index": 3,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.676096"
+      },
+      {
+        "C_archived_6dp": "0.010000",
+        "candidate_index": 4,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.569425"
+      },
+      {
+        "C_archived_6dp": "0.030000",
+        "candidate_index": 5,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.514094"
+      },
+      {
+        "C_archived_6dp": "0.100000",
+        "candidate_index": 6,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.490991"
+      },
+      {
+        "C_archived_6dp": "0.300000",
+        "candidate_index": 7,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.489865"
+      },
+      {
+        "C_archived_6dp": "1.000000",
+        "candidate_index": 8,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.490576"
+      },
+      {
+        "C_archived_6dp": "3.000000",
+        "candidate_index": 9,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.490898"
+      },
+      {
+        "C_archived_6dp": "10.000000",
+        "candidate_index": 10,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.491021"
+      },
+      {
+        "C_archived_6dp": "30.000000",
+        "candidate_index": 11,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.491057"
+      }
+    ],
+    "precision": "Original fmt=%.6f CV CSV preserved byte-for-byte. Scores and coefficients have six decimal places; original unrounded values cannot be recovered. Archived zero coefficients cannot establish retention at tolerance 1e-8.",
+    "selected_C_previously_audited": 0.1,
+    "selection_rule": "Original unweighted arithmetic mean of three TRAIN-CV log losses; np.argmin chooses first candidate on an exact tie. The audited C is frozen, not reselected from rounded CSV values.",
+    "sha256": "573b72631d40f64c5242d3ae0d506c0daea29b52e4ebb43e8ed353acd89e4110",
+    "source": "provenance/matt_pr5_e8cc93f/source/results/l1_logistic_feature_interactions/CV_eval_baseline_2026-12-11_18-57-14.csv",
+    "timing_and_warnings": "No original CV elapsed times or raw producer warning logs supplied; not reconstructed. Prior reviewer evidence is not a producer log."
+  },
+  "interactions": {
+    "candidate_order": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ],
+    "candidate_summaries": [
+      {
+        "C": 0.0001,
+        "candidate_index": 0,
+        "mean_log_loss_from_archived_6dp_only": 0.6845866666666667
+      },
+      {
+        "C": 0.0003,
+        "candidate_index": 1,
+        "mean_log_loss_from_archived_6dp_only": 0.6845866666666667
+      },
+      {
+        "C": 0.001,
+        "candidate_index": 2,
+        "mean_log_loss_from_archived_6dp_only": 0.6842280000000001
+      },
+      {
+        "C": 0.003,
+        "candidate_index": 3,
+        "mean_log_loss_from_archived_6dp_only": 0.6689536666666666
+      },
+      {
+        "C": 0.01,
+        "candidate_index": 4,
+        "mean_log_loss_from_archived_6dp_only": 0.5618913333333333
+      },
+      {
+        "C": 0.03,
+        "candidate_index": 5,
+        "mean_log_loss_from_archived_6dp_only": 0.517033
+      },
+      {
+        "C": 0.1,
+        "candidate_index": 6,
+        "mean_log_loss_from_archived_6dp_only": 0.48142900000000005
+      },
+      {
+        "C": 0.3,
+        "candidate_index": 7,
+        "mean_log_loss_from_archived_6dp_only": 0.47838933333333333
+      },
+      {
+        "C": 1.0,
+        "candidate_index": 8,
+        "mean_log_loss_from_archived_6dp_only": 0.4877903333333333
+      },
+      {
+        "C": 3.0,
+        "candidate_index": 9,
+        "mean_log_loss_from_archived_6dp_only": 0.5006133333333332
+      },
+      {
+        "C": 10.0,
+        "candidate_index": 10,
+        "mean_log_loss_from_archived_6dp_only": 0.5108196666666667
+      },
+      {
+        "C": 30.0,
+        "candidate_index": 11,
+        "mean_log_loss_from_archived_6dp_only": 0.5151813333333334
+      }
+    ],
+    "coefficient_mapping": "interactions_archived_fold_coefficients.csv",
+    "fold_records": [
+      {
+        "C_archived_6dp": "0.000100",
+        "candidate_index": 0,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683930"
+      },
+      {
+        "C_archived_6dp": "0.000300",
+        "candidate_index": 1,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683930"
+      },
+      {
+        "C_archived_6dp": "0.001000",
+        "candidate_index": 2,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683799"
+      },
+      {
+        "C_archived_6dp": "0.003000",
+        "candidate_index": 3,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.667604"
+      },
+      {
+        "C_archived_6dp": "0.010000",
+        "candidate_index": 4,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.561411"
+      },
+      {
+        "C_archived_6dp": "0.030000",
+        "candidate_index": 5,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.536717"
+      },
+      {
+        "C_archived_6dp": "0.100000",
+        "candidate_index": 6,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.525471"
+      },
+      {
+        "C_archived_6dp": "0.300000",
+        "candidate_index": 7,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.535048"
+      },
+      {
+        "C_archived_6dp": "1.000000",
+        "candidate_index": 8,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.556676"
+      },
+      {
+        "C_archived_6dp": "3.000000",
+        "candidate_index": 9,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.579645"
+      },
+      {
+        "C_archived_6dp": "10.000000",
+        "candidate_index": 10,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.596239"
+      },
+      {
+        "C_archived_6dp": "30.000000",
+        "candidate_index": 11,
+        "fold": 0,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.602052"
+      },
+      {
+        "C_archived_6dp": "0.000100",
+        "candidate_index": 0,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.686357"
+      },
+      {
+        "C_archived_6dp": "0.000300",
+        "candidate_index": 1,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.686357"
+      },
+      {
+        "C_archived_6dp": "0.001000",
+        "candidate_index": 2,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.685410"
+      },
+      {
+        "C_archived_6dp": "0.003000",
+        "candidate_index": 3,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.669378"
+      },
+      {
+        "C_archived_6dp": "0.010000",
+        "candidate_index": 4,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.567032"
+      },
+      {
+        "C_archived_6dp": "0.030000",
+        "candidate_index": 5,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.512048"
+      },
+      {
+        "C_archived_6dp": "0.100000",
+        "candidate_index": 6,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.465679"
+      },
+      {
+        "C_archived_6dp": "0.300000",
+        "candidate_index": 7,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.453431"
+      },
+      {
+        "C_archived_6dp": "1.000000",
+        "candidate_index": 8,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.458821"
+      },
+      {
+        "C_archived_6dp": "3.000000",
+        "candidate_index": 9,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.469075"
+      },
+      {
+        "C_archived_6dp": "10.000000",
+        "candidate_index": 10,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.480895"
+      },
+      {
+        "C_archived_6dp": "30.000000",
+        "candidate_index": 11,
+        "fold": 1,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.486921"
+      },
+      {
+        "C_archived_6dp": "0.000100",
+        "candidate_index": 0,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683473"
+      },
+      {
+        "C_archived_6dp": "0.000300",
+        "candidate_index": 1,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683473"
+      },
+      {
+        "C_archived_6dp": "0.001000",
+        "candidate_index": 2,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.683475"
+      },
+      {
+        "C_archived_6dp": "0.003000",
+        "candidate_index": 3,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.669879"
+      },
+      {
+        "C_archived_6dp": "0.010000",
+        "candidate_index": 4,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.557231"
+      },
+      {
+        "C_archived_6dp": "0.030000",
+        "candidate_index": 5,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.502334"
+      },
+      {
+        "C_archived_6dp": "0.100000",
+        "candidate_index": 6,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.453137"
+      },
+      {
+        "C_archived_6dp": "0.300000",
+        "candidate_index": 7,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.446689"
+      },
+      {
+        "C_archived_6dp": "1.000000",
+        "candidate_index": 8,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.447874"
+      },
+      {
+        "C_archived_6dp": "3.000000",
+        "candidate_index": 9,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.453120"
+      },
+      {
+        "C_archived_6dp": "10.000000",
+        "candidate_index": 10,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.455325"
+      },
+      {
+        "C_archived_6dp": "30.000000",
+        "candidate_index": 11,
+        "fold": 2,
+        "historical_status": "archived completed row",
+        "log_loss_archived_6dp": "0.456571"
+      }
+    ],
+    "precision": "Original fmt=%.6f CV CSV preserved byte-for-byte. Scores and coefficients have six decimal places; original unrounded values cannot be recovered. Archived zero coefficients cannot establish retention at tolerance 1e-8.",
+    "selected_C_previously_audited": 0.3,
+    "selection_rule": "Original unweighted arithmetic mean of three TRAIN-CV log losses; np.argmin chooses first candidate on an exact tie. The audited C is frozen, not reselected from rounded CSV values.",
+    "sha256": "746c30887e9bf9ed452dac12a1dcb35048db1e95ed703e4561f93f20f18092b3",
+    "source": "provenance/matt_pr5_e8cc93f/source/results/l1_logistic_feature_interactions/CV_eval_interactions_2026-12-11_18-57-02.csv",
+    "timing_and_warnings": "No original CV elapsed times or raw producer warning logs supplied; not reconstructed. Prior reviewer evidence is not a producer log."
+  }
+}

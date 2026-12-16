@@ -1,0 +1,305 @@
+{
+  "batch_summary": {
+    "family_groups": {
+      "bottle": 4,
+      "bowl": 4,
+      "glass": 4,
+      "pen": 4,
+      "spoon": 4
+    },
+    "groups": 20,
+    "rows": 320
+  },
+  "class_support": {
+    "0": 180,
+    "1": 140
+  },
+  "concrete_final_plan_opened": false,
+  "labels_joined_after_lock_verification": true,
+  "labels_sha256": "0a8a79fd9f0304454d1d66f0028b649cce6017f99eb75ecc92ae93ed8f0d2fc0",
+  "limits": [
+    "Hashes bind reviewed bytes, not honesty, model safety, or a human review.",
+    "External custody of the expected review/lock/label commitments is required.",
+    "Deterministic 0/1 outputs are not calibrated probabilities; their probability losses are descriptive only.",
+    "Development labels are already public; this rehearsal proves plumbing, not blinded generalization.",
+    "No model selection, parameter update, threshold tuning, or retries are performed during scoring."
+  ],
+  "lock_sha256": "2060bcd6e93eed1eed0fecd8e5b9837fa38637ec6c2d62c6c722b7027d8e44cb",
+  "metrics": {
+    "constant_train_prior": {
+      "balanced_accuracy": 0.5,
+      "brier": 0.24611221313476564,
+      "confusion_matrix": [
+        [
+          180,
+          0
+        ],
+        [
+          140,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 1.0,
+      "log_loss": 0.6853517757604669,
+      "roc_auc": 0.5,
+      "undefined": {}
+    },
+    "l1_logistic_interactions": {
+      "balanced_accuracy": 0.8634920634920635,
+      "brier": 0.10780096054999504,
+      "confusion_matrix": [
+        [
+          163,
+          17
+        ],
+        [
+          25,
+          115
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.9055555555555556,
+      "log_loss": 0.33930180095286194,
+      "roc_auc": 0.9288888888888889,
+      "undefined": {}
+    },
+    "l1_logistic_main": {
+      "balanced_accuracy": 0.8420634920634921,
+      "brier": 0.12069095629105413,
+      "confusion_matrix": [
+        [
+          154,
+          26
+        ],
+        [
+          24,
+          116
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8555555555555555,
+      "log_loss": 0.3812751282270914,
+      "roc_auc": 0.9115873015873015,
+      "undefined": {}
+    },
+    "lasso_logistic": {
+      "balanced_accuracy": 0.8365079365079365,
+      "brier": 0.12207197140113843,
+      "confusion_matrix": [
+        [
+          152,
+          28
+        ],
+        [
+          24,
+          116
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8444444444444444,
+      "log_loss": 0.38456652711903505,
+      "roc_auc": 0.9097619047619048,
+      "undefined": {}
+    },
+    "logistic": {
+      "balanced_accuracy": 0.8365079365079365,
+      "brier": 0.12207150866086988,
+      "confusion_matrix": [
+        [
+          152,
+          28
+        ],
+        [
+          24,
+          116
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8444444444444444,
+      "log_loss": 0.3844738714215861,
+      "roc_auc": 0.9098412698412699,
+      "undefined": {}
+    },
+    "random_forest": {
+      "balanced_accuracy": 0.9,
+      "brier": 0.10464559348564657,
+      "confusion_matrix": [
+        [
+          162,
+          18
+        ],
+        [
+          14,
+          126
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.9,
+      "log_loss": 0.3587363528132531,
+      "roc_auc": 0.9411904761904762,
+      "undefined": {}
+    },
+    "rule_proxy": {
+      "balanced_accuracy": 0.7674603174603174,
+      "brier": 0.16209367914768535,
+      "confusion_matrix": [
+        [
+          149,
+          31
+        ],
+        [
+          41,
+          99
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8277777777777777,
+      "log_loss": 0.49700963694019873,
+      "roc_auc": 0.8646428571428572,
+      "undefined": {}
+    },
+    "tabicl_v2_fixed": {
+      "balanced_accuracy": 0.8912698412698412,
+      "brier": 0.09035410541531695,
+      "confusion_matrix": [
+        [
+          155,
+          25
+        ],
+        [
+          11,
+          129
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8611111111111112,
+      "log_loss": 0.29919365970548445,
+      "roc_auc": 0.9438095238095238,
+      "undefined": {}
+    },
+    "tabicl_v2_tuned": {
+      "balanced_accuracy": 0.8968253968253967,
+      "brier": 0.08656541585644655,
+      "confusion_matrix": [
+        [
+          157,
+          23
+        ],
+        [
+          11,
+          129
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.8722222222222222,
+      "log_loss": 0.28937563013564527,
+      "roc_auc": 0.9508730158730159,
+      "undefined": {}
+    },
+    "xgboost": {
+      "balanced_accuracy": 0.9071428571428571,
+      "brier": 0.08971377122811672,
+      "confusion_matrix": [
+        [
+          162,
+          18
+        ],
+        [
+          12,
+          128
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.9,
+      "log_loss": 0.3066675401330217,
+      "roc_auc": 0.9470238095238095,
+      "undefined": {}
+    },
+    "xgboost_baseline": {
+      "balanced_accuracy": 0.9063492063492063,
+      "brier": 0.0873570236496943,
+      "confusion_matrix": [
+        [
+          163,
+          17
+        ],
+        [
+          13,
+          127
+        ]
+      ],
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "failure_recall": 0.9055555555555556,
+      "log_loss": 0.29858692719580027,
+      "roc_auc": 0.9519444444444445,
+      "undefined": {}
+    }
+  },
+  "model_output_kinds": {
+    "constant_train_prior": "probability",
+    "l1_logistic_interactions": "probability",
+    "l1_logistic_main": "probability",
+    "lasso_logistic": "probability",
+    "logistic": "probability",
+    "random_forest": "probability",
+    "rule_proxy": "probability",
+    "tabicl_v2_fixed": "probability",
+    "tabicl_v2_tuned": "probability",
+    "xgboost": "probability",
+    "xgboost_baseline": "probability"
+  },
+  "models_trained": 0,
+  "new_simulation_trials": 0,
+  "probability_ranking_models": [
+    "constant_train_prior",
+    "l1_logistic_interactions",
+    "l1_logistic_main",
+    "lasso_logistic",
+    "logistic",
+    "random_forest",
+    "rule_proxy",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned",
+    "xgboost",
+    "xgboost_baseline"
+  ],
+  "purpose": "development",
+  "reference": "logistic",
+  "schema_version": 1,
+  "scope": "Public development rehearsal, NOT independent final evidence",
+  "status": "completed_locked_prediction_evaluation"
+}

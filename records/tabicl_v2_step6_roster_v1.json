@@ -1,0 +1,220 @@
+{
+  "automatic_baseline": "constant_train_prior",
+  "blocked_deliveries": [
+    {
+      "blocking_findings": [
+        "Entry lines 104\u2013105 save model_base twice; interaction-labelled artifact is the raw model.",
+        "Fitted raw-input encoder and interaction lifting are outside the saved models.",
+        "Both 640-row prediction exports use local ordinals and six-decimal probabilities, not canonical identities/unrounded probabilities.",
+        "No compatible run reports/manifests, complete actual environment/run provenance, or fresh-process full-validation and singleton raw-input replay."
+      ],
+      "comparison_scores_generated": false,
+      "evidence": {
+        "duplicate_pipeline_git_blob": "fd93f406e267b7309b1b5cc7e4f86aad033057b6",
+        "entry": "MM_interactions_compare.py",
+        "entry_git_blob": "7752b2a78fd2746c1bc089747dbe412409bc587a",
+        "interaction_prediction_git_blob": "890eca2f2ff8e2f34ebd7d0d817aec8ea5d737b2",
+        "raw_prediction_git_blob": "952ee220b24a643ce21b629fa1f1510ea69c1d0a"
+      },
+      "head_revision": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+      "pr": 5,
+      "preserve_selection": {
+        "interaction_C": 0.3,
+        "raw_C": 0.1
+      },
+      "recovery": "Request genuine retained fitted states and complete exports. If state is lost, a separately recorded producer refit is needed; never reconstruct original models from rounded coefficients.",
+      "roles": [
+        "L1 raw",
+        "L1 + 45 numeric interactions"
+      ],
+      "status": "blocked_missing_or_invalid_handoff"
+    },
+    {
+      "blocking_findings": [
+        "Neither fitted pipeline is published. The source only attempts to save the selected model.",
+        "The script-defined to_records transformer and module-scope training prevent the requested portable raw-dictionary replay.",
+        "Prediction headers are noncanonical and native probabilities were not promoted before export.",
+        "No compatible reports/manifests or complete actual environment/command/log/source provenance; no published fresh-process probability replay."
+      ],
+      "comparison_scores_generated": false,
+      "evidence": {
+        "baseline_prediction_git_blob": "978f2f0b1bd0ef2f3e90aa2f0e0765e4545fe02b",
+        "entry": "run_xgboost.py",
+        "entry_git_blob": "e5b2e49745b7b590fb166fabab523292031ef3b8",
+        "selected_prediction_git_blob": "29500f52bf677fd5791de4b977453b8836410840"
+      },
+      "head_revision": "8471464396e1953bf7c34ee98164e6cb8667ca24",
+      "pr": 3,
+      "preserve_selection": {
+        "baseline_candidate": 0,
+        "selected_candidate": 1
+      },
+      "recovery": "Request genuine retained complete pipelines, canonical unrounded exports, reviewed environment and actual execution/replay records; no extra CV tuning.",
+      "roles": [
+        "XGBoost baseline",
+        "XGBoost selected"
+      ],
+      "status": "blocked_missing_or_invalid_handoff"
+    }
+  ],
+  "comparison_source_revision": "61a58ccfd5920de76387bb0ac762aac4a65c7f06",
+  "created_at_utc": "2026-12-12T23:29:39.030541+00:00",
+  "eligible_model_ids": [
+    "constant_train_prior",
+    "lasso_logistic",
+    "logistic",
+    "random_forest",
+    "rule_proxy",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned"
+  ],
+  "execution_boundaries": {
+    "cv_searches_to_run": 0,
+    "final_test_access": false,
+    "historical_test_rows_to_score": 0,
+    "models_to_train": 0,
+    "new_validation_analysis": "One shared development comparison over existing predictions, including uncertainty, per-family/calibration/error diagnostics. No model/configuration/threshold reselection.",
+    "teammate_prs_to_merge": 0
+  },
+  "fixed_tabicl_role": "prespecified diagnostic; not validation-selected",
+  "forest_import": {
+    "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+    "current_branch_head_observed": "eb8ef2e1464a54ccc7120554e6fc09371ee08a9f",
+    "history_preserved": true,
+    "imported_files": {
+      "evaluation_submission.py": {
+        "archive_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7",
+        "sha256": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b",
+        "size_bytes": 15361
+      },
+      "records/random_forest_run.log": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "21be3e291e654d4a5e501f15f12aeb31096bbd35d4b042695ea944d72ff976a6",
+        "size_bytes": 4342
+      },
+      "records/sparse_rf_delivery_check.log": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "7d63910f065f32d44a64ad6805347d7b1916122e11455f31f359a35cd9df11eb",
+        "size_bytes": 481
+      },
+      "records/sparse_rf_submission_create.log": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "eaa4e2acb80e1f3a81486c308a5ea20a1dd53f5f8c946d4ad424ede90266c81e",
+        "size_bytes": 516
+      },
+      "results/random_forest_v1/artifact_hashes.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "394c673e461406b33ab1df2d6441cd9c1d3e7dd351708697f5496f400a4e3da2",
+        "size_bytes": 1419
+      },
+      "results/random_forest_v1/cv_folds.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "28e84958299eb551860d90b9606574b863a17304d42f75526518edfff84ec30a",
+        "size_bytes": 675885
+      },
+      "results/random_forest_v1/cv_progress.jsonl": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "ea2545aa5db00717100d41901919eb05a264930dc83c5a5900e789e75790b1dc",
+        "size_bytes": 73470
+      },
+      "results/random_forest_v1/cv_results.csv": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "c96d29b9e9b07309e558625389618ee1b3b335770d3be758c800b5c4774c0009",
+        "size_bytes": 2139
+      },
+      "results/random_forest_v1/cv_results.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "b8b1a41c0a0a1e980452bc869748bccdfbe7a494883974077e31231a72f1fb35",
+        "size_bytes": 59310
+      },
+      "results/random_forest_v1/models/random_forest/model.joblib": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47",
+        "size_bytes": 22267618
+      },
+      "results/random_forest_v1/models/random_forest/report.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d",
+        "size_bytes": 83816
+      },
+      "results/random_forest_v1/models/random_forest/validation_predictions.csv": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+        "size_bytes": 103077
+      },
+      "results/random_forest_v1/refit_progress.jsonl": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "f0150fe515aa5f2dcc7de81d0b3c8c8addd2df0929c58615da5c508a34871f27",
+        "size_bytes": 236
+      },
+      "results/random_forest_v1/report.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "8db894c8e706df26822cf811d2acfa8416a43c39a72ae4c160e9bb9a6e3bc7ea",
+        "size_bytes": 2158
+      },
+      "results/random_forest_v1/run_config.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "6acc8b9fa57d6c7a229c96cbdc1b002493c2ed218578004fbd6030646e0cf479",
+        "size_bytes": 3993
+      },
+      "results/random_forest_v1/selected_candidates.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "dded274a454f1d26a9af33b8515c8d39996172c3dac56b7d4e85904ea450292e",
+        "size_bytes": 9928
+      },
+      "submissions/random_forest.json": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "12807a8d003513065595b7704206edb7bb521c01ebaa663b00a219f816e21154",
+        "size_bytes": 841
+      },
+      "train_random_forest.py": {
+        "archive_revision": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+        "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4",
+        "size_bytes": 21262
+      }
+    },
+    "selection_policy": "Use the archived log-loss-selected random_forest named by the existing project documentation, not the later rerun or accuracy-selected alternative.",
+    "snapshot": "results/tabicl_v2_comparator_inputs_v1/random_forest",
+    "source_locations": {
+      "baseline.py": "baseline.py",
+      "evaluate_models.py": "evaluate_models.py",
+      "evaluation_submission.py": "results/tabicl_v2_comparator_inputs_v1/random_forest/evaluation_submission.py",
+      "evaluation_uncertainty.py": "evaluation_uncertainty.py",
+      "lasso_features.py": "lasso_features.py",
+      "pyproject.toml": "pyproject.toml",
+      "train_lasso.py": "train_lasso.py",
+      "train_random_forest.py": "results/tabicl_v2_comparator_inputs_v1/random_forest/train_random_forest.py",
+      "uv.lock": "uv.lock"
+    },
+    "training_revision": "68dd5cb237ee6642b6031bbe04ee28f7d59a43f7"
+  },
+  "primary_reference": "logistic",
+  "primary_tabicl_route": "tabicl_v2_tuned",
+  "protocol_path": "protocols/tabicl_v2_comparison_v1.json",
+  "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+  "schema_version": 1,
+  "status": "available_route_roster_frozen_full_team_comparison_incomplete",
+  "step": 6,
+  "submission_paths": [
+    "submissions/logistic_baseline_v1.json",
+    "submissions/lasso_logistic_v1.json",
+    "submissions/rule_proxy_v1.json",
+    "results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json",
+    "submissions/tabicl_v2_fixed_v1.json",
+    "submissions/tabicl_v2_tuned_v1.json"
+  ],
+  "timing_policy": {
+    "fixture_context_rows": 320,
+    "fixture_n_estimators": 8,
+    "fixture_query_rows": 5,
+    "fixture_source": "results/tabicl_v2_cv_v1/status.json:smoke_result",
+    "reuse_existing_measurements": true,
+    "timing_limits": "Historical per-method timings are not a matched-hardware speed benchmark. The registered smoke fixture is not full-TRAIN or tuned-model latency. Unmeasured fields remain null with explanations.",
+    "warm_repeat_count": 3
+  },
+  "verification_boundaries": [
+    "Source and supplied artifact identities are reviewed; this does not prove arbitrary producer history.",
+    "Blocked routes receive no shared scores; producer summary values are not substituted.",
+    "RF evidence and existing LR/LASSO references are assistant-produced, not independently authored student submissions."
+  ]
+}

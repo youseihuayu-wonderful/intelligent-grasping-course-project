@@ -1,0 +1,81 @@
+{
+  "assistance": "Assistant-produced reference experiments at the user's request, not independently authored student submissions.",
+  "candidate_count": 12,
+  "distinct_selected_pipeline_refits": 1,
+  "elapsed_s": 39.46771670000453,
+  "fold_pipeline_fits": 36,
+  "protocol_id": "sparse_rf_exploration_v2",
+  "routes": {
+    "random_forest": {
+      "report": "models/random_forest/report.json",
+      "selection": {
+        "candidate_index": 4,
+        "max_depth": 16,
+        "max_features": "sqrt",
+        "mean_cv_accuracy": 0.770454810156068,
+        "mean_cv_log_loss": 0.4807694448574072,
+        "min_samples_leaf": 1,
+        "objective": "log_loss"
+      },
+      "validation": {
+        "balanced_accuracy": 0.7811103855044521,
+        "brier": 0.13591480903967956,
+        "confusion_matrix": [
+          [
+            349,
+            48
+          ],
+          [
+            77,
+            166
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8790931989924433,
+        "log_loss": 0.4259127270903508,
+        "roc_auc": 0.8928538109898311,
+        "undefined": {}
+      },
+      "validation_accuracy": 0.8046875
+    },
+    "random_forest_accuracy": {
+      "report": "models/random_forest_accuracy/report.json",
+      "selection": {
+        "candidate_index": 4,
+        "max_depth": 16,
+        "max_features": "sqrt",
+        "mean_cv_accuracy": 0.770454810156068,
+        "mean_cv_log_loss": 0.4807694448574072,
+        "min_samples_leaf": 1,
+        "objective": "accuracy"
+      },
+      "validation": {
+        "balanced_accuracy": 0.7811103855044521,
+        "brier": 0.13591480903967956,
+        "confusion_matrix": [
+          [
+            349,
+            48
+          ],
+          [
+            77,
+            166
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "failure_recall": 0.8790931989924433,
+        "log_loss": 0.4259127270903508,
+        "roc_auc": 0.8928538109898311,
+        "undefined": {}
+      },
+      "validation_accuracy": 0.8046875
+    }
+  },
+  "status": "completed"
+}

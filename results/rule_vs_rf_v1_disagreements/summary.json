@@ -1,0 +1,56 @@
+{
+  "plan_id": "rule_proxy_v1",
+  "plan_sha256": "b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77",
+  "rf_reference": {
+    "role": "primary comparison",
+    "candidate_index": 8,
+    "predictions_sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740"
+  },
+  "rule_predictions_sha256": "bfea9ad66e03252f7741d6d3fc6949987c9dce850f2511187d886d6cd16a0bfe",
+  "validation_rows": 640,
+  "disagreements": 146,
+  "by_correct_model": {
+    "rf": 114,
+    "rule": 32
+  },
+  "by_object": {
+    "bottle": {
+      "rf": 11,
+      "rule": 5
+    },
+    "bowl": {
+      "rule": 9,
+      "rf": 17
+    },
+    "glass": {
+      "rf": 24,
+      "rule": 2
+    },
+    "pen": {
+      "rf": 37,
+      "rule": 11
+    },
+    "spoon": {
+      "rf": 25,
+      "rule": 5
+    }
+  },
+  "example_selection_rule": "the disagreement row with the largest |p_rule - p_rf|; ties broken by lowest row_index; additional examples only if chosen by the same rule",
+  "example": {
+    "row_index": 3378,
+    "trial_id": "five_object_v2.s20261121.pen_19.control_2.draw_0",
+    "target": "pen",
+    "sliding_friction": 1.2,
+    "closing_force_n": 4.0,
+    "mass_kg": 0.005,
+    "grip_margin_log": 4.58353101088461,
+    "p_rule": 0.844849474727832,
+    "p_rf": 0.1388888888888889,
+    "abs_probability_gap": 0.705960585838943,
+    "rule_decision": 1,
+    "rf_decision": 0,
+    "success": 0,
+    "correct_model": "rf"
+  },
+  "note": "A predictive disagreement is not proof of a physical failure cause."
+}

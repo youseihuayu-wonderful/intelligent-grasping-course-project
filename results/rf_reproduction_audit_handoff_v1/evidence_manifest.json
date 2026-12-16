@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "excludes_self": true,
+  "files": {
+    "evidence/franco_pr6_comment.json": "fae07d9ada0b2776a2687eb2049fae8cc664daf97765366ccdf35973c9b11011",
+    "evidence/random_forest_rerun_v1_console.txt": "4f841da29e899d076fb827870fd5798c91f7db7ed3456ba08724b29c1b4a2aae",
+    "evidence/rf_reproduction_cv_results.csv": "99bec034a380f1480d7313a3f5cbdf4dba4c0a2ad7c36581d4da6443e4b660e5",
+    "evidence/rf_reproduction_report.json": "2f7e75d07724e833b7cce603a3b83defd860fa70b515db679f25b952ad7be32b",
+    "evidence/rule_proxy_plan_3ac9025.json": "6634bf7151fbf0dbb07e37f2d8ad6fad8c026e8a02b9d5ad81a8d6e2c24ae671",
+    "evidence/rule_proxy_plan_fe92f86.json": "b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77",
+    "handoff_resolution.json": "fefa2f3cc31d6e4797a0a52d769521b6cdb408f2eaefd8dfb75145d92043b183"
+  }
+}

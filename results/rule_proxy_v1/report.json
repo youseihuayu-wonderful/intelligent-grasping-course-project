@@ -1,0 +1,254 @@
+{
+  "protocol": {
+    "fit_partition": "train",
+    "score_partition": "validation",
+    "features": [
+      "target",
+      "scale",
+      "mass_kg",
+      "sliding_friction",
+      "x_m",
+      "y_m",
+      "yaw_rad",
+      "opening_m",
+      "closing_force_n",
+      "close_trigger_m",
+      "descent_speed_m_s"
+    ],
+    "decision_threshold": 0.5,
+    "selection": "Minimum unweighted mean of three grouped TRAIN-fold log losses; ties to the lowest candidate_index",
+    "features_note": "Allowed 11-feature interface required by the shared submission schema; actual inputs are under 'features'.",
+    "seed": 5644,
+    "plan_id": "rule_proxy_v1",
+    "plan_sha256": "b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77"
+  },
+  "features": {
+    "raw_inputs": [
+      "sliding_friction",
+      "closing_force_n",
+      "mass_kg"
+    ],
+    "derived_feature": "grip_margin_log",
+    "definition": "ln(sliding_friction * closing_force_n / (mass_kg * 9.81))",
+    "g_m_s2": 9.81,
+    "fitted": {
+      "standardized": {
+        "coefficient": 0.923162401017321,
+        "intercept": -0.31294410698967723,
+        "scaler_mean": 1.1389439704305508,
+        "scaler_scale": 1.5838533962797856
+      },
+      "raw_feature": {
+        "coefficient": 0.5828584913134509,
+        "intercept": -0.9767872712853797
+      },
+      "decision_boundary": {
+        "grip_margin_log": 1.6758566373189903,
+        "grip_ratio": 5.343370519673124,
+        "meaning": "predicted_success = 1 when grip_margin_log >= boundary"
+      }
+    }
+  },
+  "audit": {
+    "counts": {
+      "train": {
+        "rows": 2560,
+        "groups": 160,
+        "successes": 1109,
+        "failures": 1451
+      },
+      "validation": {
+        "rows": 640,
+        "groups": 40,
+        "successes": 243,
+        "failures": 397
+      },
+      "test": {
+        "rows": 640,
+        "groups": 40,
+        "successes": 217,
+        "failures": 423
+      }
+    },
+    "sha256": {
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6"
+    },
+    "cv_folds": 3,
+    "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+    "historical_test_already_inspected": true
+  },
+  "code_sha256": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a",
+  "source_hashes": {
+    "protocols/rule_proxy_v1.json": "b4df73ffd7add2658eb42f7c3d1c3db182c1665cee463dae95f4a696de9c8c77",
+    "protocols/model_training_v1.json": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/rule_proxy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/rule_proxy/features.py": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4",
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "selection": {
+    "C": 3.0,
+    "candidate_index": 9,
+    "mean_cv_log_loss": 0.5992063186163405
+  },
+  "cv_results": [
+    {
+      "candidate_index": 0,
+      "C": 0.0001,
+      "fold_0_log_loss": 0.6768832520885015,
+      "fold_1_log_loss": 0.6797703902641342,
+      "fold_2_log_loss": 0.6771052201372858,
+      "mean_cv_log_loss": 0.6779196208299738,
+      "selected": false
+    },
+    {
+      "candidate_index": 1,
+      "C": 0.0003,
+      "fold_0_log_loss": 0.6653788858431253,
+      "fold_1_log_loss": 0.670302319820349,
+      "fold_2_log_loss": 0.666390501984143,
+      "mean_cv_log_loss": 0.6673572358825391,
+      "selected": false
+    },
+    {
+      "candidate_index": 2,
+      "C": 0.001,
+      "fold_0_log_loss": 0.6400178964510137,
+      "fold_1_log_loss": 0.6489950273834858,
+      "fold_2_log_loss": 0.6425983532679564,
+      "mean_cv_log_loss": 0.6438704257008186,
+      "selected": false
+    },
+    {
+      "candidate_index": 3,
+      "C": 0.003,
+      "fold_0_log_loss": 0.6135392127901768,
+      "fold_1_log_loss": 0.625547347068787,
+      "fold_2_log_loss": 0.6174104820505335,
+      "mean_cv_log_loss": 0.6188323473031657,
+      "selected": false
+    },
+    {
+      "candidate_index": 4,
+      "C": 0.01,
+      "fold_0_log_loss": 0.5982095984783585,
+      "fold_1_log_loss": 0.6102133419989866,
+      "fold_2_log_loss": 0.6025765933191759,
+      "mean_cv_log_loss": 0.603666511265507,
+      "selected": false
+    },
+    {
+      "candidate_index": 5,
+      "C": 0.03,
+      "fold_0_log_loss": 0.5948301861462062,
+      "fold_1_log_loss": 0.6057207646521463,
+      "fold_2_log_loss": 0.5992775154063439,
+      "mean_cv_log_loss": 0.5999428220682321,
+      "selected": false
+    },
+    {
+      "candidate_index": 6,
+      "C": 0.1,
+      "fold_0_log_loss": 0.5944037108999752,
+      "fold_1_log_loss": 0.6045603023316823,
+      "fold_2_log_loss": 0.5988769818461156,
+      "mean_cv_log_loss": 0.5992803316925911,
+      "selected": false
+    },
+    {
+      "candidate_index": 7,
+      "C": 0.3,
+      "fold_0_log_loss": 0.5944202453857633,
+      "fold_1_log_loss": 0.6043167620355253,
+      "fold_2_log_loss": 0.5989029266396719,
+      "mean_cv_log_loss": 0.5992133113536535,
+      "selected": false
+    },
+    {
+      "candidate_index": 8,
+      "C": 1.0,
+      "fold_0_log_loss": 0.5944446438383311,
+      "fold_1_log_loss": 0.6042439205390951,
+      "fold_2_log_loss": 0.5989310257693398,
+      "mean_cv_log_loss": 0.5992065300489221,
+      "selected": false
+    },
+    {
+      "candidate_index": 9,
+      "C": 3.0,
+      "fold_0_log_loss": 0.5944535327341849,
+      "fold_1_log_loss": 0.6042244042995744,
+      "fold_2_log_loss": 0.5989410188152624,
+      "mean_cv_log_loss": 0.5992063186163405,
+      "selected": true
+    },
+    {
+      "candidate_index": 10,
+      "C": 10.0,
+      "fold_0_log_loss": 0.59445685072111,
+      "fold_1_log_loss": 0.6042177139727126,
+      "fold_2_log_loss": 0.5989447284874845,
+      "mean_cv_log_loss": 0.5992064310604357,
+      "selected": false
+    },
+    {
+      "candidate_index": 11,
+      "C": 30.0,
+      "fold_0_log_loss": 0.5944578185799106,
+      "fold_1_log_loss": 0.6042158158892975,
+      "fold_2_log_loss": 0.5989458087641716,
+      "mean_cv_log_loss": 0.5992064810777933,
+      "selected": false
+    }
+  ],
+  "validation": {
+    "roc_auc": 0.7863451192586373,
+    "balanced_accuracy": 0.6533414186646764,
+    "failure_recall": 0.7758186397984886,
+    "brier": 0.18897643638579442,
+    "log_loss": 0.5571072002827719,
+    "confusion_matrix": [
+      [
+        308,
+        89
+      ],
+      [
+        114,
+        129
+      ]
+    ],
+    "confusion_matrix_labels": [
+      0,
+      1
+    ],
+    "undefined": {}
+  },
+  "run": {
+    "model_id": "rule_proxy",
+    "git": {
+      "revision": "fe92f861002c19763e4f26f057eed383153c5be8",
+      "tracked_changes": false
+    },
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count": 22,
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    },
+    "elapsed_seconds": 0.5412243999890052
+  },
+  "assistance": "Plan drafted with AI assistance; reviewed and owned by the student named above."
+}

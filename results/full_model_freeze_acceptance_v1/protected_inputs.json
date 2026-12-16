@@ -1,0 +1,32 @@
+{
+  "full_model_freeze_entry_sha256": "f3a459dbf305db608a592f286c1bef6015d30230928c2a2c5fdbdbd7869b9283",
+  "implementation_sha256": {
+    "baseline.py": "0ae60ebf364abebdd0ca22e2f6c82c7de97a315716add431bde635fd5aad6b4a",
+    "evaluation_statistics.py": "99fc4c3a5eee7329bfe842cb50029ee259c75ec4d7f73e0abfa0c1378b60c620",
+    "final_evaluation.py": "4e0b412d2e040a423a317e243ad5b92c7b04d606f2160df83d9e7019c911742a",
+    "final_model_review.py": "494ab7395567726fee0d094b716545b4f4e5f90b9304046a3822a66abd017035",
+    "final_model_worker.py": "5f9f199222db1daf85523c4d2983bb3fb5d3b02f9ed0631e07441e8bfc2e668f"
+  },
+  "new_model_fits": 0,
+  "new_simulation_trials": 0,
+  "private_plan_or_seed_opened": false,
+  "protected_inputs_sha256": {
+    "data/v1/cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+    "data/v1/dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "data/v1/manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "data/v1/split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "protocols/independent_test_v1/policy.json": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99"
+  },
+  "public_commitment": {
+    "condition_groups": 240,
+    "final_plan_bytes": 4001056,
+    "final_plan_sha256": "8862c4d40fbfa71d5bcf7e22ef84c574d29a53232783357cf5419ec404b8919c",
+    "pilot_plan_sha256": "ca384e9b365eddaa56c6aa09762181eeca3706773645ced3db01bed508a8f2b9",
+    "planned_attempts": 3840,
+    "policy_sha256": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+    "protocol_id": "course_independent_test_v1",
+    "schema_version": 1,
+    "status": "planned_not_collected_private_inputs_withheld"
+  },
+  "status": "passed_protected_public_input_and_implementation_snapshot"
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "model_artifact": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/xgboost_baseline/model.joblib",
+      "sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc"
+    },
+    "predictions": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/xgboost_baseline/evidence/val_predictions_xgb_baseline.csv",
+      "sha256": "30bf3521b538f72de7df7d2441276a3b7b124204a17598903c17b8c3529517e5"
+    },
+    "run_report": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/xgboost_baseline/evidence/report_xgb_baseline.json",
+      "sha256": "d1f535507dd8027d8903c3f477e389226ba3ae635904a5b70ea2a5a44c043879"
+    },
+    "training_code": {
+      "path": "../../../../../Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache/sources/xgboost_baseline/training/run_xgboost.py",
+      "sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+    }
+  },
+  "model_id": "xgboost_baseline",
+  "probability_class": 1,
+  "schema_version": 1
+}

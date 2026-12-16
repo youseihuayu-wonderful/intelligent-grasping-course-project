@@ -1,0 +1,390 @@
+{
+  "blocked_deliveries": [
+    {
+      "blocking_findings": [
+        "Entry lines 104\u2013105 save model_base twice; interaction-labelled artifact is the raw model.",
+        "Fitted raw-input encoder and interaction lifting are outside the saved models.",
+        "Both 640-row prediction exports use local ordinals and six-decimal probabilities, not canonical identities/unrounded probabilities.",
+        "No compatible run reports/manifests, complete actual environment/run provenance, or fresh-process full-validation and singleton raw-input replay."
+      ],
+      "comparison_scores_generated": false,
+      "evidence": {
+        "duplicate_pipeline_git_blob": "fd93f406e267b7309b1b5cc7e4f86aad033057b6",
+        "entry": "MM_interactions_compare.py",
+        "entry_git_blob": "7752b2a78fd2746c1bc089747dbe412409bc587a",
+        "interaction_prediction_git_blob": "890eca2f2ff8e2f34ebd7d0d817aec8ea5d737b2",
+        "raw_prediction_git_blob": "952ee220b24a643ce21b629fa1f1510ea69c1d0a"
+      },
+      "head_revision": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+      "pr": 5,
+      "preserve_selection": {
+        "interaction_C": 0.3,
+        "raw_C": 0.1
+      },
+      "recovery": "Request genuine retained fitted states and complete exports. If state is lost, a separately recorded producer refit is needed; never reconstruct original models from rounded coefficients.",
+      "roles": [
+        "L1 raw",
+        "L1 + 45 numeric interactions"
+      ],
+      "status": "blocked_missing_or_invalid_handoff"
+    },
+    {
+      "blocking_findings": [
+        "Neither fitted pipeline is published. The source only attempts to save the selected model.",
+        "The script-defined to_records transformer and module-scope training prevent the requested portable raw-dictionary replay.",
+        "Prediction headers are noncanonical and native probabilities were not promoted before export.",
+        "No compatible reports/manifests or complete actual environment/command/log/source provenance; no published fresh-process probability replay."
+      ],
+      "comparison_scores_generated": false,
+      "evidence": {
+        "baseline_prediction_git_blob": "978f2f0b1bd0ef2f3e90aa2f0e0765e4545fe02b",
+        "entry": "run_xgboost.py",
+        "entry_git_blob": "e5b2e49745b7b590fb166fabab523292031ef3b8",
+        "selected_prediction_git_blob": "29500f52bf677fd5791de4b977453b8836410840"
+      },
+      "head_revision": "8471464396e1953bf7c34ee98164e6cb8667ca24",
+      "pr": 3,
+      "preserve_selection": {
+        "baseline_candidate": 0,
+        "selected_candidate": 1
+      },
+      "recovery": "Request genuine retained complete pipelines, canonical unrounded exports, reviewed environment and actual execution/replay records; no extra CV tuning.",
+      "roles": [
+        "XGBoost baseline",
+        "XGBoost selected"
+      ],
+      "status": "blocked_missing_or_invalid_handoff"
+    }
+  ],
+  "model_order": [
+    "logistic",
+    "lasso_logistic",
+    "random_forest",
+    "rule_proxy",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned",
+    "constant_train_prior"
+  ],
+  "models": [
+    {
+      "artifact_size_bytes": 2257,
+      "balanced_accuracy": 0.7094308134050646,
+      "brier": 0.16358147344570706,
+      "candidate_budget_note": "Historical three-candidate reference, not the later 12-candidate Logistic route.",
+      "checkpoint_load_seconds": null,
+      "cv_candidates_in_source_report": 3,
+      "cv_elapsed_seconds": null,
+      "cv_log_loss": 0.5148314666931875,
+      "encoded_inputs": 15,
+      "external_pretraining": "none",
+      "failure_recall": 0.871536523929471,
+      "full_train_fit_seconds": null,
+      "hardware": null,
+      "log_loss": 0.49400918341243527,
+      "missing_resource_fields_reason": "Original reference report does not record hardware, peak RSS, or separated execution timings.",
+      "model_id": "logistic",
+      "peak_observed_rss_bytes": null,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 11,
+      "refit_worker_wall_seconds": null,
+      "retained_context_rows": null,
+      "retained_encoded_inputs": 15,
+      "roc_auc": 0.838225995376849,
+      "role": "L2 Logistic reference",
+      "route_candidate_budget": 3,
+      "source_record": "results/logistic_baseline_v1/report.json",
+      "thread_settings": null,
+      "validation_predict_seconds": null
+    },
+    {
+      "artifact_size_bytes": 2993,
+      "balanced_accuracy": 0.7135460397425133,
+      "brier": 0.1635783377612221,
+      "candidate_budget_note": null,
+      "checkpoint_load_seconds": null,
+      "cv_candidates_in_source_report": 12,
+      "cv_elapsed_seconds": 0.29969166696537286,
+      "cv_log_loss": 0.5152444230055558,
+      "encoded_inputs": 15,
+      "external_pretraining": "none",
+      "failure_recall": 0.871536523929471,
+      "full_train_fit_seconds": 0.011240249965339899,
+      "hardware": {
+        "logical_cpus": 15,
+        "machine": "arm64",
+        "platform": "macOS-26.6-arm64-arm-64bit"
+      },
+      "log_loss": 0.4941780309964766,
+      "missing_resource_fields_reason": "Peak RSS and repeated warm/singleton latency are not recorded; no ICL context is retained.",
+      "model_id": "lasso_logistic",
+      "peak_observed_rss_bytes": null,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 11,
+      "refit_worker_wall_seconds": null,
+      "retained_context_rows": null,
+      "retained_encoded_inputs": 14,
+      "roc_auc": 0.8379772159509077,
+      "role": "LASSO selector + L2 Logistic",
+      "route_candidate_budget": 12,
+      "source_record": "results/lasso_logistic_v1/report.json",
+      "thread_settings": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "validation_predict_seconds": 0.0013559589860960841
+    },
+    {
+      "artifact_size_bytes": 22267618,
+      "balanced_accuracy": 0.7917353401540359,
+      "brier": 0.13579764975369552,
+      "candidate_budget_note": "Archived log-loss route; not a new search. The accuracy-selected archive role shared this same fit and is not a second comparator.",
+      "checkpoint_load_seconds": null,
+      "cv_candidates_in_source_report": 12,
+      "cv_elapsed_seconds": 10.658352541970089,
+      "cv_log_loss": 0.48016985113668015,
+      "encoded_inputs": 15,
+      "external_pretraining": "none",
+      "failure_recall": 0.871536523929471,
+      "full_train_fit_seconds": 0.26953470904845744,
+      "hardware": {
+        "logical_cpus": 15,
+        "machine": "arm64",
+        "platform": "macOS-26.6-arm64-arm-64bit"
+      },
+      "log_loss": 0.42351435021973166,
+      "missing_resource_fields_reason": "Peak RSS and repeated warm/singleton latency are not recorded; no ICL context is retained.",
+      "model_id": "random_forest",
+      "peak_observed_rss_bytes": null,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 11,
+      "refit_worker_wall_seconds": null,
+      "retained_context_rows": null,
+      "retained_encoded_inputs": 15,
+      "roc_auc": 0.8922940572814628,
+      "role": "Archived Random Forest",
+      "route_candidate_budget": 12,
+      "source_record": "results/tabicl_v2_comparator_inputs_v1/random_forest/results/random_forest_v1/models/random_forest/report.json",
+      "thread_settings": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "validation_predict_seconds": 0.013001458952203393
+    },
+    {
+      "artifact_size_bytes": 1617,
+      "balanced_accuracy": 0.6533414186646764,
+      "brier": 0.18897643638579442,
+      "candidate_budget_note": "12 regularization settings on one prior-engineered grip-margin feature, not a plain 11-input classifier.",
+      "checkpoint_load_seconds": null,
+      "cv_candidates_in_source_report": 12,
+      "cv_elapsed_seconds": null,
+      "cv_log_loss": 0.5992063186163405,
+      "encoded_inputs": 1,
+      "external_pretraining": "none",
+      "failure_recall": 0.7758186397984886,
+      "full_train_fit_seconds": null,
+      "hardware": {
+        "cpu_count": 22,
+        "machine": "AMD64",
+        "platform": "Windows-11-10.0.26300-SP0"
+      },
+      "log_loss": 0.5571072002827719,
+      "missing_resource_fields_reason": "Only total run elapsed time is reported; separated CV/refit/prediction timings, peak RSS and effective thread counts are unrecorded.",
+      "model_id": "rule_proxy",
+      "peak_observed_rss_bytes": null,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 3,
+      "refit_worker_wall_seconds": null,
+      "retained_context_rows": null,
+      "retained_encoded_inputs": 1,
+      "roc_auc": 0.7863451192586373,
+      "role": "Physical proxy",
+      "route_candidate_budget": 12,
+      "source_record": "results/rule_proxy_v1/report.json",
+      "thread_settings": {
+        "MKL_NUM_THREADS": null,
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null
+      },
+      "validation_predict_seconds": null
+    },
+    {
+      "artifact_size_bytes": 111317862,
+      "balanced_accuracy": 0.7958505664914846,
+      "brier": 0.12795135351744363,
+      "candidate_budget_note": "Fixed candidate uses three existing folds from the shared 12-candidate search; no standalone CV wall time.",
+      "checkpoint_load_seconds": 0.12534733297070488,
+      "cv_candidates_in_source_report": 12,
+      "cv_elapsed_seconds": null,
+      "cv_log_loss": 0.46873978004860833,
+      "encoded_inputs": 15,
+      "external_pretraining": "upstream synthetic tabular data",
+      "failure_recall": 0.871536523929471,
+      "full_train_fit_seconds": 0.18245258304523304,
+      "hardware": {
+        "logical_cpus": 15,
+        "machine": "arm64",
+        "physical_cpus": 15,
+        "physical_memory_bytes": 51539607552,
+        "processor": "Apple M5 Pro",
+        "release": "25.6.0",
+        "system": "Darwin"
+      },
+      "log_loss": 0.39961435312683385,
+      "missing_resource_fields_reason": "Fit includes the separately reported checkpoint load. Registered warm/singleton timings use a separate 320-row/8-estimator smoke fixture, not these full-TRAIN model states. Upstream pretraining and checkpoint-acquisition wall cost are not measured.",
+      "model_id": "tabicl_v2_fixed",
+      "peak_observed_rss_bytes": 3067920384,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 11,
+      "refit_worker_wall_seconds": 139.74255900003482,
+      "retained_context_rows": 2560,
+      "retained_encoded_inputs": 15,
+      "roc_auc": 0.894533072114936,
+      "role": "TabICLv2 fixed (diagnostic)",
+      "route_candidate_budget": 1,
+      "source_record": "results/tabicl_v2_refit_v1/models/tabicl_v2_fixed/report.json",
+      "thread_settings": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "validation_predict_seconds": 69.32523258402944
+    },
+    {
+      "artifact_size_bytes": 111318247,
+      "balanced_accuracy": 0.8205419245161758,
+      "brier": 0.12724025404662895,
+      "candidate_budget_note": "Shared 12-candidate/36-fold search includes the fixed route; do not add its search cost twice.",
+      "checkpoint_load_seconds": 0.10625254199840128,
+      "cv_candidates_in_source_report": 12,
+      "cv_elapsed_seconds": 4757.4129175829585,
+      "cv_log_loss": 0.4676663300253723,
+      "encoded_inputs": 15,
+      "external_pretraining": "upstream synthetic tabular data",
+      "failure_recall": 0.871536523929471,
+      "full_train_fit_seconds": 0.16612979205092415,
+      "hardware": {
+        "logical_cpus": 15,
+        "machine": "arm64",
+        "physical_cpus": 15,
+        "physical_memory_bytes": 51539607552,
+        "processor": "Apple M5 Pro",
+        "release": "25.6.0",
+        "system": "Darwin"
+      },
+      "log_loss": 0.3999692986106922,
+      "missing_resource_fields_reason": "Fit includes the separately reported checkpoint load. Registered warm/singleton timings use a separate 320-row/8-estimator smoke fixture, not these full-TRAIN model states. Upstream pretraining and checkpoint-acquisition wall cost are not measured.",
+      "model_id": "tabicl_v2_tuned",
+      "peak_observed_rss_bytes": 5665931264,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 11,
+      "refit_worker_wall_seconds": 557.977100041986,
+      "retained_context_rows": 2560,
+      "retained_encoded_inputs": 15,
+      "roc_auc": 0.894844046397363,
+      "role": "TabICLv2 tuned (primary)",
+      "route_candidate_budget": 12,
+      "source_record": "results/tabicl_v2_refit_v1/models/tabicl_v2_tuned/report.json",
+      "thread_settings": {
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "validation_predict_seconds": 273.21000595903024
+    },
+    {
+      "artifact_size_bytes": null,
+      "balanced_accuracy": 0.5,
+      "brier": 0.23838882446289061,
+      "candidate_budget_note": null,
+      "checkpoint_load_seconds": null,
+      "cv_candidates_in_source_report": 0,
+      "cv_elapsed_seconds": null,
+      "cv_log_loss": null,
+      "encoded_inputs": 0,
+      "external_pretraining": "none",
+      "failure_recall": 1.0,
+      "full_train_fit_seconds": null,
+      "hardware": null,
+      "log_loss": 0.6698121072842929,
+      "missing_resource_fields_reason": "Automatic TRAIN-label mean; no serialized model, CV search, or separately measured resource execution.",
+      "model_id": "constant_train_prior",
+      "peak_observed_rss_bytes": null,
+      "raw_allowlist_count": 11,
+      "raw_inputs_used": 0,
+      "refit_worker_wall_seconds": null,
+      "retained_context_rows": null,
+      "retained_encoded_inputs": 0,
+      "roc_auc": 0.5,
+      "role": "TRAIN-prior constant",
+      "route_candidate_budget": 0,
+      "source_record": "results/tabicl_v2_comparison_v1/report.json",
+      "thread_settings": null,
+      "validation_predict_seconds": null
+    }
+  ],
+  "physical_proxy_total_run_seconds": 0.5412243999890052,
+  "primary_reference": "logistic",
+  "primary_tabicl": "tabicl_v2_tuned",
+  "resource_interpretation": [
+    "All listed timings are reused observations, not new measurements or a matched-machine benchmark.",
+    "Historical platform descriptions do not establish identical hardware; the proxy was trained on Windows.",
+    "The two TabICL full-TRAIN fits and the registered smoke use distinct context sizes and must not be conflated.",
+    "Null means unrecorded or inapplicable, not zero cost.",
+    "External synthetic pretraining and its compute are additional resources, not matched project-data training."
+  ],
+  "roster_record": "records/tabicl_v2_step6_roster_v1.json",
+  "schema_version": 1,
+  "status": "verified_available_routes_full_team_incomplete",
+  "support": {
+    "failures_0": 397,
+    "groups": 40,
+    "rows": 640,
+    "successes_1": 243
+  },
+  "timing_fixture": {
+    "checkpoint_load_seconds": 0.2639033329905942,
+    "configuration": {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    "context_rows": 320,
+    "first_prediction_seconds": 1.3307190419873223,
+    "fit_seconds": 0.2983402500394732,
+    "query_rows": 5,
+    "repeats": {
+      "singleton_seconds": {
+        "maximum": 1.2168196249986067,
+        "median": 1.2163541250047274,
+        "minimum": 1.2148250000318512,
+        "seconds": [
+          1.2148250000318512,
+          1.2163541250047274,
+          1.2168196249986067
+        ]
+      },
+      "warm_batch_seconds": {
+        "maximum": 1.2379672499955632,
+        "median": 1.2318001660169102,
+        "minimum": 1.2300236250157468,
+        "seconds": [
+          1.2379672499955632,
+          1.2318001660169102,
+          1.2300236250157468
+        ]
+      }
+    },
+    "scope": "TRAIN-only compatibility/resource smoke; no score, selection or validation claim",
+    "source": "results/tabicl_v2_cv_v1/status.json:smoke_result"
+  }
+}

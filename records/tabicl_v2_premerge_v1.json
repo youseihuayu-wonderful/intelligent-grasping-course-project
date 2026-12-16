@@ -1,0 +1,427 @@
+{
+  "base_revision_at_review": "c79050c471806051a676095b01103573e79154c8",
+  "checkout_byte_preservation": {
+    "autocrlf": true,
+    "hash_bound_text_files_checked": 349,
+    "native_windows_runtime_tested": false,
+    "status": "passed",
+    "unprotected_control_converted_to_crlf": true
+  },
+  "comparison_replay": {
+    "argv": [
+      "uv",
+      "run",
+      "--offline",
+      "--locked",
+      "python",
+      "evaluate_models.py",
+      "--submission",
+      "submissions/logistic_baseline_v1.json",
+      "--submission",
+      "submissions/lasso_logistic_v1.json",
+      "--submission",
+      "submissions/rule_proxy_v1.json",
+      "--submission",
+      "results/tabicl_v2_comparator_inputs_v1/random_forest/submissions/random_forest.json",
+      "--submission",
+      "submissions/tabicl_v2_fixed_v2.json",
+      "--submission",
+      "submissions/tabicl_v2_tuned_v2.json",
+      "--reference",
+      "logistic",
+      "--output",
+      "/var/folders/7b/d1s4j6zs5hv2lpmq_6j6tg8r0000gn/T/tabicl-v2-premerge-z3w6rr5_/comparison"
+    ],
+    "groups": 40,
+    "identical_numerical_artifacts_sha256": {
+      "bootstrap_group_weights.csv": "2e03357db8a59d3e121dd53464bb2687dbb8118f612329d61591db37ebfcb6d1",
+      "calibration_bins.json": "a527f7719e2c2041449e96f7ff6f12392b7041874e0d13a576a00167d618e5b8",
+      "comparison.csv": "310dbc21d75101c5f1696a8d0ff5900f0602606f2e59e0bd32473e90066c2966",
+      "confusion_matrices.json": "33a8ad2d33d20ae1a8e4cebe8abc78ebd144ebdfefb0b378a0d57920dd1e08af",
+      "error_summary.json": "47c5267f7ea2be1bdc827e832609da1bc0a95f1f10e2f68eec521399d2756976",
+      "errors/constant_train_prior.csv": "72606673f8767422851af6f94717dee641ac904130f6932872524bb72b7cdc82",
+      "errors/lasso_logistic.csv": "b79747398b70bf33a9acb373fc11570f95ae1983de9e7613f71339a1f42164c1",
+      "errors/logistic.csv": "37ba83ca0defc1e8851dd5e046a8825d61317373d5437c090c3a0a2f891c0daa",
+      "errors/random_forest.csv": "6d8fbaedb0067b92a65cbfcddd8c69b93a4bda7912268d1efe82de321111373c",
+      "errors/rule_proxy.csv": "24a2064008433fa812bbd0516decb303813ce30e191de01019cc8ccb866203ae",
+      "errors/tabicl_v2_fixed.csv": "4774ed6dd8ab09654cd007f002f6c3551df5b9709f4fc20070d6af98ddd5223d",
+      "errors/tabicl_v2_tuned.csv": "9388c775544f063579c3eb941afb1f144d8ee4f9789b3c3b08d7ea36e9a0f313",
+      "family_metrics.json": "c7faf22a980eba8346e3823968b95674a359a76609d7c5b6ee13d17442ce8ec0",
+      "predictions/constant_train_prior.csv": "dc1459682553b82261f71e13da9a4490a0a2d17c4a36ec5475d29f51d128e109",
+      "predictions/lasso_logistic.csv": "b88fdfb47330ef4cfaa6a39f7b9a1c96d5a0c9c675d2df8cf7cd59d63b014566",
+      "predictions/logistic.csv": "2a7a371c967181ea2462131dd9c239061ae453c8b0f7aa28a2380c3b43c4c36f",
+      "predictions/random_forest.csv": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740",
+      "predictions/rule_proxy.csv": "2868a994950d7c2dc42447dc4f4fcfee509a168c53ad797fc7c94c89d60cf572",
+      "predictions/tabicl_v2_fixed.csv": "eb0400f749671e9c0c223a51c6f8aa9b4524da8b5481a417d1cd94d798907868",
+      "predictions/tabicl_v2_tuned.csv": "834e28e2c5ac7f80ce3c1746f6b37ddb88f7c5527d9fc14fa96a48150e223e87",
+      "summary.md": "0df9dfdfec6374f6e333aac2029ab15f4eab89adc843810814a043cd0376b64c",
+      "uncertainty.json": "8281fd1964becd4623e3e2ea2df26492854114aa3759e53b7636ad7cbe3851b3"
+    },
+    "new_model_fits": 0,
+    "new_model_predictions": 0,
+    "paired_resamples": 2000,
+    "root_environment_has_torch_or_tabicl": false,
+    "routes_with_prior": 7,
+    "rows": 640,
+    "submissions": 6,
+    "temporary_output": true,
+    "unchanged_shared_implementation_sha256": {
+      "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+      "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+    }
+  },
+  "current_delivery": {
+    "manifests": {
+      "fixed": "submissions/tabicl_v2_fixed_v2.json",
+      "tuned": "submissions/tabicl_v2_tuned_v2.json"
+    },
+    "model_predictions_and_training_code_hashes_unchanged": true,
+    "original_source_hashes": {
+      "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+      "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+      "environments/tabicl_v2/pyproject.toml": "89f6287e704878851d234374a4212a0f63eecbd6cfd21477ee13d6a309cff7db",
+      "environments/tabicl_v2/uv.lock": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+      "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+      "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+      "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+      "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/tabicl_v2/__init__.py": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6",
+      "models/tabicl_v2/config.py": "3b601d3040ca6b25ddd4f4f26dba954e16af5a63c70a122c18c6ed02f6b773d5",
+      "models/tabicl_v2/cv.py": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2",
+      "models/tabicl_v2/execution.py": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70",
+      "models/tabicl_v2/pipeline.py": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c",
+      "models/tabicl_v2/train.py": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a",
+      "models/tabicl_v2/worker.py": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f",
+      "protocols/tabicl_v2_comparison_v1.json": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+      "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+      "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+    },
+    "original_v1_manifests_and_experiment_outputs_unchanged": true,
+    "release_assets": [
+      {
+        "asset_digest_matches": true,
+        "name": "tabicl_v2_fixed_v1_model.zip",
+        "sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722",
+        "size_bytes": 111317862
+      },
+      {
+        "asset_digest_matches": true,
+        "name": "tabicl_v2_tuned_v1_model.zip",
+        "sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9",
+        "size_bytes": 111318247
+      }
+    ],
+    "source_archive": "results/tabicl_v2_training_source_v1",
+    "source_files": 18
+  },
+  "current_source_guards": {
+    "result": {
+      "historical_source_mismatch_rejected": true,
+      "new_course_data_fits": 0,
+      "new_predictions": 0,
+      "status": "passed",
+      "symlinked_refit_output_rejected": true
+    },
+    "stdin_python": "import json\nfrom pathlib import Path\nfrom models.tabicl_v2.config import load_plan, preflight, ROOT\nfrom models.tabicl_v2.cv import load_cv_run\nfrom models.tabicl_v2.train import run\nimport tempfile\nplan = load_plan()\n_, evidence = preflight(plan)\ntry:\n    load_cv_run(ROOT / 'results/tabicl_v2_cv_v1', plan, evidence)\nexcept ValueError as error:\n    assert 'source, protocol, data, checkpoint, environment or hardware differs' in str(error)\nelse:\n    raise AssertionError('Corrected source must not silently reuse historical CV')\nwith tempfile.TemporaryDirectory() as directory:\n    alias = Path(directory) / 'cv-alias'\n    alias.symlink_to(ROOT / 'results/tabicl_v2_cv_v1', target_is_directory=True)\n    try:\n        run(alias / 'models', refit_from=ROOT / 'results/tabicl_v2_cv_v1')\n    except ValueError as error:\n        assert 'source CV directory' in str(error)\n    else:\n        raise AssertionError('Symlinked output must not enter its source CV')\n    assert not (ROOT / 'results/tabicl_v2_cv_v1/models').exists()\nprint(json.dumps({'status':'passed','historical_source_mismatch_rejected':True,'symlinked_refit_output_rejected':True,'new_course_data_fits':0,'new_predictions':0}))\n"
+  },
+  "fixes": [
+    "Require the full platform-specific locked Torch version; reject CUDA/other builds that only share its public version.",
+    "An explicitly requested real-checkpoint test fails when prerequisites are absent instead of silently skipping.",
+    "Reject resolved refit destinations inside their source CV directory before any preflight, fitting or output creation.",
+    "Preserve exact source, dependency, protocol, manifest and experiment-output bytes under automatic line-ending conversion."
+  ],
+  "historical_audits": {
+    "step4": {
+      "artifact_count": 227,
+      "checkout_revision": "8b4b106fb71de713f025fbca71bf299fca78db58",
+      "maximum_recomputed_log_loss_difference": 0.0,
+      "prediction_rows_checked": 30720,
+      "protected_inputs_unchanged": 10,
+      "recorded_audit_program_sha256": "ce73313b39f073c23bbce17a0f18db6e9743c239ce371851d95f9fe60a52aaea",
+      "seconds": 0.7060672919615172,
+      "status": "passed"
+    },
+    "step5": {
+      "accepted_submissions": 2,
+      "bundle_components_hash_verified": true,
+      "checkout_revision": "8b4b106fb71de713f025fbca71bf299fca78db58",
+      "protected_inputs_unchanged": 10,
+      "recorded_audit_program_sha256": "2cd75066b36012ee82d42fc7b7c861b8491fc5c6b1cbc2fbea65466bfed6b8ef",
+      "reported_metrics_recomputed_exactly": true,
+      "seconds": 0.88351012498606,
+      "status": "passed",
+      "stored_context_matches_complete_TRAIN": true,
+      "unchanged_cv_artifacts": 227,
+      "validation_rows_checked": 1280
+    },
+    "step6": {
+      "bound_output_hashes_checked": 22,
+      "calibration_bins_checked": 70,
+      "checkout_revision": "8b4b106fb71de713f025fbca71bf299fca78db58",
+      "error_rows_checked": 1113,
+      "family_model_checks": 35,
+      "model_rows_checked": 4480,
+      "paired_group_draws_checked": 2000,
+      "protected_inputs_checked": 10,
+      "recorded_audit_program_sha256": "401c04ecd66a0cf8ad93f78dab12d4854e1b65165dca9be7d4a163c34b6b52f3",
+      "seconds": 1.0106010420131497,
+      "status": "passed"
+    }
+  },
+  "limits": [
+    "Native execution was verified on macOS arm64 only. Linux/Windows Torch-build logic and Git CRLF conversion were tested, not native runtime compatibility.",
+    "The real-checkpoint regression uses small synthetic contexts; full 36-fold fitting and 640-row neural prediction were not repeated. Frozen historical predictions, bundle components and earlier replay evidence were re-audited.",
+    "The original CV is intentionally rejected by the corrected runner because its source identity changed. Reproduce historical v1 with its original checkout; do not weaken the source gate or relabel old results.",
+    "GitHub reported no CI check runs at the initial inspection. Local tests are not an external CI certification.",
+    "Full-team L1/XGBoost acceptance, joint model freeze and the independent final test remain incomplete.",
+    "No main-branch merge or private final-test access was performed."
+  ],
+  "parent_revision": "8b4b106fb71de713f025fbca71bf299fca78db58",
+  "preflight": {
+    "baseline": {
+      "counts": {
+        "test": {
+          "failures": 423,
+          "groups": 40,
+          "rows": 640,
+          "successes": 217
+        },
+        "train": {
+          "failures": 1451,
+          "groups": 160,
+          "rows": 2560,
+          "successes": 1109
+        },
+        "validation": {
+          "failures": 397,
+          "groups": 40,
+          "rows": 640,
+          "successes": 243
+        }
+      },
+      "cv_folds": 3,
+      "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+      "historical_test_already_inspected": true,
+      "sha256": {
+        "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+        "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+        "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+        "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+      }
+    },
+    "method": {
+      "candidates": [
+        {
+          "n_estimators": 8,
+          "softmax_temperature": 0.7
+        },
+        {
+          "n_estimators": 8,
+          "softmax_temperature": 0.9
+        },
+        {
+          "n_estimators": 8,
+          "softmax_temperature": 1.1
+        },
+        {
+          "n_estimators": 8,
+          "softmax_temperature": 1.3
+        },
+        {
+          "n_estimators": 16,
+          "softmax_temperature": 0.7
+        },
+        {
+          "n_estimators": 16,
+          "softmax_temperature": 0.9
+        },
+        {
+          "n_estimators": 16,
+          "softmax_temperature": 1.1
+        },
+        {
+          "n_estimators": 16,
+          "softmax_temperature": 1.3
+        },
+        {
+          "n_estimators": 32,
+          "softmax_temperature": 0.7
+        },
+        {
+          "n_estimators": 32,
+          "softmax_temperature": 0.9
+        },
+        {
+          "n_estimators": 32,
+          "softmax_temperature": 1.1
+        },
+        {
+          "n_estimators": 32,
+          "softmax_temperature": 1.3
+        }
+      ],
+      "evidence": {
+        "checkpoint": {
+          "fingerprint": {
+            "device": 16777229,
+            "inode": 17001106,
+            "mtime_ns": 1797103312640773989,
+            "size": 110368038
+          },
+          "path": "environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+          "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0"
+        },
+        "data_audit": {
+          "counts": {
+            "test": {
+              "failures": 423,
+              "groups": 40,
+              "rows": 640,
+              "successes": 217
+            },
+            "train": {
+              "failures": 1451,
+              "groups": 160,
+              "rows": 2560,
+              "successes": 1109
+            },
+            "validation": {
+              "failures": 397,
+              "groups": 40,
+              "rows": 640,
+              "successes": 243
+            }
+          },
+          "cv_folds": 3,
+          "cv_index_space": "global CSV IDs remapped to TRAIN-local indices",
+          "historical_test_already_inspected": true,
+          "sha256": {
+            "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+            "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+            "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+            "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93"
+          }
+        },
+        "environment_lock_sha256": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+        "platform": {
+          "logical_cpus": 15,
+          "machine": "arm64",
+          "physical_cpus": 15,
+          "physical_memory_bytes": 51539607552,
+          "processor": "Apple M5 Pro",
+          "release": "25.6.0",
+          "system": "Darwin"
+        },
+        "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+        "source_hashes": {
+          "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+          "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+          "environments/tabicl_v2/pyproject.toml": "89f6287e704878851d234374a4212a0f63eecbd6cfd21477ee13d6a309cff7db",
+          "environments/tabicl_v2/uv.lock": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+          "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+          "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+          "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+          "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "models/tabicl_v2/__init__.py": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6",
+          "models/tabicl_v2/config.py": "2c350f4239f05247aad2b7963767c4632df38287526e45025cf14bee7c2fc2cd",
+          "models/tabicl_v2/cv.py": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2",
+          "models/tabicl_v2/execution.py": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70",
+          "models/tabicl_v2/pipeline.py": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c",
+          "models/tabicl_v2/train.py": "70f6fad752846bccb508a908d260c3ce5e4788f456c0bf21908944617c8e80fc",
+          "models/tabicl_v2/worker.py": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f",
+          "protocols/tabicl_v2_comparison_v1.json": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+          "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+          "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+        },
+        "tabicl_source": {
+          "url": "https://github.com/soda-inria/tabicl.git",
+          "vcs_info": {
+            "commit_id": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+            "requested_revision": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+            "vcs": "git"
+          }
+        },
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1"
+        },
+        "versions": {
+          "cloudpickle": "3.1.3",
+          "einops": "0.8.2",
+          "huggingface-hub": "2.7.0",
+          "joblib": "1.6.0",
+          "narwhals": "2.29.0",
+          "numpy": "2.5.0",
+          "psutil": "7.2.2",
+          "python": "3.12.12",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "tabicl": "2.2.1",
+          "threadpoolctl": "3.8.0",
+          "torch": "2.9.1"
+        }
+      },
+      "protocol_id": "tabicl_v2_comparison_v1",
+      "status": "validated_not_fitted"
+    }
+  },
+  "recorded_at_utc": "2026-12-13T01:25:55.652477+00:00",
+  "schema_version": 1,
+  "scope": "Premerge software and delivery verification, not a new fitted experiment or an independent final test. Tested content is identified by hashes, not falsely attributed to the parent revision.",
+  "status": "passed_premerge_checks_full_team_experiment_still_incomplete",
+  "tested_worktree_files_sha256": {
+    ".gitattributes": "9f502e486bc9e6f4725aaae229f592d17e5918c0d02b91e0d119f33bcf1df7aa",
+    "environments/tabicl_v2/README.md": "e318749f2dd614c413cebac47a109a1fe6dd8689d2868c1152d4d2a0f872ba34",
+    "models/tabicl_v2/config.py": "2c350f4239f05247aad2b7963767c4632df38287526e45025cf14bee7c2fc2cd",
+    "models/tabicl_v2/train.py": "70f6fad752846bccb508a908d260c3ce5e4788f456c0bf21908944617c8e80fc",
+    "results/tabicl_v2_training_source_v1/baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "results/tabicl_v2_training_source_v1/data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+    "results/tabicl_v2_training_source_v1/environments/tabicl_v2/pyproject.toml": "89f6287e704878851d234374a4212a0f63eecbd6cfd21477ee13d6a309cff7db",
+    "results/tabicl_v2_training_source_v1/environments/tabicl_v2/uv.lock": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+    "results/tabicl_v2_training_source_v1/evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "results/tabicl_v2_training_source_v1/evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+    "results/tabicl_v2_training_source_v1/evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "results/tabicl_v2_training_source_v1/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/__init__.py": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/config.py": "3b601d3040ca6b25ddd4f4f26dba954e16af5a63c70a122c18c6ed02f6b773d5",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/cv.py": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/execution.py": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/pipeline.py": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/train.py": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a",
+    "results/tabicl_v2_training_source_v1/models/tabicl_v2/worker.py": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f",
+    "results/tabicl_v2_training_source_v1/protocols/tabicl_v2_comparison_v1.json": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+    "results/tabicl_v2_training_source_v1/pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "results/tabicl_v2_training_source_v1/source_manifest.json": "5042ab09753df1433ccef90c9528340826cb4e2d4137df285cfb02467a265f2e",
+    "results/tabicl_v2_training_source_v1/uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+    "submissions/tabicl_v2_fixed_v2.json": "90c165288978af67adaea8728daf3f3b2d4dacef7fc7155a7c44b75cd48c5db6",
+    "submissions/tabicl_v2_tuned_v2.json": "12abd17e9c515e2cbb80c5d2a105157135c2fe71a4242175454911da0e25fe20",
+    "tests/test_tabicl_config.py": "6ee03f8b53c97966d8a266748d152c4f73e0bcad7bdf09dc2f38e0c0c7ff7fcf",
+    "tests/test_tabicl_cv.py": "cf1060999687e59b424c282e82a840c675dc810900e6501dff43decaa84046cd",
+    "tests/test_tabicl_pipeline.py": "35d400aa1dc88ceb276fe86b74f3ad7f1a9d85ff562a5063e70c64c0f535b6ad"
+  },
+  "tests": {
+    "method": {
+      "command": "TABICL_REAL_CHECKPOINT_TESTS=1 uv run --offline --locked --project environments/tabicl_v2 python -m unittest discover -s tests -p \"test_tabicl_*.py\" -v",
+      "passed": 46,
+      "seconds": 8.011,
+      "skipped": 0
+    },
+    "shared": {
+      "command": "uv run --offline --locked python -",
+      "passed": 44,
+      "seconds": 0.692,
+      "skipped": 0,
+      "stdin_python": "import sys, unittest\npatterns = ('test_baseline.py', 'test_data_access.py', 'test_evaluation_submission.py', 'test_evaluate_models.py', 'test_evaluation_uncertainty.py')\nsuite = unittest.TestSuite(unittest.defaultTestLoader.discover('tests', pattern=pattern) for pattern in patterns)\nresult = unittest.TextTestRunner(verbosity=2).run(suite)\nraise SystemExit(not result.wasSuccessful())\n"
+    }
+  },
+  "verification_log": {
+    "path": "records/tabicl_v2_premerge_v1.log",
+    "sha256": "122a28a53377b7ebc0da0ad0f381c54b268009df1cf9589ed84c87aca5150079"
+  }
+}

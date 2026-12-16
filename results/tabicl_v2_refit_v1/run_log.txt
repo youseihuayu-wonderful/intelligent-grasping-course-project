@@ -1,0 +1,7 @@
+reusing verified TRAIN-CV evidence from results/tabicl_v2_cv_v1
+selected candidate 9; mean CV log loss 0.467666330025
+starting models/tabicl_v2_fixed
+completed models/tabicl_v2_fixed in 139.743s
+starting models/tabicl_v2_tuned
+completed models/tabicl_v2_tuned in 557.977s
+completed refit; outputs in /private/tmp/intelligent-grasping-tabicl-v2-plan/results/tabicl_v2_refit_v1

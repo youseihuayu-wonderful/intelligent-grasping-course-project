@@ -1,4 +1,4 @@
-"""Compatibility API for paired whole-condition uncertainty on VALIDATION."""
+"""Paired whole-condition uncertainty on VALIDATION using the shared statistics."""
 from __future__ import annotations
 
 from evaluation_statistics import METRICS, condition_bootstrap

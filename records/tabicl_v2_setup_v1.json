@@ -1,0 +1,226 @@
+{
+  "candidates": [
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 8,
+      "softmax_temperature": 1.3
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 16,
+      "softmax_temperature": 1.3
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 0.7
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 0.9
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 1.1
+    },
+    {
+      "n_estimators": 32,
+      "softmax_temperature": 1.3
+    }
+  ],
+  "checkpoint": {
+    "deserialized": false,
+    "local_verification": "passed",
+    "path": "environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+    "repository": "jingang/TabICL",
+    "revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+    "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+    "size_bytes": 110368038
+  },
+  "checks": {
+    "all_12_configurations_accepted_by_constructor": true,
+    "all_protected_inputs_unchanged": true,
+    "frozen_data_hashes_match": true,
+    "no_cuda_packages_in_lock": true,
+    "pinned_source_revision_match": true,
+    "shared_core_versions_match": true,
+    "shared_fold_group_isolation": true
+  },
+  "command_log": {
+    "path": "records/tabicl_v2_setup_v1.log",
+    "sha256": "c5848439d9b4f5647cd13499efb4b7b71edb31e73904984f363a665d10ba23bf"
+  },
+  "environment_lock_sha256": "6a92a9d62ec5a93fd00be8d58bf37219ade6d36ec9c91aeae4d71fe8d9571f6f",
+  "execution": {
+    "checkpoint_downloaded": true,
+    "cv_search_executed": false,
+    "estimator_fit_calls": 0,
+    "prediction_calls": 0,
+    "private_final_access": false,
+    "runtime_platforms_verified": [
+      "darwin-arm64"
+    ]
+  },
+  "fold_support": [
+    {
+      "fit_groups": 107,
+      "fit_rows": 1712,
+      "held_out_groups": 53,
+      "held_out_rows": 848
+    },
+    {
+      "fit_groups": 107,
+      "fit_rows": 1712,
+      "held_out_groups": 53,
+      "held_out_rows": 848
+    },
+    {
+      "fit_groups": 106,
+      "fit_rows": 1696,
+      "held_out_groups": 54,
+      "held_out_rows": 864
+    }
+  ],
+  "future_smoke_fixture": {
+    "construction_checked": true,
+    "context_group_ids": [
+      "group_02058bf064e615e44e36c6b51ea2c2c1abc9a4ee7b38aa3b761898f38eb18ad9",
+      "group_051083093fdea6fc2c7441e3abcc1987e60d5c4638c1e8f5005cdb392f705481",
+      "group_064d51e536d13f6370fa636c4341ddbf0aa32cc5f9bf4ab79f4c3c5c13c6a0ce",
+      "group_0ac766be283b76338644904d024639675e7f8934045763f88eb1468d062fa975",
+      "group_11540bd1b821c5b8b508e85953a0f6f02d627fb14537a2530e8ab423f639082e",
+      "group_1471cc236349a68015510ec5a492139e215eefc685e88c3fdc0fe5e7fd338f31",
+      "group_15c37a4b3ddaf9bb17ec268c0d35437f85ff7a6eeffd93a49616adffe743cf9f",
+      "group_16b44bc2ed54ef9b911a827b95946a050ebf8b3d82bb41b71012b2a1041f9219",
+      "group_1cb39d890e7ba5399bc1ec17445e596c3b4c28f214735b1f4869b797872be474",
+      "group_1e8159d59636a65bd8c84cb1f7a0ed399ec0a35342c858c26420f9b235d59fa9",
+      "group_206f40b5b4161f12aed6fc9537eb36b0019ba1d94ce2752374bc9cbe69bcadc9",
+      "group_21a130283a6a65d37ac8f3ab4d9abfba7f976ea32999e4b696f77c80f54c5b39",
+      "group_220410a5bd5ad1e059d688bab15db65d745635f5d94e4d1b0cb302f34b62b589",
+      "group_2273b715edfd2ba2beeefc4c3eee931cfef6302503ec0d4b7acad0f7c40a6866",
+      "group_287c9f28acf3de5b4e91aaf5d60820c585d811e4ef9cfe6ec07761c771721851",
+      "group_2975a6f30a0f321e0bb2ee18a956e37b6053d8fa237187b67298cda568baa026",
+      "group_2abb2a11719a16af76105cc52799ad6b2cfa1c421853d473029a44b8843d9641",
+      "group_33b6603dc5247b71b248f80d5a9fe698c6c9fa854b91e2177189310147846b1c",
+      "group_351bcf6edd32741895a93ed7335526d56e441d99c03fcf190bd2745061816ba8",
+      "group_39cba7965843c197801c5c005cef8e716ae72eece8a3d0729ea7b11637d266e1"
+    ],
+    "context_has_both_classes": true,
+    "context_rows": 320,
+    "executed": false,
+    "query_train_local_indices": [
+      512,
+      0,
+      1600,
+      2048,
+      1056
+    ]
+  },
+  "installed_packages": {
+    "Jinja2": "3.1.6",
+    "MarkupSafe": "3.0.4",
+    "PyYAML": "6.0.4",
+    "anyio": "4.16.0",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.3",
+    "einops": "0.8.2",
+    "filelock": "4.5.2",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "hf-xet": "1.8.2",
+    "httpcore2": "2.18.1",
+    "httpx2": "2.18.1",
+    "huggingface_hub": "2.7.0",
+    "idna": "3.22",
+    "joblib": "1.6.0",
+    "mpmath": "1.3.0",
+    "narwhals": "2.29.0",
+    "networkx": "3.7",
+    "numpy": "2.5.0",
+    "packaging": "26.4",
+    "psutil": "7.2.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "setuptools": "84.2.1",
+    "sympy": "1.14.0",
+    "tabicl": "2.2.1",
+    "threadpoolctl": "3.8.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.9.1",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typing_extensions": "4.16.0"
+  },
+  "limitations": [
+    "No model forward pass, preprocessing fit, context adaptation or predictive smoke was run.",
+    "Constructor compatibility does not establish inference correctness.",
+    "Linux and Windows have locked dependencies, not executed runtime verification.",
+    "Resource caps and query/replay tolerances are declarations for the future runner, not enforced by Step 1."
+  ],
+  "platform": {
+    "machine": "arm64",
+    "python": "3.12.12",
+    "system": "Darwin"
+  },
+  "protected_input_sha256": {
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "data/v1/cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+    "data/v1/dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "data/v1/manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "data/v1/split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "data_access.py": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22",
+    "protocols/independent_test_v1/final_commitment.json": "e4c9652d354db20ea603b9d0f25ad0dfd99ba5f4e00258f448a138111b3e5cb3",
+    "protocols/model_training_v1.json": "a6f61ea220a0742922f8a58d16b8c9e9357a7319a286d3b34066298107145156",
+    "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "protocol_id": "tabicl_v2_comparison_v1",
+  "protocol_sha256": "82d331d7d167d6d0697080122ed32de3f428a210e108b2448a6649ed945413b4",
+  "schema_version": 1,
+  "scope": "Step 1 environment/protocol/checkpoint verification only",
+  "tabicl_source": {
+    "url": "https://github.com/soda-inria/tabicl.git",
+    "vcs_info": {
+      "commit_id": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+      "requested_revision": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+      "vcs": "git"
+    }
+  },
+  "verification_commands": [
+    {
+      "command": "uv lock --check --project environments/tabicl_v2",
+      "result": "passed"
+    },
+    {
+      "command": "uv pip check --python environments/tabicl_v2/.venv/bin/python",
+      "result": "passed; 33 installed packages compatible"
+    },
+    {
+      "command": "uv run --offline --locked --project environments/tabicl_v2 python baseline.py --validate-only",
+      "result": "passed; frozen v1 structural validation only"
+    }
+  ],
+  "verification_scope": "Additional in-process checks inspected package/source identities, checkpoint bytes, 12 constructor configurations, frozen group folds, and the future smoke fixture without fitting or predicting.",
+  "verified_at_utc": "2026-12-12T19:26:02.027274+00:00"
+}

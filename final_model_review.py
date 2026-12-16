@@ -1,26 +1,17 @@
-"""Custodian-reviewed joblib inference, not a safe loader for arbitrary submissions.
+"""Explicitly trusted reviewed inference, never a sandbox for pickle/user code.
 
-The externally retained registry SHA identifies the custodian's authorization to
-execute every listed artifact. A matching hash is NOT safety certification:
-joblib/pickle can execute code while loading, and reviewed custom transformers
-can execute code while predicting. Only Python joblib artifacts are supported.
-The custodian must review their complete source/import dependency closure and
-pin any additional installed distributions in ``environment``. ``source_files``
-is the reviewed source inventory, not an automatically discovered dependency
-closure or an import sandbox; Python's existing trusted import path is used.
-Reviewed source/import locations must remain custodian-controlled throughout
-loading and inference; source hashes do not freeze Python's import machinery.
-Artifact and source paths are relative to the explicit ``model_root``.
-
-All registry, source, artifact, and environment checks finish for ALL entries
-before ANY deserialization. Files beneath the root are opened without following
-symlinks, and deserialization uses the exact checked bytes, never a reopened path.
-The explicit root's ancestors belong to the caller's trusted filesystem boundary.
+Schema 1 retains native joblib behavior. Schema 2 runs each model in its pinned
+interpreter, after every entry's files and runtime have passed preflight. Checked
+regular artifact/source descriptors are retained until the reviewed models are
+released; children rehash them and import only private copies of reviewed source.
+Large bundles are not copied into parent memory. Runtime installations and the
+root's ancestors remain within the custodian-controlled filesystem boundary.
+An externally authorized registry hash is required; hashing is not source review.
 """
 from __future__ import annotations
 
 from collections.abc import Mapping
-from contextlib import contextmanager
+from contextlib import contextmanager, ExitStack
 import hashlib
 from importlib import metadata
 import io
@@ -28,8 +19,12 @@ import json
 import os
 from pathlib import Path
 import re
+import signal
 import stat
 import sys
+import subprocess
+import tempfile
+import threading
 
 import joblib
 import numpy as np
@@ -101,9 +96,11 @@ def _directory(path, description: str):
         os.close(descriptor)
 
 
-def _read_file(directory: int, parts: tuple[str, ...], description: str) -> bytes:
-    """Read a regular file through directory descriptors; never follow a symlink."""
+@contextmanager
+def _open_file(directory: int, parts: tuple[str, ...], description: str):
+    """Retain a regular file through no-follow directory-descriptor traversal."""
     current = os.dup(directory)
+    descriptor = None
     try:
         for part in parts[:-1]:
             following = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW,
@@ -112,14 +109,34 @@ def _read_file(directory: int, parts: tuple[str, ...], description: str) -> byte
             current = following
         descriptor = os.open(parts[-1], os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK,
                              dir_fd=current)
-        with os.fdopen(descriptor, "rb") as stream:
-            if not stat.S_ISREG(os.fstat(stream.fileno()).st_mode):
-                raise ValueError(f"{description} must be a regular file")
-            return stream.read()
+        if not stat.S_ISREG(os.fstat(descriptor).st_mode):
+            raise ValueError(f"{description} must be a regular file")
+        os.close(current)
+        current = None
+        yield descriptor
     except OSError as error:
         raise ValueError(f"{description} is unreadable, a symlink, or an unsafe path") from error
     finally:
-        os.close(current)
+        if descriptor is not None:
+            os.close(descriptor)
+        if current is not None:
+            os.close(current)
+
+
+def _read_file(directory: int, parts: tuple[str, ...], description: str) -> bytes:
+    """Read the exact no-follow regular file, without reopening its pathname."""
+    with _open_file(directory, parts, description) as descriptor:
+        with os.fdopen(os.dup(descriptor), "rb") as stream:
+            return stream.read()
+
+
+def _descriptor_hash(descriptor: int) -> str:
+    digest = hashlib.sha256()
+    offset = 0
+    while chunk := os.pread(descriptor, 1024 * 1024, offset):
+        digest.update(chunk)
+        offset += len(chunk)
+    return digest.hexdigest()
 
 
 def _registry(content: bytes) -> dict:
@@ -184,6 +201,194 @@ def _interface(model, model_id: str, output_kind: str) -> None:
         _binary_classes(model, model_id)
 
 
+class _WorkerModel:
+    """Own checked descriptors; release them explicitly or with the model object."""
+
+    classes_ = np.asarray([0, 1])
+
+    def __init__(self, entry, files, resources):
+        self.entry = entry
+        self.files = files
+        self.resources = resources
+        self.lock = threading.Lock()
+
+    def close(self):
+        with self.lock:
+            self.resources.close()
+
+    def __del__(self):
+        self.resources.close()
+
+    def run(self, operation, rows=None):
+        with self.lock:
+            payload = {"operation": operation, "entry": self.entry, "files": self.files}
+            if rows is not None:
+                payload["rows"] = rows
+            command = [self.entry["python_executable"], "-I", "-B",
+                       str(Path(__file__).with_name("final_model_worker.py"))]
+            with tempfile.TemporaryFile() as errors:
+                try:
+                    with subprocess.Popen(
+                            command, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                            stderr=errors, pass_fds=tuple(item["fd"] for item in self.files),
+                            start_new_session=True,
+                            env={**os.environ, "OMP_NUM_THREADS": "1",
+                                 "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1",
+                                 "VECLIB_MAXIMUM_THREADS": "1", "NUMEXPR_NUM_THREADS": "1",
+                                 "HF_HUB_OFFLINE": "1", "HF_DATASETS_OFFLINE": "1"}) as child:
+                        try:
+                            output, _ = child.communicate(
+                                json.dumps(payload, allow_nan=False).encode("utf-8"),
+                                timeout=self.entry["worker_timeout_seconds"])
+                        except subprocess.TimeoutExpired as error:
+                            try:
+                                os.killpg(child.pid, signal.SIGKILL)
+                            except ProcessLookupError:
+                                pass  # The child exited between the deadline and kill.
+                            child.communicate()
+                            raise ValueError(f"Model {self.entry['model_id']!r} worker timed out") from error
+                        if child.returncode:
+                            errors.seek(0, os.SEEK_END)
+                            errors.seek(max(0, errors.tell() - 65536))
+                            detail = errors.read().decode("utf-8", errors="replace").strip()
+                            raise ValueError(f"Model {self.entry['model_id']!r} worker failed: {detail}")
+                except OSError as error:
+                    raise ValueError(f"Model {self.entry['model_id']!r} worker could not start: {error}") from error
+            if operation == "preflight":
+                if output != b'{"ready":true}\n':
+                    raise ValueError(f"Model {self.entry['model_id']!r} worker preflight response is invalid")
+                return None
+            try:
+                stream = io.BytesIO(output)
+                matrix = np.load(stream, allow_pickle=False)
+                if stream.read(1):
+                    raise ValueError("trailing worker output")
+            except Exception as error:
+                raise ValueError(f"Model {self.entry['model_id']!r} worker returned invalid binary output") from error
+            return matrix
+
+    def predict_proba(self, rows):
+        if self.entry["artifact_format"] != "tabicl_bundle":
+            return self.run("predict", rows)
+        # The approved query unit is 128, not an entire future final batch.
+        # Restore the same complete frozen context for each consecutive unit;
+        # never shrink context/ensembles or weaken a per-worker deadline.
+        matrix = np.empty((len(rows), 2), dtype=np.float64)
+        for start in range(0, len(rows), 128):
+            stop = min(start + 128, len(rows))
+            matrix[start:stop] = _numeric_output(
+                self.run("predict", rows[start:stop]), (stop - start, 2),
+                self.entry["model_id"])
+        return matrix
+
+    def predict(self, rows):
+        matrix = _numeric_output(self.run("predict", rows), (len(rows), 2),
+                                 self.entry["model_id"])
+        if not np.isin(matrix, (0, 1)).all() or not (matrix.sum(axis=1) == 1).all():
+            raise ValueError("Deterministic worker output must be binary")
+        return matrix[:, 1]
+
+
+def _prepare_worker(entry, root):
+    """Validate schema 2 and retain checked files, without importing model code."""
+    required = {"artifact_format", "python_executable", "import_paths", "worker_timeout_seconds"}
+    model_id = entry["model_id"]
+    if not required.issubset(entry):
+        raise ValueError(f"Model {model_id!r} must declare every schema 2 runtime field")
+    artifact_format = entry["artifact_format"]
+    if artifact_format not in ("joblib", "tabicl_bundle"):
+        raise ValueError(f"Model {model_id!r} has an invalid artifact_format")
+    if artifact_format == "tabicl_bundle" and entry["output_kind"] != "probability":
+        raise ValueError("TabICL bundles require probability output")
+    if ("query_batch_size" in entry
+            and (artifact_format != "tabicl_bundle" or type(entry["query_batch_size"]) is not int
+                 or entry["query_batch_size"] != 128)):
+        raise ValueError("query_batch_size is only supported as exactly 128 for TabICL bundles")
+    executable = entry["python_executable"]
+    if (not isinstance(executable, str) or not os.path.isabs(executable)
+            or not os.path.isfile(executable) or not os.access(executable, os.X_OK)):
+        raise ValueError(f"Model {model_id!r} python_executable must be an existing absolute interpreter")
+    timeout = entry["worker_timeout_seconds"]
+    if type(timeout) is not int or not 1 <= timeout <= 600:
+        raise ValueError("worker_timeout_seconds must be an integer from 1 through 600")
+    imports = entry["import_paths"]
+    if (not isinstance(imports, list) or not imports
+            or any(not isinstance(item, str) for item in imports) or len(set(imports)) != len(imports)):
+        raise ValueError("import_paths must be a nonempty list of unique reviewed source roots")
+    resources = ExitStack()
+    try:
+        roots = []
+        for location in imports:
+            parts = _relative_path(location, "Import path", suffix="")
+            current = os.dup(root)
+            try:
+                for part in parts:
+                    following = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW,
+                                        dir_fd=current)
+                    os.close(current)
+                    current = following
+            except OSError as error:
+                raise ValueError(f"Import path {location!r} is not a nonsymlink directory") from error
+            finally:
+                os.close(current)
+            roots.append(parts)
+        files = []
+        for source, expected in entry["source_files"].items():
+            parts = _relative_path(source, "Source path", suffix=".py")
+            _hash(expected, "Source SHA256")
+            if not any(parts[:len(location)] == location and len(parts) > len(location)
+                       for location in roots):
+                raise ValueError(f"Source {source!r} is outside the reviewed import_paths")
+            descriptor = resources.enter_context(_open_file(root, parts, f"Source {source!r}"))
+            if _descriptor_hash(descriptor) != expected:
+                raise ValueError(f"Model {model_id!r} source SHA256 mismatch: {source}")
+            files.append({"path": source, "sha256": expected, "fd": descriptor, "kind": "source"})
+        suffix = ".joblib" if artifact_format == "joblib" else ""
+        parts = _relative_path(entry["artifact_path"], "Artifact path", suffix=suffix)
+        expected = _hash(entry["artifact_sha256"], "Artifact SHA256")
+        descriptor = resources.enter_context(_open_file(root, parts, "Artifact"))
+        if _descriptor_hash(descriptor) != expected:
+            raise ValueError(f"Model {model_id!r} artifact SHA256 mismatch")
+        files.append({"path": entry["artifact_path"], "sha256": expected,
+                      "fd": descriptor, "kind": "artifact"})
+        # Only inference configuration crosses the process boundary, not registry annotations.
+        configuration = {key: entry[key] for key in _MODEL_FIELDS | required}
+        configuration["query_batch_size"] = entry.get("query_batch_size", 128)
+        return _WorkerModel(configuration, files, resources)
+    except BaseException:
+        resources.close()
+        raise
+
+
+def _load_worker_models(entries, model_root):
+    models = []
+    try:
+        with _directory(model_root, "Model root") as root:
+            identities = set()
+            for entry in entries:
+                if not isinstance(entry, dict) or not _MODEL_FIELDS.issubset(entry):
+                    raise ValueError("Each reviewed model must declare every required field")
+                model_id = _text(entry["model_id"], "Model ID")
+                if model_id in identities:
+                    raise ValueError(f"Duplicate reviewed model ID: {model_id}")
+                identities.add(model_id)
+                if entry["output_kind"] not in ("probability", "deterministic"):
+                    raise ValueError(f"Model {model_id!r} has an invalid output_kind")
+                if not isinstance(entry["source_files"], dict) or not entry["source_files"]:
+                    raise ValueError(f"Model {model_id!r} must declare a nonempty source_files inventory")
+                model = _prepare_worker(entry, root)
+                models.append({**entry, "model": model})
+        # This phase does not deserialize anything, even when an earlier runtime passes.
+        for entry in models:
+            entry["model"].run("preflight")
+        return models
+    except BaseException:
+        for entry in models:
+            entry["model"].close()
+        raise
+
+
+
 def load_reviewed_models(review_path, *, expected_sha256, model_root, purpose) -> dict:
     """Load only externally authorized, fully checked trusted joblib artifacts.
 
@@ -201,14 +406,17 @@ def load_reviewed_models(review_path, *, expected_sha256, model_root, purpose) -
     if review_sha256 != expected_sha256:
         raise ValueError("Review registry SHA256 mismatch")
     registry = _registry(content)
-    if type(registry.get("schema_version")) is not int or registry["schema_version"] != 1:
-        raise ValueError("Review registry schema_version must be 1")
+    if type(registry.get("schema_version")) is not int or registry["schema_version"] not in (1, 2):
+        raise ValueError("Review registry schema_version must be 1 or 2")
     if registry.get("purpose") != purpose:
         raise ValueError("Review registry purpose mismatch")
     _text(registry.get("reviewed_by"), "Registry reviewed_by")
     entries = registry.get("models")
     if not isinstance(entries, list) or not entries:
         raise ValueError("Review registry must contain a nonempty models list")
+    if registry["schema_version"] == 2:
+        return {"registry": registry, "review_sha256": review_sha256,
+                "models": _load_worker_models(entries, model_root)}
 
     checked = []
     identities = set()
@@ -295,6 +503,15 @@ def predict_models(reviewed, feature_rows) -> dict:
             raise ValueError(f"Input row {index} has invalid observable features: {error}") from error
     if not features:
         raise ValueError("Inference requires a nonempty feature batch")
+
+    # Recheck the complete retained batch before the first child can unpickle.
+    workers = [entry["model"] for entry in models if isinstance(entry["model"], _WorkerModel)]
+    for model in workers:
+        for item in model.files:
+            if _descriptor_hash(item["fd"]) != item["sha256"]:
+                raise ValueError(f"Model {model.entry['model_id']!r} retained file SHA256 mismatch: {item['path']}")
+    for model in workers:
+        model.run("preflight")
 
     predictions = {}
     for entry in models:

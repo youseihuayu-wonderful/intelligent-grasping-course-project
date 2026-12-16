@@ -167,7 +167,6 @@ def validation_metrics(rows: list[dict], probabilities) -> dict:
         raise ValueError("Only nonempty VALIDATION rows may be scored")
     return binary_metrics([int(row["success"]) for row in rows], probabilities)
 
-
 def run_baseline(package: dict, output: Path) -> None:
     """Select C by TRAIN CV, refit TRAIN, then report VALIDATION only."""
     output.mkdir(parents=True, exist_ok=False)

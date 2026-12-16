@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "protocol_id": "tabicl_v2_comparison_v1",
+  "status": "predeclared_plan_not_training_results",
+  "course_base_revision": "c79050c471806051a676095b01103573e79154c8",
+  "task": "single-object grasp-and-hold success-probability prediction",
+  "data": {
+    "directory": "data/v1",
+    "dataset_version": "v1",
+    "sha256": {
+      "dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+      "split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+      "cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+      "manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f"
+    },
+    "features": [
+      "target", "scale", "mass_kg", "sliding_friction", "x_m", "y_m", "yaw_rad",
+      "opening_m", "closing_force_n", "close_trigger_m", "descent_speed_m_s"
+    ],
+    "label": "success",
+    "positive_class": 1,
+    "fit_partition": "train",
+    "fit_rows": 2560,
+    "fit_condition_groups": 160,
+    "score_partition": "validation",
+    "score_rows": 640,
+    "score_condition_groups": 40,
+    "loader": "data_access.load_development_data",
+    "allow_pilot_append": false,
+    "allow_historical_test_scoring": false,
+    "allow_private_final_access": false,
+    "allow_train_validation_refit": false
+  },
+  "foundation_model": {
+    "estimator": "tabicl.TabICLClassifier",
+    "source_repository": "https://github.com/soda-inria/tabicl",
+    "source_revision": "5cbfd7911897f727e858bafab0ebc4eca513a97c",
+    "package_version": "2.2.1",
+    "checkpoint_repository": "jingang/TabICL",
+    "checkpoint_revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+    "checkpoint_filename": "tabicl-classifier-v2-20260212.ckpt",
+    "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+    "checkpoint_size_bytes": 110368038,
+    "local_checkpoint": "environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+    "license": "BSD-3-Clause",
+    "external_pretraining": "upstream synthetic tabular datasets; not project training data",
+    "weight_fine_tuning": false,
+    "checkpoint_download_allowed_during_setup_only": true
+  },
+  "environment": {
+    "directory": "environments/tabicl_v2",
+    "manifest": "environments/tabicl_v2/pyproject.toml",
+    "lock": "environments/tabicl_v2/uv.lock",
+    "python": ">=3.12,<3.13",
+    "torch_requirement": "==2.9.1",
+    "linux_windows_torch_index": "https://download.pytorch.org/whl/cpu",
+    "shared_core_versions": {
+      "numpy": "2.5.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "cloudpickle": "3.1.3",
+      "narwhals": "2.29.0",
+      "threadpoolctl": "3.8.0"
+    },
+    "shared_manifest_sha256": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "shared_lock_sha256": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23",
+    "supported_lock_platforms": ["darwin-arm64", "linux-x86_64", "win32-AMD64"],
+    "platform_limit": "Lock resolution is not runtime verification on every listed platform. Record the actual execution platform.",
+    "root_environment_changes_allowed": false
+  },
+  "preprocessing": {
+    "factory": "data_access.make_preprocessor",
+    "parameters": {"scale": false},
+    "encoding": "fold-local dense DictVectorizer on the ordered raw allowlist",
+    "additional_standard_scaler": false,
+    "internal_model_statistics_fit_partition": "current fold context only",
+    "record_encoded_feature_names_per_fold": true,
+    "cross_fold_fitted_state_reuse": false,
+    "immutable_checkpoint_reuse": true
+  },
+  "common_training": {
+    "seed": 5644,
+    "search_jobs": 1,
+    "torch_interop_threads": 1,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "fixed_parameters": {
+      "norm_methods": ["none", "power"],
+      "feat_shuffle_method": "latin",
+      "class_shuffle_method": "shift",
+      "outlier_threshold": 4.0,
+      "average_logits": true,
+      "support_many_classes": true,
+      "batch_size": 8,
+      "kv_cache": false,
+      "model_path": "environments/tabicl_v2/checkpoints/tabicl-classifier-v2-20260212.ckpt",
+      "allow_auto_download": false,
+      "checkpoint_version": "tabicl-classifier-v2-20260212.ckpt",
+      "device": "cpu",
+      "use_amp": false,
+      "use_fa3": false,
+      "offload_mode": "cpu",
+      "disk_offload_dir": null,
+      "random_state": 5644,
+      "n_jobs": 1,
+      "verbose": false,
+      "inference_config": null
+    },
+    "query_policy": {
+      "maximum_rows_per_predict_proba_call": 128,
+      "order": "preserve loader row order; consecutive chunks with a final partial chunk",
+      "ensemble_batch_size_is_not_query_batch_size": true,
+      "tolerance": {"absolute": 0.000001, "relative": 0.00001},
+      "require_singleton_reorder_batch_agreement": true
+    },
+    "class_reweighting": false,
+    "dataset_level_row_resampling": false,
+    "probability_calibration": false,
+    "early_stopping": false,
+    "additional_seed_search": false,
+    "decision_threshold": 0.5,
+    "threshold_tie_class": 1,
+    "probability_column": "select by fitted classes_ == 1",
+    "failure_policy": "ConvergenceWarning, numerical RuntimeWarning, nonfinite/out-of-range probabilities or unexpected fit/prediction errors fail the run; preserve all records; no dropped folds or replacement candidates",
+    "resource_limits": {
+      "peak_process_rss_bytes": 8589934592,
+      "smoke_wall_time_seconds": 120,
+      "candidate_fold_wall_time_seconds": 600,
+      "full_train_adaptation_and_validation_wall_time_seconds": 600,
+      "exceeded_policy": "Abort and preserve evidence; review a new protocol before changing device, context size, candidate budget, precision, caching or offloading. These are proposed execution caps, not measured costs or an implemented enforcement claim."
+    }
+  },
+  "cross_validation": {
+    "manifest": "data/v1/cv_manifest.json",
+    "folds": 3,
+    "indices": "TRAIN-local positions returned by data_access.load_development_data()['cv']; never apply global manifest indices directly",
+    "preserve_condition_groups": true,
+    "fit_preprocessing_and_context_inside_each_fold": true,
+    "primary_metric": "log_loss",
+    "direction": "minimize",
+    "aggregation": "unweighted arithmetic mean of all three held-out-fold log losses",
+    "candidate_order": "sort parameter names lexicographically; preserve value-list order; rightmost parameter changes fastest",
+    "tie_break": "smallest zero-based candidate_index among exactly equal mean losses",
+    "candidate_budget": 12,
+    "maximum_unique_fold_adaptations": 36,
+    "maximum_full_train_adaptations": 2,
+    "refit_partition": "train",
+    "adaptive_candidate_replacement": false,
+    "partial_fold_means_allowed": false
+  },
+  "routes": [
+    {
+      "model_id": "tabicl_v2_fixed",
+      "role": "prespecified fixed-configuration diagnostic, not a validation-selected alternative winner",
+      "parameters": {"n_estimators": 8, "softmax_temperature": 0.9},
+      "matching_tuned_candidate_index": 1,
+      "reuse_rule": "Reuse only identical source/checkpoint/environment/data/settings fold records; do not rerun the fixed candidate solely to create another role."
+    },
+    {
+      "model_id": "tabicl_v2_tuned",
+      "role": "primary TabICL development-comparison route",
+      "parameter_grid": {
+        "n_estimators": [8, 16, 32],
+        "softmax_temperature": [0.7, 0.9, 1.1, 1.3]
+      },
+      "expected_candidates": 12,
+      "selected_refits": 1
+    }
+  ],
+  "identical_route_result_policy": "If tuning selects the fixed configuration, reuse its final artifact and predictions; record both roles without claiming independent model results.",
+  "future_smoke": {
+    "status": "predeclared_not_executed_by_step_1",
+    "partition": "train",
+    "cv_fold_index": 0,
+    "context_selection": "From fold 0 fit indices, take the first four group IDs lexicographically within each target family; include every row of those groups in loader order, without consulting labels.",
+    "expected_context_groups": 20,
+    "expected_context_rows": 320,
+    "query_selection": "From fold 0 held-out indices, take the first row in loader order from each target family; no query labels enter the model.",
+    "expected_query_rows": 5,
+    "configuration": {"n_estimators": 8, "softmax_temperature": 0.9},
+    "score_or_select_models": false,
+    "label_driven_fixture_reselection": false
+  },
+  "evaluation": {
+    "submission_tool": "evaluation_submission.py",
+    "evaluator": "evaluate_models.py",
+    "metric_implementation": "baseline.validation_metrics",
+    "primary_reference": "logistic",
+    "reference_manifest": "submissions/logistic_baseline_v1.json",
+    "reference_budget_disclosure": "Historical Logistic reference searched three candidates; this is not an equal-total-compute or equal-pretraining-data experiment.",
+    "include_train_prior_constant": true,
+    "metrics": ["log_loss", "brier", "roc_auc", "balanced_accuracy", "failure_recall", "confusion_matrix"],
+    "bootstrap": {
+      "replicates": 2000,
+      "seed": 5644,
+      "unit": "whole condition group",
+      "stratification": "target family",
+      "paired_across_models": true,
+      "interval": "95% descriptive percentile interval; not multiplicity-adjusted significance"
+    },
+    "undefined_metric_policy": "null with reason, never zero",
+    "calibration_bins": 10,
+    "report_all_errors": true,
+    "scope": "development validation only; the existing evaluator has no final-test mode",
+    "timing": {
+      "units": {"elapsed_time": "seconds", "memory": "bytes"},
+      "separate_checkpoint_loading": true,
+      "measure": ["cv_total", "context_fit", "first_prediction", "warm_batch_prediction", "singleton_prediction", "peak_rss", "artifact_size", "context_size"],
+      "warm_repeat_count": 3,
+      "timing_fixture": "future_smoke TRAIN-only context and queries",
+      "report_median_and_range": true
+    }
+  },
+  "delivery": {
+    "prediction_columns": ["row_index", "trial_id", "group_id", "split", "success", "p_success", "predicted_success"],
+    "prediction_precision": "unrounded finite class-1 probabilities in [0,1]",
+    "artifact": "one hash-bound bundle of fitted external encoder, TabICL persisted state including model weights/training context, and component manifest",
+    "persistence_parameters": {"save_model_weights": true, "save_training_data": true, "save_kv_cache": false},
+    "replay": {
+      "network_disabled": true,
+      "hub_cache_dependency_allowed": false,
+      "trusted_artifacts_only": true,
+      "absolute_tolerance": 0.000001,
+      "relative_tolerance": 0.00001,
+      "identities_and_threshold_decisions": "exact agreement",
+      "report_maximum_probability_difference": true
+    },
+    "required_run_evidence": ["training_source", "source_helper_hashes", "protocol_hash", "environment_lock_hash", "checkpoint_hash", "data_fold_hashes", "all_cv_records", "resolved_parameters", "software_versions", "hardware_threads", "warnings_failures", "resource_measurements", "validation_inspection_history", "model_artifact", "validation_predictions", "submission_manifest"],
+    "overwrite_existing_results_allowed": false
+  },
+  "limits": [
+    "This protocol records planned behavior; Step 1 does not implement or execute fitting, prediction, CV, runtime resource enforcement or final scoring.",
+    "Checkpoint verification and environment imports are not evidence of predictive correctness or performance.",
+    "No fine-tuning, new features, control optimization, cloud prediction API or simulation collection is included.",
+    "External pretraining, historical search budgets and hardware differences must be disclosed.",
+    "Freeze the actual model/context/preprocessing/environment/query policy before final collection; lock predictions before joining final labels.",
+    "Changing the declared settings or resource policy requires a reviewed protocol version before another run."
+  ]
+}

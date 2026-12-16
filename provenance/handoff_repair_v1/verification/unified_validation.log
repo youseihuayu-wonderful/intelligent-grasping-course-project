@@ -1,0 +1,48 @@
+{
+  "status": "passed_validation_prediction_and_metric_checks",
+  "support": {
+    "rows": 640,
+    "groups": 40,
+    "failures_0": 397,
+    "successes_1": 243
+  },
+  "models": {
+    "ben_xgb_baseline": {
+      "log_loss": 0.38890748484227766,
+      "brier": 0.12533569134371203,
+      "roc_auc": 0.9009287765235148,
+      "balanced_accuracy": 0.8089944128287258,
+      "failure_recall": 0.8690176322418136
+    },
+    "ben_xgb_selected": {
+      "log_loss": 0.3869984520725106,
+      "brier": 0.12456432703742415,
+      "roc_auc": 0.9021519420343939,
+      "balanced_accuracy": 0.8113889148034124,
+      "failure_recall": 0.8614609571788413
+    },
+    "constant_train_prior": {
+      "log_loss": 0.6698121072842929,
+      "brier": 0.23838882446289061,
+      "roc_auc": 0.5,
+      "balanced_accuracy": 0.5,
+      "failure_recall": 1.0
+    },
+    "matt_l1_baseline": {
+      "log_loss": 0.4926094017528836,
+      "brier": 0.16302074261804203,
+      "roc_auc": 0.8403406204973515,
+      "balanced_accuracy": 0.7160649314301708,
+      "failure_recall": 0.8765743073047859
+    },
+    "matt_l1_interactions": {
+      "log_loss": 0.42829544638905065,
+      "brier": 0.13809530836678563,
+      "roc_auc": 0.8787977734241379,
+      "balanced_accuracy": 0.7880451120025708,
+      "failure_recall": 0.8312342569269522
+    }
+  },
+  "bootstrap_resamples": 2000,
+  "output": "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/verification/unified_validation"
+}

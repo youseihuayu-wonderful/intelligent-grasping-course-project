@@ -250,7 +250,33 @@ def training_prior():
 
 def implementation_identity():
     return {name: digest(read_bytes(ROOT / name)) for name in
-            ("final_evaluation.py", "final_model_review.py", "evaluation_statistics.py", "baseline.py")}
+            ("final_evaluation.py", "final_model_review.py", "final_model_worker.py",
+             "evaluation_statistics.py", "baseline.py")}
+
+
+def validate_review_roster(registry):
+    """Bind schema-2 execution to the explicit pre-outcome model amendment."""
+    if registry.get("schema_version") != 2:
+        return
+    amendment = registry.get("roster_amendment")
+    require(isinstance(amendment, dict), "Schema-2 inference requires a reviewed roster amendment")
+    require(registry.get("roster_amendment_sha256") == digest(payload(amendment)),
+            "Roster amendment identity mismatch")
+    _, commitment = public_policy()
+    entries = registry["models"]
+    require(amendment.get("policy_sha256") == commitment["policy_sha256"]
+            and amendment.get("dataset_v1_sha256") == DATASET_SHA256
+            and amendment.get("cv_sha256") == digest(read_bytes(ROOT / "data/v1/cv_manifest.json")),
+            "Roster amendment dataset, CV or original policy mismatch")
+    require(amendment.get("model_ids") == [entry["model_id"] for entry in entries]
+            and amendment.get("artifact_sha256") == {
+                entry["model_id"]: entry["artifact_sha256"] for entry in entries},
+            "Reviewed model set differs from the frozen roster")
+    require(amendment.get("features") == list(FEATURES)
+            and amendment.get("fit_partition") == "train"
+            and amendment.get("decision_threshold") == 0.5
+            and amendment.get("threshold_tie_class") == 1,
+            "Roster amendment prediction contract mismatch")
 
 
 def predict(batch, review, review_sha256, output, *, model_root=ROOT, reference=CONSTANT):
@@ -261,15 +287,24 @@ def predict(batch, review, review_sha256, output, *, model_root=ROOT, reference=
     reviewed = load_reviewed_models(review, expected_sha256=review_sha256,
                                     model_root=model_root, purpose=manifest["purpose"])
     entries = reviewed["registry"]["models"]
-    ids = [entry["model_id"] for entry in entries]
-    require(all(MODEL_ID.fullmatch(name) for name in ids) and CONSTANT not in ids, "Invalid/reserved model ID")
-    if manifest["purpose"] == "independent_final":
-        policy, _ = public_policy()
-        require(set(policy["evaluation"]["model_ids"]).issubset(ids),
-                "Final review is missing a preregistered primary model; review a protocol amendment rather than substituting")
-    require(reference == CONSTANT or reference in ids, "Reference must be declared before labels are joined")
-    probabilities = predict_models(reviewed, rows)
-    require(set(probabilities) == set(ids), "Every reviewed model must produce predictions")
+    try:
+        ids = [entry["model_id"] for entry in entries]
+        require(all(MODEL_ID.fullmatch(name) for name in ids) and CONSTANT not in ids, "Invalid/reserved model ID")
+        validate_review_roster(reviewed["registry"])
+        if manifest["purpose"] == "independent_final":
+            policy, _ = public_policy()
+            require(set(policy["evaluation"]["model_ids"]).issubset(ids),
+                    "Final review is missing a preregistered primary model; review a protocol amendment rather than substituting")
+            require(reviewed["registry"].get("schema_version") == 2,
+                    "Independent-final inference requires the explicit frozen model roster")
+        require(reference == CONSTANT or reference in ids, "Reference must be declared before labels are joined")
+        probabilities = predict_models(reviewed, rows)
+        require(set(probabilities) == set(ids), "Every reviewed model must produce predictions")
+    finally:
+        for entry in reviewed["models"]:
+            close = getattr(entry["model"], "close", None)
+            if callable(close):
+                close()
     prior = training_prior()
     output = new_directory(output)
     snapshots = {"batch.json": manifest_bytes, "inputs.csv": inputs_bytes,
@@ -339,6 +374,7 @@ def locked_predictions(directory, expected_sha256):
     require(lock["review_sha256"] == digest(snapshots["review.json"]), "Locked review identity mismatch")
     registry = decode_json(snapshots["review.json"])
     require(registry["purpose"] == manifest["purpose"], "Review purpose mismatch")
+    validate_review_roster(registry)
     reviewed = {entry["model_id"]: entry for entry in registry["models"]}
     ids = [entry["model_id"] for entry in model_entries]
     require(len(ids) == len(set(ids)) and set(ids) == set(reviewed) and CONSTANT not in ids, "Locked model set mismatch")

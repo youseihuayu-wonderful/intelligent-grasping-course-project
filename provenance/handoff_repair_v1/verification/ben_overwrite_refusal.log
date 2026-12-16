@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/ben/run_xgboost.py", line 306, in <module>
+    main()
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/ben/run_xgboost.py", line 302, in main
+    run(args.output)
+  File "/Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/ben/run_xgboost.py", line 92, in run
+    raise ValueError(f"Refusing existing output: {output}")
+ValueError: Refusing existing output: /Users/shihuayu/Downloads/Model_Handoff_Repair_20261212.yue4rq/ben/results/xgboost_handoff_repair_20261212

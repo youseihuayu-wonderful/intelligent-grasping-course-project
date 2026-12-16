@@ -1,0 +1,15 @@
+{
+  "purpose": "reviewed repair source before development fits; not a final-model freeze",
+  "main": "c79050c471806051a676095b01103573e79154c8",
+  "matt_upstream": "e8cc93fd7ec45139e815a14dc2e4ed0f3b4d1822",
+  "ben_upstream": "8471464396e1953bf7c34ee98164e6cb8667ca24",
+  "files": {
+    "matt/MM_interactions_compare.py": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c",
+    "matt/MM_lift.py": "6ca63f68f3b42968f333451393dd61a2d1046e99e251eb187fdb17eb47236d68",
+    "matt/MM_requirements.txt": "feadbab8d62d050e9fdb7e58b39cb08318ea4bc0dd71ffde8e25d6d4c2be3a83",
+    "ben/run_xgboost.py": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec",
+    "ben/requirements-xgboost-handoff.txt": "5a278eed07e4d48bfcfe5ec43e7a84aef22103b6352d0b40c11cb4710391078a",
+    "verification/replay_consumer.py": "d7bb05cc033a43ded0ee128167f359baf0f06f373505f32036c02e96441eaad9"
+  },
+  "private_final_accessed": false
+}

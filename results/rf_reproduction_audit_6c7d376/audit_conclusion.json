@@ -1,0 +1,215 @@
+{
+  "status": "accepted_as_secondary_rf_reproduction",
+  "audited_at_utc": "2026-12-04T04:58:21.961708+00:00",
+  "scope": "Development-validation consistency and optional isolated saved-model replay; not a new training run, blind test, physical experiment, or acceptance of PR #4.",
+  "source_commits": {
+    "franco": "6c7d376864e12508034a537f0fb6fb5d97bff1f7",
+    "recorded_source": "7f52bc3d6c5b17fd2e73436ae02dbf95c38fc466",
+    "original_reference": "367c03383fc2edb7ec9222bc7b18c52ee1b8f8cb",
+    "physical_proxy_plan": "3ac9025b61bf3fc0433db416f3650d6b9ba04611"
+  },
+  "critical_consistency_defects_found": [],
+  "collected_files_verified": 38,
+  "producer_artifact_hashes_verified": 14,
+  "validation_support": {
+    "rows": 640,
+    "groups": 40,
+    "successes": 243,
+    "failures": 397
+  },
+  "cv_candidates": 12,
+  "cv_fold_records": 36,
+  "distinct_selected_training_refits_recorded": 1,
+  "saved_models_replayed": 2,
+  "max_replay_probability_error": 0.0,
+  "models": {
+    "original_published_rf": {
+      "declared_model_id": "random_forest",
+      "strict_package_passed": true,
+      "metrics": {
+        "roc_auc": 0.8922940572814628,
+        "balanced_accuracy": 0.7917353401540359,
+        "failure_recall": 0.871536523929471,
+        "brier": 0.13579764975369552,
+        "log_loss": 0.42351435021973166,
+        "confusion_matrix": [
+          [
+            346,
+            51
+          ],
+          [
+            70,
+            173
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "undefined": {}
+      },
+      "accuracy": 0.8109375,
+      "selection": {
+        "candidate_index": 8,
+        "max_depth": null,
+        "max_features": "sqrt",
+        "mean_cv_accuracy": 0.7696540880503145,
+        "mean_cv_log_loss": 0.48016985113668015,
+        "min_samples_leaf": 1,
+        "objective": "log_loss"
+      },
+      "declared_training_versions": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12.12",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "source_manifest": "published/original/submissions/random_forest.json",
+      "files": {
+        "predictions": {
+          "path": "../results/random_forest_v1/models/random_forest/validation_predictions.csv",
+          "sha256": "caee4858d029c4cee732e18d86b61644ea559d944fdb0ecf0a00a1ad6414c740"
+        },
+        "run_report": {
+          "path": "../results/random_forest_v1/models/random_forest/report.json",
+          "sha256": "6f7af5d723b8135cd6a31df5a60e6a8d458b8ac3c420689d86639da974baf46d"
+        },
+        "training_code": {
+          "path": "../train_random_forest.py",
+          "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+        },
+        "model_artifact": {
+          "path": "../results/random_forest_v1/models/random_forest/model.joblib",
+          "sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
+        }
+      }
+    },
+    "franco_x86_reproduction": {
+      "declared_model_id": "random_forest",
+      "strict_package_passed": true,
+      "metrics": {
+        "roc_auc": 0.8928538109898311,
+        "balanced_accuracy": 0.7811103855044521,
+        "failure_recall": 0.8790931989924433,
+        "brier": 0.13591480903967956,
+        "log_loss": 0.4259127270903508,
+        "confusion_matrix": [
+          [
+            349,
+            48
+          ],
+          [
+            77,
+            166
+          ]
+        ],
+        "confusion_matrix_labels": [
+          0,
+          1
+        ],
+        "undefined": {}
+      },
+      "accuracy": 0.8046875,
+      "selection": {
+        "candidate_index": 4,
+        "max_depth": 16,
+        "max_features": "sqrt",
+        "mean_cv_accuracy": 0.770454810156068,
+        "mean_cv_log_loss": 0.4807694448574072,
+        "min_samples_leaf": 1,
+        "objective": "log_loss"
+      },
+      "declared_training_versions": {
+        "joblib": "1.6.0",
+        "numpy": "2.5.0",
+        "python": "3.12.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "source_manifest": "published/franco/submissions/random_forest_rerun_v1.json",
+      "files": {
+        "predictions": {
+          "path": "../results/random_forest_rerun_v1/models/random_forest/validation_predictions.csv",
+          "sha256": "8aef57293529f07704d57f71c95c6ee84dca0e27824ed90d7f98a30b22d76c11"
+        },
+        "run_report": {
+          "path": "../results/random_forest_rerun_v1/models/random_forest/report.json",
+          "sha256": "4e70f0e917fb3e4207e5f76fef712be742729ef150a41f20b4de6d46298bb681"
+        },
+        "training_code": {
+          "path": "../train_random_forest.py",
+          "sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+        },
+        "model_artifact": {
+          "path": "../results/random_forest_rerun_v1/models/random_forest/model.joblib",
+          "sha256": "c9f8c5baff74f1642a4ddbeabe483038d17d4c2f5680ebece853c5255637bf14"
+        }
+      }
+    }
+  },
+  "prediction_comparison": {
+    "different_probabilities": 638,
+    "mean_absolute_probability_difference": 0.02183822235210838,
+    "max_absolute_probability_difference": 0.10229533429533427,
+    "different_decisions": 10,
+    "original_only_correct": 7,
+    "franco_only_correct": 3
+  },
+  "paired_log_loss_difference": {
+    "estimate": 0.002398376870619112,
+    "estimate_undefined_reason": null,
+    "lower": -0.00573502147076554,
+    "upper": 0.009411509888612422,
+    "valid_resamples": 2000,
+    "undefined_resamples": 0,
+    "undefined_reasons": {},
+    "interval_condition": "all_resamples_defined"
+  },
+  "audit_runtime": {
+    "python": "3.12.12",
+    "numpy": "2.5.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "audit_protocol_sha256": "aee0f7274af6474413402fb497dde2c629e06a321034f2efa885092bee4dd45e",
+  "audit_source_sha256": {
+    "audit_rf_reproduction.py": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874",
+    "rf_audit_cv.py": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908",
+    "rf_audit_replay.py": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571",
+    "baseline.py": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c",
+    "evaluate_models.py": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704",
+    "evaluation_submission.py": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0",
+    "evaluation_uncertainty.py": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55",
+    "pyproject.toml": "88b2eb4f065fbb3941a52125afe3879ed86375f5a019ef5fd6172743395eba34",
+    "uv.lock": "ea6a66b404391748ed436b615e53f178d86f59fcf064700036161eb36ff65d23"
+  },
+  "required_interpretation": [
+    "These are same-development-validation classification metrics, not fresh physical grasp-success rates.",
+    "A difference interval containing zero proves neither superiority nor equivalence.",
+    "The two reproduced objective folders reuse one fitted forest, not two methods.",
+    "Original candidate 8 remains the main RF reference; candidate 4 is secondary reproduction evidence."
+  ],
+  "remaining_handoff": [
+    "Supply original producer stdout/stderr or explicitly state they were not retained.",
+    "The physical-proxy implementation, comparisons and disagreement analysis in PR #4 remain separate work."
+  ],
+  "limitations": [
+    "Source and saved-record consistency do not prove historical training execution.",
+    "No complete stdout/stderr was supplied; structured journals cannot establish universal warning absence.",
+    "Recorded n_jobs=1 does not guarantee whole-process single threading; native pool capacities are not observed utilization.",
+    "No training, model deserialization, independent Linux run or sealed-test evaluation is performed by this CV audit.",
+    "Full original helper-source inventories were not independently matched; shared training-entry bytes are not proof of identical entire environments.",
+    "Saved-model replay verifies inference for these rows, not exact historical training or platform-only causation.",
+    "No independent Linux retraining evidence or new generalization assessment is supplied.",
+    "Replay canaries demonstrate tested denials, not a formal sandbox security proof."
+  ],
+  "audit_training_runs": 0,
+  "audit_simulation_runs": 0,
+  "historical_or_final_test_rows_scored": 0,
+  "sealed_final_inputs_accessed": false,
+  "training_sources_modified": false,
+  "frozen_data_modified": false,
+  "labels_or_ids_passed_to_replay_worker": false
+}

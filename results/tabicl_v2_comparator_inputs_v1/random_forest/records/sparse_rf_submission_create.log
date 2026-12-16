@@ -1,0 +1,6 @@
+{"created": "submissions/logistic_full_v2.json", "model_id": "logistic_full_v2"}
+{"created": "submissions/lasso_sparse_v2.json", "model_id": "lasso_sparse_v2"}
+{"created": "submissions/logistic_speed_only_v2.json", "model_id": "logistic_speed_only_v2"}
+{"created": "submissions/logistic_object_only_v2.json", "model_id": "logistic_object_only_v2"}
+{"created": "submissions/random_forest.json", "model_id": "random_forest"}
+{"created": "submissions/random_forest_accuracy.json", "model_id": "random_forest_accuracy"}
