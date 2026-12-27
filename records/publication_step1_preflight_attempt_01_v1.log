@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/tmp/grasp-publication.no5FYt/check_readiness.py", line 68, in <module>
+    reviewed = load_reviewed_models(review_path, expected_sha256=review_sha,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_review.py", line 419, in load_reviewed_models
+    "models": _load_worker_models(entries, model_root)}
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_review.py", line 383, in _load_worker_models
+    entry["model"].run("preflight")
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_review.py", line 254, in run
+    raise ValueError(f"Model {self.entry['model_id']!r} worker failed: {detail}")
+ValueError: Model 'logistic' worker failed: Traceback (most recent call last):
+  File "/Users/shihuayu/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/importlib/metadata/__init__.py", line 397, in from_name
+    return next(cls.discover(name=name))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_worker.py", line 75, in _environment
+    if name == "python" else metadata.version(name))
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shihuayu/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/importlib/metadata/__init__.py", line 889, in version
+    return distribution(distribution_name).version
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shihuayu/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/importlib/metadata/__init__.py", line 862, in distribution
+    return Distribution.from_name(distribution_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shihuayu/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/importlib/metadata/__init__.py", line 399, in from_name
+    raise PackageNotFoundError(name)
+importlib.metadata.PackageNotFoundError: No package metadata was found for joblib
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_worker.py", line 294, in <module>
+    main()
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_worker.py", line 273, in main
+    _environment(entry)  # No third-party or reviewed code has been imported.
+    ^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/grasp-publication.no5FYt/repo/final_model_worker.py", line 77, in _environment
+    raise ValueError(f"Missing runtime package {name}") from error
+ValueError: Missing runtime package joblib

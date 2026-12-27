@@ -11,6 +11,7 @@ Predict the probability that a robotic **grasp-and-hold** will succeed from an o
 [Quick start](#install-validate-and-run) · [Data and splits](#frozen-data-and-its-limits) · [Published results](#development-results) · [Proposal and study plan](docs/proposal/README.md) · [Simulation demo](#simulation-demo)
 
 - **[Reviewed models → locked predictions → label scoring](docs/FINAL_EVALUATION.md)** — [LR/RF public-pilot rehearsal](docs/LR_RF_DEVELOPMENT.md) and [all-model freeze acceptance](docs/FULL_MODEL_FREEZE.md). These checks do not use a fresh independent test or demonstrate improved robot execution.
+- **[Publication experiment plan](docs/PUBLICATION_EXPERIMENT_PLAN.md)** — six work packages connecting probability quality, configuration decisions, and compute cost; starts with public independent-test prerequisites.
 
 ## Install, validate, and run
 

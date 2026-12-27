@@ -1,0 +1,31 @@
+{
+  "status": "verified_development_data",
+  "raw_features": [
+    "target",
+    "scale",
+    "mass_kg",
+    "sliding_friction",
+    "x_m",
+    "y_m",
+    "yaw_rad",
+    "opening_m",
+    "closing_force_n",
+    "close_trigger_m",
+    "descent_speed_m_s"
+  ],
+  "partitions": {
+    "train": {
+      "rows": 2560,
+      "groups": 160,
+      "label_dtype": "int64"
+    },
+    "validation": {
+      "rows": 640,
+      "groups": 40,
+      "label_dtype": "int64"
+    }
+  },
+  "train_cv_folds": 3,
+  "historical_test_returned": false,
+  "classifier_fits": 0
+}

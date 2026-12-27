@@ -1,0 +1,16 @@
+{
+  "status": "public_contract_checks_passed_collection_not_authorized",
+  "public_files_verified": 11,
+  "models_verified_in_public_metadata": 10,
+  "markdown_links_checked": 22,
+  "cache_available": true,
+  "simulator_directory_available": true,
+  "model_files": {
+    "verified_by_existing_runtime_preflight": 172,
+    "hash_matches": 2,
+    "unavailable": 0,
+    "hash_mismatch": 0
+  },
+  "recorded_runtime_paths_available": 10,
+  "evidence": "/private/tmp/grasp-publication.no5FYt/repo/records/publication_step1_readiness_v1.json"
+}

@@ -1,0 +1,1068 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-27T23:53:47.600368+00:00",
+  "status": "public_contract_checks_passed_collection_not_authorized",
+  "scope": "Public consistency and existing schema-2 source/artifact/runtime preflight after exact-version runtime rebinding; not final collection, a new scientific model selection, or model inference",
+  "runtime_preflight": {
+    "status": "passed_all_ten_frozen_models",
+    "entry_point": "final_model_review.load_reviewed_models",
+    "registry": "/tmp/grasp-publication.no5FYt/runtime-freeze/independent_final_review.json",
+    "externally_retained_review_sha256": "5e5844b0ac42f53dcb3c10e82bacc4ff44c712580f88402daf70385cd08419a4",
+    "schema_version": 2,
+    "purpose": "independent_final",
+    "roster_validation": "final_evaluation.validate_review_roster",
+    "deserialization_or_prediction": false
+  },
+  "runtime_rebinding": {
+    "entry_point": "full_model_freeze.prepare",
+    "historical_review_sha256": "f8ece260da6ebaae8ddc7f3d3a8474562e1d7901944a08e38e6ceeb17bf8de6a",
+    "new_review_commitments_retained_outside_runtime_bundle": {
+      "status": "reviewed_runtime_and_submission_preflight_passed_not_final_results",
+      "model_ids": [
+        "logistic",
+        "lasso_logistic",
+        "random_forest",
+        "rule_proxy",
+        "l1_logistic_main",
+        "l1_logistic_interactions",
+        "xgboost_baseline",
+        "xgboost",
+        "tabicl_v2_fixed",
+        "tabicl_v2_tuned"
+      ],
+      "reviewed_by": "Assistant runtime-only rebinding of previously accepted full_model_freeze_v1 for the user-requested publication preparation; not final collection authorization",
+      "development_review_sha256": "f7785944afc248d5d9c0f4452ddd85470fc2fd580c1c624a0770339d109fb9de",
+      "independent_final_review_sha256": "5e5844b0ac42f53dcb3c10e82bacc4ff44c712580f88402daf70385cd08419a4",
+      "roster_amendment_sha256": "66d1a590017ec33961611ef412eac268fc7db26d3f8692417b540ba7313b136e",
+      "original_policy_sha256": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+      "final_plan_sha256": "8862c4d40fbfa71d5bcf7e22ef84c574d29a53232783357cf5419ec404b8919c",
+      "validation_submission_directory": "/tmp/grasp-publication.no5FYt/runtime-freeze.validation-submissions",
+      "new_fits": 0,
+      "final_inputs_opened": false
+    },
+    "only_python_executable_changed_in_model_entries": true,
+    "all_artifacts_sources_environments_and_inference_settings_unchanged": true,
+    "historical_registry_and_environments_modified": false,
+    "original_failed_preflight": "records/publication_step1_preflight_attempt_01_v1.log",
+    "failure": "The historical core interpreter existed but lacked joblib package metadata.",
+    "recovery": "Built separate exact-pinned runtimes using existing project lockfiles/requirements; rebound only interpreter paths through the existing freeze entry point.",
+    "custodian_must_approve_current_binding_before_collection": true
+  },
+  "public_identity_checks": {
+    "data/v1/cv_manifest.json": "7952deb8129dce436b3c1a26bc40a4d0f43186ff41b4b63bdbd96a11e18323a6",
+    "data/v1/dataset.csv": "d218aca702d21fcd0bfe55d60b8022939e732a33c5cb81e42cf07f319716064a",
+    "data/v1/manifest.json": "7722200a3f0a6138fa494a66958327115ad0ad924ff26d2249080db55fd52f7f",
+    "data/v1/split_assignments.csv": "5a45cd13537248b9d4228a00113bee962815fe28a34d4324ededf11afb561c93",
+    "protocols/independent_test_v1/policy.json": "db190249e6d202a0a07ee474aabd13132593be13dc5eaa68485a7b6638c48e99",
+    "baseline.py": "0ae60ebf364abebdd0ca22e2f6c82c7de97a315716add431bde635fd5aad6b4a",
+    "evaluation_statistics.py": "99fc4c3a5eee7329bfe842cb50029ee259c75ec4d7f73e0abfa0c1378b60c620",
+    "final_evaluation.py": "4e0b412d2e040a423a317e243ad5b92c7b04d606f2160df83d9e7019c911742a",
+    "final_model_review.py": "494ab7395567726fee0d094b716545b4f4e5f90b9304046a3822a66abd017035",
+    "final_model_worker.py": "5f9f199222db1daf85523c4d2983bb3fb5d3b02f9ed0631e07441e8bfc2e668f",
+    "full_model_freeze.py": "f3a459dbf305db608a592f286c1bef6015d30230928c2a2c5fdbdbd7869b9283"
+  },
+  "final_commitment_matches_historical_acceptance": true,
+  "planned_attempts": 3840,
+  "condition_groups": 240,
+  "model_ids": [
+    "logistic",
+    "lasso_logistic",
+    "random_forest",
+    "rule_proxy",
+    "l1_logistic_main",
+    "l1_logistic_interactions",
+    "xgboost_baseline",
+    "xgboost",
+    "tabicl_v2_fixed",
+    "tabicl_v2_tuned"
+  ],
+  "inventory_and_input_locations_match_accepted_artifacts": true,
+  "historical_acceptance_record": "records/full_model_freeze_acceptance_v1.json",
+  "historical_rehearsal_not_repeated": true,
+  "model_cache": "/Users/shihuayu/Downloads/Full_Model_Freeze_20261212.asjqG1/model_cache",
+  "model_cache_directory_available": true,
+  "model_file_checks": [
+    {
+      "model_id": "logistic",
+      "files": [
+        {
+          "path": "logistic/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "487a03486b52b84613015c4d2ae9aa805b808557286821485f34db1582e7300d"
+        },
+        {
+          "path": "sources/logistic/training/audit_coverage.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8"
+        },
+        {
+          "path": "sources/logistic/training/audit_data_quality.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62"
+        },
+        {
+          "path": "sources/logistic/training/audit_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932"
+        },
+        {
+          "path": "sources/logistic/training/audit_rf_reproduction.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874"
+        },
+        {
+          "path": "sources/logistic/training/audit_trace.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16"
+        },
+        {
+          "path": "sources/logistic/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/logistic/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/logistic/training/data_quickstart.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a"
+        },
+        {
+          "path": "sources/logistic/training/design_independent_test.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327"
+        },
+        {
+          "path": "sources/logistic/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/logistic/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/logistic/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        },
+        {
+          "path": "sources/logistic/training/freeze_dataset.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231"
+        },
+        {
+          "path": "sources/logistic/training/lasso_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9"
+        },
+        {
+          "path": "sources/logistic/training/models/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/logistic/training/models/rule_proxy/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/logistic/training/models/rule_proxy/disagreements.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "4a3c711a031434528ab6455cfdb138649f5fcb98e3ebfd574b93df683cbe6a3d"
+        },
+        {
+          "path": "sources/logistic/training/models/rule_proxy/features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4"
+        },
+        {
+          "path": "sources/logistic/training/models/rule_proxy/train.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a"
+        },
+        {
+          "path": "sources/logistic/training/package_data.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467"
+        },
+        {
+          "path": "sources/logistic/training/pilot_evidence_audit.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce"
+        },
+        {
+          "path": "sources/logistic/training/pilot_physics.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a"
+        },
+        {
+          "path": "sources/logistic/training/rf_audit_cv.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908"
+        },
+        {
+          "path": "sources/logistic/training/rf_audit_replay.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571"
+        },
+        {
+          "path": "sources/logistic/training/run_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235"
+        },
+        {
+          "path": "sources/logistic/training/run_sparse_comparison.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+        },
+        {
+          "path": "sources/logistic/training/sparse_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16"
+        },
+        {
+          "path": "sources/logistic/training/train_lasso.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c"
+        },
+        {
+          "path": "sources/logistic/training/verify_pilot_export.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b"
+        },
+        {
+          "path": "sources/logistic/training/verify_reference_predictions.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/repo/.venv/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "lasso_logistic",
+      "files": [
+        {
+          "path": "lasso_logistic/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "08b5d8ac5ce77a350f068ea59d1fb1d97fe02158241c57280c558537a0b9bd8a"
+        },
+        {
+          "path": "sources/lasso_logistic/training/audit_coverage.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8"
+        },
+        {
+          "path": "sources/lasso_logistic/training/audit_data_quality.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62"
+        },
+        {
+          "path": "sources/lasso_logistic/training/audit_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932"
+        },
+        {
+          "path": "sources/lasso_logistic/training/audit_rf_reproduction.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874"
+        },
+        {
+          "path": "sources/lasso_logistic/training/audit_trace.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16"
+        },
+        {
+          "path": "sources/lasso_logistic/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/lasso_logistic/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/lasso_logistic/training/data_quickstart.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a"
+        },
+        {
+          "path": "sources/lasso_logistic/training/design_independent_test.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327"
+        },
+        {
+          "path": "sources/lasso_logistic/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/lasso_logistic/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b"
+        },
+        {
+          "path": "sources/lasso_logistic/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        },
+        {
+          "path": "sources/lasso_logistic/training/freeze_dataset.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231"
+        },
+        {
+          "path": "sources/lasso_logistic/training/lasso_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9"
+        },
+        {
+          "path": "sources/lasso_logistic/training/models/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/lasso_logistic/training/models/rule_proxy/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/lasso_logistic/training/models/rule_proxy/disagreements.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "4a3c711a031434528ab6455cfdb138649f5fcb98e3ebfd574b93df683cbe6a3d"
+        },
+        {
+          "path": "sources/lasso_logistic/training/models/rule_proxy/features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4"
+        },
+        {
+          "path": "sources/lasso_logistic/training/models/rule_proxy/train.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a"
+        },
+        {
+          "path": "sources/lasso_logistic/training/package_data.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467"
+        },
+        {
+          "path": "sources/lasso_logistic/training/pilot_evidence_audit.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce"
+        },
+        {
+          "path": "sources/lasso_logistic/training/pilot_physics.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a"
+        },
+        {
+          "path": "sources/lasso_logistic/training/rf_audit_cv.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908"
+        },
+        {
+          "path": "sources/lasso_logistic/training/rf_audit_replay.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571"
+        },
+        {
+          "path": "sources/lasso_logistic/training/run_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235"
+        },
+        {
+          "path": "sources/lasso_logistic/training/run_sparse_comparison.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+        },
+        {
+          "path": "sources/lasso_logistic/training/sparse_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16"
+        },
+        {
+          "path": "sources/lasso_logistic/training/train_lasso.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c"
+        },
+        {
+          "path": "sources/lasso_logistic/training/verify_pilot_export.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b"
+        },
+        {
+          "path": "sources/lasso_logistic/training/verify_reference_predictions.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/repo/.venv/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "rule_proxy",
+      "files": [
+        {
+          "path": "rule_proxy/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "dd1fbb6ee25dc0e032021b48605553930accb032fb038ec4e8deac6408a9c370"
+        },
+        {
+          "path": "sources/rule_proxy/training/audit_coverage.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8"
+        },
+        {
+          "path": "sources/rule_proxy/training/audit_data_quality.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62"
+        },
+        {
+          "path": "sources/rule_proxy/training/audit_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932"
+        },
+        {
+          "path": "sources/rule_proxy/training/audit_rf_reproduction.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874"
+        },
+        {
+          "path": "sources/rule_proxy/training/audit_trace.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16"
+        },
+        {
+          "path": "sources/rule_proxy/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/rule_proxy/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/rule_proxy/training/data_quickstart.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a"
+        },
+        {
+          "path": "sources/rule_proxy/training/design_independent_test.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327"
+        },
+        {
+          "path": "sources/rule_proxy/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/rule_proxy/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/rule_proxy/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        },
+        {
+          "path": "sources/rule_proxy/training/freeze_dataset.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231"
+        },
+        {
+          "path": "sources/rule_proxy/training/lasso_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9"
+        },
+        {
+          "path": "sources/rule_proxy/training/models/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/rule_proxy/training/models/rule_proxy/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/rule_proxy/training/models/rule_proxy/disagreements.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "4a3c711a031434528ab6455cfdb138649f5fcb98e3ebfd574b93df683cbe6a3d"
+        },
+        {
+          "path": "sources/rule_proxy/training/models/rule_proxy/features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "95bcc2adbc453c6e7875fda2f7a5ed2516b8aacbc40199224b12d00781d4d2e4"
+        },
+        {
+          "path": "sources/rule_proxy/training/models/rule_proxy/train.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "462eff327dd557f175444a07343d3010667c28b50d1dedfcd0813d0bd84afd5a"
+        },
+        {
+          "path": "sources/rule_proxy/training/package_data.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467"
+        },
+        {
+          "path": "sources/rule_proxy/training/pilot_evidence_audit.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce"
+        },
+        {
+          "path": "sources/rule_proxy/training/pilot_physics.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a"
+        },
+        {
+          "path": "sources/rule_proxy/training/rf_audit_cv.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908"
+        },
+        {
+          "path": "sources/rule_proxy/training/rf_audit_replay.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571"
+        },
+        {
+          "path": "sources/rule_proxy/training/run_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235"
+        },
+        {
+          "path": "sources/rule_proxy/training/run_sparse_comparison.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+        },
+        {
+          "path": "sources/rule_proxy/training/sparse_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16"
+        },
+        {
+          "path": "sources/rule_proxy/training/train_lasso.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c"
+        },
+        {
+          "path": "sources/rule_proxy/training/verify_pilot_export.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b"
+        },
+        {
+          "path": "sources/rule_proxy/training/verify_reference_predictions.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/repo/.venv/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "random_forest",
+      "files": [
+        {
+          "path": "random_forest/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "9f8dfa3244a2a13dec90665f9c0c5ddd0f9284d91bdba457095926c16d5caa47"
+        },
+        {
+          "path": "sources/random_forest/training/audit_coverage.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "630bd3bae60ffce6582ec8891cd1071261b0ad7fb80a28c02ae10988e708ace8"
+        },
+        {
+          "path": "sources/random_forest/training/audit_data_quality.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d19d338cdb35abea566ef7894f7fc6d58507bf57e10601cb6fbba2140ef1ce62"
+        },
+        {
+          "path": "sources/random_forest/training/audit_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "3bb875b02ae8d539ce13e53e65abeedddd1ef781786d588e398c272a4eda8932"
+        },
+        {
+          "path": "sources/random_forest/training/audit_rf_reproduction.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "295b27dae19ccf685a40fa895f13fae1c616201d78d4b5e951cdfae799ee2874"
+        },
+        {
+          "path": "sources/random_forest/training/audit_trace.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6bc6718c61aa6682dd27c38734ba7ad0a28e15b05523c6bb553780888eadcb16"
+        },
+        {
+          "path": "sources/random_forest/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/random_forest/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/random_forest/training/data_quickstart.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "aafb14cc71acd8a4db25f83fea1d835dc5c579c33857cc146b6d69e9b9d48c3a"
+        },
+        {
+          "path": "sources/random_forest/training/design_independent_test.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a4097c412aa63de301248c13b79e0b9a07c7933317aed0eb5a97e607377c8327"
+        },
+        {
+          "path": "sources/random_forest/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/random_forest/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "1be5f9f1b453fc41ae677be412462475fa5e597d8fda33b9366d731f7ccdcf8b"
+        },
+        {
+          "path": "sources/random_forest/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        },
+        {
+          "path": "sources/random_forest/training/freeze_dataset.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d41cdeca5817b068e68fe18b0259410f1e363e3bd8c23d36d0e6baefc89ee231"
+        },
+        {
+          "path": "sources/random_forest/training/lasso_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "129958d132c75a61b05937ffaba59ab38cb9c85f3cab330529599570c073e5e9"
+        },
+        {
+          "path": "sources/random_forest/training/package_data.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "0210029f20b6319991d57cc8b8f6b5c0bf8485e5f5437f6915b8a8c880a40467"
+        },
+        {
+          "path": "sources/random_forest/training/pilot_evidence_audit.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "a04f2f79bc41584001d968289b3e7dff8bee25cbfcaf0b0ba718d3ca38cce9ce"
+        },
+        {
+          "path": "sources/random_forest/training/pilot_physics.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "9eca61bdeac11d43e447920341ce0f50608b759ed58fb1f5ada2531d1e54274a"
+        },
+        {
+          "path": "sources/random_forest/training/rf_audit_cv.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ae38cc1372f11b9d6f95cac42651163795f7c38eaf3772d989c9415aa5b55908"
+        },
+        {
+          "path": "sources/random_forest/training/rf_audit_replay.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "ca14c20ba45b1d9128bdb55ce5802d1c8bcdfd38173ea43c18b719bbdff0b571"
+        },
+        {
+          "path": "sources/random_forest/training/run_development_pilot.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "dbc2e4586a72bb6ae339d310142e97bf680edd5c65b5a2b20259046304999235"
+        },
+        {
+          "path": "sources/random_forest/training/run_sparse_comparison.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d3311c5578878cdeb23659f68bc0a5d43049635f535e823642f13abb25a2a095"
+        },
+        {
+          "path": "sources/random_forest/training/sparse_features.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "40d97312453b17a6308ed8a8f48d876d4e0b7638751d22fa7cc57144ed563b16"
+        },
+        {
+          "path": "sources/random_forest/training/train_lasso.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e20e80af2fc652de92fc3096324f5239e8ae2423343d39c940abb1d75e689f1c"
+        },
+        {
+          "path": "sources/random_forest/training/train_random_forest.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6bc4f35508c457d06a2225eedb48c9098092dc2fcb4bc6b8f16bc0e5228bcda4"
+        },
+        {
+          "path": "sources/random_forest/training/verify_pilot_export.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "8ce89b8428a6777d03f13b8aa011d0a29a43694888c9ba1a48528d44b5c2cf3b"
+        },
+        {
+          "path": "sources/random_forest/training/verify_reference_predictions.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "b90aac4691539b9e499a748dec1d44d535a34665c4f652ac6e97fe44d64c950b"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/repo/.venv/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "l1_logistic_main",
+      "files": [
+        {
+          "path": "l1_logistic_main/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "bf0f3be2f5e13feafe9315be967c1697c21bed517b78a28a3fdb6b32d878a8fb"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/MM_interactions_compare.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/MM_lift.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6ca63f68f3b42968f333451393dd61a2d1046e99e251eb187fdb17eb47236d68"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/l1_logistic_main/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/repo/.venv/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "l1_logistic_interactions",
+      "files": [
+        {
+          "path": "l1_logistic_interactions/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "57821506fbf92612179e7a17dad58a1161478494de05dfd71bfe52360b6f25ae"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/MM_interactions_compare.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "5b6492687ebf2d777465731c8175cbfe96848a25f8b066bdaf7f1181eac54a5c"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/MM_lift.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6ca63f68f3b42968f333451393dd61a2d1046e99e251eb187fdb17eb47236d68"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/l1_logistic_interactions/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/repo/.venv/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "xgboost_baseline",
+      "files": [
+        {
+          "path": "xgboost_baseline/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "66aa333aef8712616cbee99bb0f71f21f158c5ca39d27d99f4d86d5e2dc2f9dc"
+        },
+        {
+          "path": "sources/xgboost_baseline/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/xgboost_baseline/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/xgboost_baseline/training/run_xgboost.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+        },
+        {
+          "path": "sources/xgboost_baseline/training/provenance/ben_pr3_8471464/run_xgboost.py",
+          "status": "hash_matches",
+          "expected_sha256": "48ec30c473599e7358f6a68c3e86a8365d230cf9edc0da2933f9b747f90c45e6"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/xgboost-env/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "xgboost",
+      "files": [
+        {
+          "path": "xgboost/model.joblib",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "197c2c99e1342370d11a312763584db0e805b102d7e593ce6b1def7fa4f39632"
+        },
+        {
+          "path": "sources/xgboost/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/xgboost/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/xgboost/training/run_xgboost.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "cf2c634b22d6f929aed9013801363e0f1a8bb55da9459dc17f22a15bd8b5beec"
+        },
+        {
+          "path": "sources/xgboost/training/provenance/ben_pr3_8471464/run_xgboost.py",
+          "status": "hash_matches",
+          "expected_sha256": "48ec30c473599e7358f6a68c3e86a8365d230cf9edc0da2933f9b747f90c45e6"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/xgboost-env/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "tabicl_v2_fixed",
+      "files": [
+        {
+          "path": "tabicl_v2_fixed/model.zip",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "acd29f9720e9ce7d59b37311600c03130caa9a4cce8502f5ff3f1e7a7ee4e722"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/config.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "3b601d3040ca6b25ddd4f4f26dba954e16af5a63c70a122c18c6ed02f6b773d5"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/cv.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/execution.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/pipeline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/train.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a"
+        },
+        {
+          "path": "sources/tabicl_v2_fixed/training/models/tabicl_v2/worker.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/tabicl-env/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    },
+    {
+      "model_id": "tabicl_v2_tuned",
+      "files": [
+        {
+          "path": "tabicl_v2_tuned/model.zip",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "efe84b1721f67212c756939169e2955b8a3e603df2eb71bab74d10d7e2d97ab9"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/baseline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d365edd7aab91ced54d7f0dac715a6edf8b474e1fd86c3048c0f11f18513ab5c"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/data_access.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "d7c82fa46ed308f08f3fc2751d1d9d804612631f7509672c675580824bdeee22"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/evaluate_models.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "85f7759fe5906f34888c8e5ac591252875cf6de953b5bcf544dbec35d2f8d704"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/evaluation_submission.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2ea55c5f10219c07f90927defbda736797b984070364a6a1740eb4f22ebb15e0"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/evaluation_uncertainty.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "726e94143ba06a22fdfb2a5c9f3f07c6f5d0a44f9b9ec3c089bc3b4d60a5df55"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/__init__.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "77b66d262ce045bd64ae72704986fe6c8a319a7685ad4d0408cfe7c2a6dff2c6"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/config.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "3b601d3040ca6b25ddd4f4f26dba954e16af5a63c70a122c18c6ed02f6b773d5"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/cv.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "c177c36f58cc8f2fe2e39b4b409b92a4077e3a040be776f1d1832dbb83f8ddc2"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/execution.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "0d17de20c4606b905a95b6156fe07b06e92ea0e632e7ae562b480621e068bc70"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/pipeline.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "e63e29bce60d61bbd28831d56540f7ac1abaaadb7f2483b25197ab94aa93c78c"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/train.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "6e3de7287547db9e6c33e8d56bdf3b95c1435511f39440ae2c4b71b1ef9a969a"
+        },
+        {
+          "path": "sources/tabicl_v2_tuned/training/models/tabicl_v2/worker.py",
+          "status": "verified_by_existing_runtime_preflight",
+          "expected_sha256": "2131e2d4e2ed62d6b28c34e8acd6d387e6a8e5b5b7b6696313d8d314b2b1ba0f"
+        }
+      ],
+      "recorded_python_executable": "/tmp/grasp-publication.no5FYt/tabicl-env/bin/python",
+      "recorded_python_executable_available": true,
+      "runtime_versions_checked": true,
+      "model_deserialized": false
+    }
+  ],
+  "recorded_simulator_checkout": "/Users/shihuayu/Projects/robot-grasp-simulation",
+  "recorded_simulator_directory_available": true,
+  "simulator_runtime_fingerprint_checked": false,
+  "markdown_relative_links_checked": 22,
+  "collection_authorized_by_this_record": false,
+  "remaining_execution_gates": [
+    "Bind and verify the exact simulator interpreter, packages and source/assets; model-only preflight does not certify physical collection.",
+    "Provide and review a final-purpose collector, physical auditor and complete batch exporter; existing collection/export entry points are pilot-specific.",
+    "Custodian verification of the withheld concrete design and retained commitments at the authorized stage.",
+    "Collect and audit every planned attempt, export label-free inputs, lock every model prediction, then join committed labels."
+  ],
+  "real_private_plan_seed_inputs_or_labels_accessed": false,
+  "real_private_custody_directory_inspected": false,
+  "new_production_model_fits": 0,
+  "new_model_inference_calls": 0,
+  "new_simulation_trials": 0,
+  "limitations": [
+    "Public hash consistency is checked against already published acceptance records, not an independently authenticated new review.",
+    "Recorded-path unavailability does not prove an artifact has been lost; moved resources require explicit verified rebinding.",
+    "Model runtime/package preflight passed, but prediction replay was not repeated and the simulator runtime was not checked.",
+    "Missing live prerequisites do not invalidate the historical accepted experiment or justify retraining replacements."
+  ]
+}
